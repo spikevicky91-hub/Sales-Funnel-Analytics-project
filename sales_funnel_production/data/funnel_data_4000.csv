@@ -1,0 +1,4001 @@
+user_id,date,stage,revenue,source,region
+1,2023-08-29,Signup,0,Referral,US
+2,2023-05-13,Visit,0,Google Ads,US
+3,2023-10-23,Signup,0,Organic,US
+4,2023-01-05,Qualified Lead,0,Referral,US
+5,2023-03-17,Signup,0,Email,EU
+6,2023-08-03,Qualified Lead,0,Google Ads,APAC
+7,2023-06-11,Proposal,0,Email,US
+8,2023-11-24,Signup,0,Organic,EU
+9,2023-05-09,Signup,0,Email,EU
+10,2023-06-01,Visit,0,Referral,US
+11,2023-10-25,Proposal,0,Email,APAC
+12,2023-02-21,Qualified Lead,0,Google Ads,US
+13,2023-06-28,Qualified Lead,0,Organic,EU
+14,2023-03-08,Visit,0,Organic,APAC
+15,2023-11-27,Closed Won,6654,Referral,APAC
+16,2023-10-06,Signup,0,Email,EU
+17,2023-10-15,Signup,0,Google Ads,EU
+18,2023-04-10,Signup,0,Google Ads,APAC
+19,2023-07-13,Signup,0,Google Ads,APAC
+20,2023-12-09,Signup,0,Organic,US
+21,2023-10-02,Proposal,0,Google Ads,US
+22,2023-09-04,Signup,0,Referral,EU
+23,2023-11-07,Proposal,0,Referral,APAC
+24,2023-01-21,Proposal,0,Google Ads,APAC
+25,2023-06-02,Qualified Lead,0,Organic,APAC
+26,2023-03-13,Visit,0,Email,EU
+27,2023-02-19,Signup,0,Google Ads,APAC
+28,2023-03-17,Signup,0,Google Ads,APAC
+29,2023-07-12,Signup,0,Organic,EU
+30,2023-09-02,Signup,0,Organic,US
+31,2023-01-06,Qualified Lead,0,Email,APAC
+32,2023-12-14,Signup,0,Referral,EU
+33,2023-05-12,Visit,0,Referral,EU
+34,2023-06-07,Qualified Lead,0,Referral,US
+35,2023-08-28,Closed Won,6234,Referral,APAC
+36,2023-07-24,Qualified Lead,0,Organic,US
+37,2023-04-27,Signup,0,Email,EU
+38,2023-10-12,Proposal,0,Referral,EU
+39,2023-10-16,Visit,0,Email,US
+40,2023-02-14,Visit,0,Organic,US
+41,2023-03-06,Qualified Lead,0,Email,US
+42,2023-01-22,Qualified Lead,0,Google Ads,EU
+43,2023-11-08,Visit,0,Referral,APAC
+44,2023-11-19,Signup,0,Email,US
+45,2023-06-05,Qualified Lead,0,Email,US
+46,2023-02-25,Signup,0,Organic,APAC
+47,2023-09-18,Qualified Lead,0,Email,APAC
+48,2023-05-30,Visit,0,Google Ads,EU
+49,2023-03-10,Qualified Lead,0,Google Ads,US
+50,2023-12-11,Visit,0,Organic,US
+51,2023-03-12,Visit,0,Referral,US
+52,2023-04-27,Qualified Lead,0,Organic,EU
+53,2023-03-25,Visit,0,Email,APAC
+54,2023-05-20,Qualified Lead,0,Organic,EU
+55,2023-04-04,Qualified Lead,0,Referral,APAC
+56,2023-04-12,Visit,0,Google Ads,APAC
+57,2023-07-28,Proposal,0,Organic,US
+58,2023-08-08,Visit,0,Google Ads,EU
+59,2023-12-23,Visit,0,Google Ads,US
+60,2023-03-06,Proposal,0,Google Ads,APAC
+61,2023-11-22,Visit,0,Referral,APAC
+62,2023-02-07,Proposal,0,Referral,US
+63,2023-01-08,Visit,0,Google Ads,EU
+64,2023-12-22,Signup,0,Email,APAC
+65,2023-02-09,Visit,0,Email,APAC
+66,2023-02-23,Visit,0,Google Ads,US
+67,2023-09-10,Visit,0,Referral,US
+68,2023-10-04,Visit,0,Referral,EU
+69,2023-06-22,Qualified Lead,0,Google Ads,EU
+70,2023-05-26,Signup,0,Referral,US
+71,2023-03-26,Signup,0,Google Ads,APAC
+72,2023-03-05,Visit,0,Organic,APAC
+73,2023-06-15,Visit,0,Google Ads,APAC
+74,2023-09-04,Signup,0,Organic,APAC
+75,2023-01-02,Proposal,0,Google Ads,US
+76,2023-07-31,Visit,0,Referral,EU
+77,2023-06-17,Proposal,0,Referral,US
+78,2023-07-01,Visit,0,Google Ads,US
+79,2023-08-23,Visit,0,Email,EU
+80,2023-09-18,Closed Won,7630,Organic,US
+81,2023-06-22,Proposal,0,Google Ads,US
+82,2023-01-08,Signup,0,Email,EU
+83,2023-05-15,Signup,0,Google Ads,APAC
+84,2023-05-17,Proposal,0,Email,US
+85,2023-12-25,Signup,0,Referral,APAC
+86,2023-11-23,Visit,0,Email,EU
+87,2023-04-30,Qualified Lead,0,Email,US
+88,2023-02-18,Signup,0,Referral,APAC
+89,2023-05-16,Qualified Lead,0,Referral,APAC
+90,2023-05-23,Visit,0,Referral,APAC
+91,2023-05-22,Visit,0,Organic,EU
+92,2023-09-24,Qualified Lead,0,Referral,EU
+93,2023-04-25,Visit,0,Google Ads,EU
+94,2023-02-23,Visit,0,Referral,US
+95,2023-11-02,Signup,0,Referral,EU
+96,2023-05-15,Visit,0,Email,EU
+97,2023-01-18,Visit,0,Organic,APAC
+98,2023-05-07,Closed Won,1216,Referral,APAC
+99,2023-02-12,Visit,0,Organic,EU
+100,2023-04-04,Qualified Lead,0,Google Ads,APAC
+101,2023-09-17,Visit,0,Email,APAC
+102,2023-09-10,Signup,0,Organic,US
+103,2023-10-01,Qualified Lead,0,Organic,EU
+104,2023-01-18,Signup,0,Email,US
+105,2023-05-01,Signup,0,Google Ads,EU
+106,2023-10-23,Signup,0,Organic,US
+107,2023-10-15,Visit,0,Referral,US
+108,2023-07-08,Signup,0,Organic,EU
+109,2023-10-21,Qualified Lead,0,Referral,US
+110,2023-08-02,Signup,0,Email,APAC
+111,2023-06-11,Qualified Lead,0,Organic,APAC
+112,2023-12-25,Qualified Lead,0,Organic,EU
+113,2023-10-10,Signup,0,Email,US
+114,2023-01-23,Visit,0,Organic,APAC
+115,2023-02-14,Signup,0,Referral,APAC
+116,2023-03-07,Closed Won,5651,Referral,US
+117,2023-04-14,Visit,0,Organic,US
+118,2023-11-18,Visit,0,Referral,US
+119,2023-06-13,Signup,0,Referral,EU
+120,2023-08-01,Signup,0,Referral,APAC
+121,2023-04-20,Signup,0,Email,APAC
+122,2023-02-19,Signup,0,Organic,EU
+123,2023-10-11,Proposal,0,Email,US
+124,2023-08-17,Signup,0,Google Ads,APAC
+125,2023-11-14,Visit,0,Referral,US
+126,2023-09-24,Visit,0,Referral,US
+127,2023-06-07,Signup,0,Google Ads,EU
+128,2023-06-04,Visit,0,Email,US
+129,2023-08-18,Signup,0,Organic,APAC
+130,2023-02-04,Visit,0,Email,US
+131,2023-02-23,Signup,0,Email,US
+132,2023-01-01,Proposal,0,Email,US
+133,2023-05-23,Proposal,0,Referral,EU
+134,2023-08-21,Qualified Lead,0,Email,US
+135,2023-05-09,Qualified Lead,0,Referral,APAC
+136,2023-05-18,Qualified Lead,0,Email,APAC
+137,2023-02-20,Visit,0,Google Ads,APAC
+138,2023-09-10,Signup,0,Organic,US
+139,2023-02-22,Signup,0,Referral,APAC
+140,2023-03-13,Visit,0,Email,EU
+141,2023-01-05,Visit,0,Referral,APAC
+142,2023-07-30,Proposal,0,Google Ads,US
+143,2023-04-17,Signup,0,Organic,EU
+144,2023-08-29,Signup,0,Email,APAC
+145,2023-01-26,Visit,0,Google Ads,APAC
+146,2023-03-07,Visit,0,Email,APAC
+147,2023-10-24,Visit,0,Email,EU
+148,2023-08-13,Qualified Lead,0,Email,US
+149,2023-12-21,Visit,0,Referral,APAC
+150,2023-02-18,Signup,0,Email,EU
+151,2023-11-21,Signup,0,Referral,US
+152,2023-09-14,Qualified Lead,0,Organic,US
+153,2023-04-07,Qualified Lead,0,Referral,US
+154,2023-06-25,Signup,0,Referral,US
+155,2023-05-02,Proposal,0,Google Ads,APAC
+156,2023-10-05,Proposal,0,Google Ads,EU
+157,2023-10-13,Closed Won,13712,Google Ads,APAC
+158,2023-09-01,Qualified Lead,0,Google Ads,APAC
+159,2023-01-07,Signup,0,Referral,EU
+160,2023-01-31,Visit,0,Organic,EU
+161,2023-11-17,Qualified Lead,0,Google Ads,US
+162,2023-08-05,Signup,0,Organic,APAC
+163,2023-04-03,Visit,0,Referral,US
+164,2023-03-30,Qualified Lead,0,Google Ads,APAC
+165,2023-04-17,Visit,0,Email,EU
+166,2023-04-13,Qualified Lead,0,Organic,US
+167,2023-10-26,Signup,0,Email,EU
+168,2023-04-07,Visit,0,Google Ads,APAC
+169,2023-01-24,Signup,0,Referral,EU
+170,2023-01-01,Signup,0,Google Ads,APAC
+171,2023-08-10,Proposal,0,Google Ads,EU
+172,2023-03-24,Signup,0,Referral,EU
+173,2023-05-17,Visit,0,Google Ads,EU
+174,2023-04-20,Visit,0,Organic,US
+175,2023-12-02,Visit,0,Email,EU
+176,2023-10-17,Visit,0,Email,APAC
+177,2023-09-23,Visit,0,Organic,US
+178,2023-11-13,Signup,0,Referral,APAC
+179,2023-05-19,Proposal,0,Referral,US
+180,2023-12-19,Visit,0,Organic,US
+181,2023-08-02,Signup,0,Email,US
+182,2023-06-17,Visit,0,Google Ads,APAC
+183,2023-05-10,Signup,0,Organic,EU
+184,2023-02-26,Signup,0,Email,APAC
+185,2023-12-28,Visit,0,Email,US
+186,2023-08-19,Signup,0,Referral,EU
+187,2023-08-29,Signup,0,Email,EU
+188,2023-09-30,Signup,0,Google Ads,EU
+189,2023-03-16,Signup,0,Email,EU
+190,2023-03-14,Proposal,0,Google Ads,EU
+191,2023-02-07,Signup,0,Referral,US
+192,2023-02-10,Visit,0,Google Ads,APAC
+193,2023-08-02,Visit,0,Referral,EU
+194,2023-02-08,Visit,0,Google Ads,US
+195,2023-01-16,Visit,0,Email,EU
+196,2023-07-25,Qualified Lead,0,Google Ads,EU
+197,2023-12-13,Qualified Lead,0,Google Ads,US
+198,2023-05-02,Signup,0,Referral,EU
+199,2023-06-14,Signup,0,Email,EU
+200,2023-09-02,Proposal,0,Email,EU
+201,2023-09-08,Signup,0,Email,APAC
+202,2023-05-24,Proposal,0,Organic,EU
+203,2023-08-01,Visit,0,Referral,US
+204,2023-10-14,Visit,0,Organic,US
+205,2023-01-27,Qualified Lead,0,Email,APAC
+206,2023-07-15,Signup,0,Email,APAC
+207,2023-01-09,Visit,0,Organic,APAC
+208,2023-10-13,Visit,0,Referral,EU
+209,2023-06-20,Signup,0,Google Ads,US
+210,2023-12-05,Qualified Lead,0,Organic,APAC
+211,2023-05-03,Signup,0,Google Ads,US
+212,2023-02-26,Visit,0,Organic,US
+213,2023-05-10,Visit,0,Referral,EU
+214,2023-01-22,Signup,0,Email,APAC
+215,2023-08-08,Proposal,0,Email,US
+216,2023-04-08,Signup,0,Referral,APAC
+217,2023-12-23,Visit,0,Google Ads,EU
+218,2023-07-02,Signup,0,Organic,EU
+219,2023-04-14,Signup,0,Google Ads,EU
+220,2023-04-01,Visit,0,Google Ads,EU
+221,2023-01-06,Visit,0,Email,US
+222,2023-10-04,Visit,0,Referral,APAC
+223,2023-06-18,Visit,0,Referral,EU
+224,2023-08-14,Signup,0,Organic,APAC
+225,2023-01-28,Closed Won,5319,Referral,EU
+226,2023-12-31,Visit,0,Referral,APAC
+227,2023-01-16,Proposal,0,Organic,EU
+228,2023-03-22,Signup,0,Email,US
+229,2023-01-03,Qualified Lead,0,Referral,APAC
+230,2023-09-19,Signup,0,Google Ads,US
+231,2023-01-08,Closed Won,3252,Google Ads,US
+232,2023-06-23,Visit,0,Email,US
+233,2023-05-13,Proposal,0,Email,US
+234,2023-10-19,Proposal,0,Referral,US
+235,2023-12-02,Qualified Lead,0,Organic,APAC
+236,2023-04-09,Proposal,0,Google Ads,APAC
+237,2023-11-25,Closed Won,13839,Google Ads,APAC
+238,2023-09-23,Proposal,0,Google Ads,EU
+239,2023-06-25,Visit,0,Email,APAC
+240,2023-01-26,Qualified Lead,0,Google Ads,EU
+241,2023-03-25,Proposal,0,Email,EU
+242,2023-12-03,Signup,0,Organic,EU
+243,2024-01-01,Signup,0,Referral,EU
+244,2023-12-24,Visit,0,Email,US
+245,2023-11-28,Signup,0,Organic,EU
+246,2023-03-07,Signup,0,Referral,US
+247,2023-01-31,Proposal,0,Organic,US
+248,2023-03-08,Signup,0,Email,EU
+249,2023-07-25,Qualified Lead,0,Referral,EU
+250,2023-08-16,Proposal,0,Organic,US
+251,2023-12-13,Qualified Lead,0,Email,EU
+252,2023-05-06,Visit,0,Email,APAC
+253,2023-10-05,Signup,0,Referral,EU
+254,2023-11-11,Visit,0,Google Ads,EU
+255,2023-01-20,Visit,0,Organic,EU
+256,2023-05-10,Signup,0,Google Ads,US
+257,2023-06-27,Proposal,0,Referral,EU
+258,2023-05-30,Visit,0,Organic,EU
+259,2023-06-30,Signup,0,Organic,US
+260,2023-11-23,Proposal,0,Organic,US
+261,2023-06-30,Visit,0,Email,EU
+262,2023-05-09,Visit,0,Google Ads,US
+263,2023-06-02,Signup,0,Organic,EU
+264,2023-08-26,Visit,0,Organic,US
+265,2023-09-08,Visit,0,Email,APAC
+266,2023-03-13,Proposal,0,Email,US
+267,2023-08-23,Signup,0,Referral,EU
+268,2023-03-26,Qualified Lead,0,Google Ads,APAC
+269,2023-06-19,Signup,0,Google Ads,EU
+270,2023-06-10,Proposal,0,Organic,APAC
+271,2023-03-25,Visit,0,Google Ads,EU
+272,2023-08-26,Qualified Lead,0,Organic,EU
+273,2023-11-24,Signup,0,Email,APAC
+274,2023-02-07,Closed Won,5389,Organic,US
+275,2023-11-22,Signup,0,Organic,APAC
+276,2023-06-26,Visit,0,Google Ads,US
+277,2023-12-19,Signup,0,Google Ads,US
+278,2023-11-30,Visit,0,Email,APAC
+279,2023-08-27,Qualified Lead,0,Google Ads,EU
+280,2023-12-29,Signup,0,Organic,US
+281,2023-04-10,Visit,0,Google Ads,APAC
+282,2023-08-17,Signup,0,Email,APAC
+283,2023-03-19,Qualified Lead,0,Referral,US
+284,2023-09-11,Visit,0,Referral,US
+285,2023-07-09,Visit,0,Google Ads,EU
+286,2023-10-22,Visit,0,Email,APAC
+287,2023-05-13,Visit,0,Email,US
+288,2023-06-21,Visit,0,Email,US
+289,2023-06-25,Proposal,0,Organic,EU
+290,2023-04-14,Qualified Lead,0,Referral,EU
+291,2023-12-06,Closed Won,13094,Email,US
+292,2023-01-01,Qualified Lead,0,Email,APAC
+293,2023-11-09,Signup,0,Google Ads,US
+294,2023-08-21,Signup,0,Referral,EU
+295,2023-12-29,Visit,0,Referral,US
+296,2023-07-12,Visit,0,Google Ads,EU
+297,2023-10-31,Visit,0,Email,APAC
+298,2023-09-19,Qualified Lead,0,Referral,US
+299,2023-05-30,Qualified Lead,0,Google Ads,EU
+300,2023-01-10,Visit,0,Referral,APAC
+301,2023-04-14,Visit,0,Email,US
+302,2023-05-06,Visit,0,Email,US
+303,2023-09-15,Signup,0,Organic,US
+304,2023-03-25,Qualified Lead,0,Email,APAC
+305,2023-03-14,Qualified Lead,0,Google Ads,EU
+306,2023-07-10,Proposal,0,Google Ads,EU
+307,2023-04-21,Closed Won,8700,Referral,APAC
+308,2023-11-02,Visit,0,Email,APAC
+309,2023-04-17,Qualified Lead,0,Email,US
+310,2023-08-26,Visit,0,Google Ads,EU
+311,2023-07-19,Visit,0,Organic,US
+312,2023-10-05,Visit,0,Organic,APAC
+313,2023-09-15,Visit,0,Referral,US
+314,2023-02-08,Visit,0,Email,EU
+315,2023-05-10,Qualified Lead,0,Organic,US
+316,2023-08-05,Visit,0,Email,EU
+317,2023-01-09,Proposal,0,Organic,EU
+318,2023-05-18,Visit,0,Email,APAC
+319,2023-06-09,Visit,0,Google Ads,APAC
+320,2023-06-10,Signup,0,Email,APAC
+321,2023-01-12,Qualified Lead,0,Organic,US
+322,2023-08-06,Signup,0,Google Ads,EU
+323,2023-09-24,Proposal,0,Google Ads,APAC
+324,2023-09-09,Proposal,0,Email,US
+325,2023-08-26,Visit,0,Google Ads,US
+326,2023-12-28,Proposal,0,Google Ads,EU
+327,2023-05-20,Visit,0,Referral,EU
+328,2023-09-14,Visit,0,Google Ads,US
+329,2023-01-11,Signup,0,Organic,US
+330,2023-01-26,Signup,0,Organic,US
+331,2023-02-24,Signup,0,Google Ads,APAC
+332,2023-04-10,Qualified Lead,0,Organic,APAC
+333,2023-02-13,Visit,0,Referral,APAC
+334,2023-10-10,Visit,0,Organic,APAC
+335,2023-03-16,Qualified Lead,0,Google Ads,US
+336,2023-10-25,Proposal,0,Organic,US
+337,2023-02-22,Visit,0,Referral,US
+338,2023-04-06,Visit,0,Referral,APAC
+339,2023-05-30,Visit,0,Email,APAC
+340,2023-05-01,Qualified Lead,0,Organic,APAC
+341,2023-07-31,Visit,0,Referral,APAC
+342,2023-08-07,Qualified Lead,0,Google Ads,US
+343,2023-03-18,Qualified Lead,0,Organic,EU
+344,2023-06-01,Proposal,0,Organic,US
+345,2023-02-16,Visit,0,Referral,US
+346,2023-07-11,Qualified Lead,0,Organic,APAC
+347,2023-04-22,Visit,0,Google Ads,APAC
+348,2023-02-20,Closed Won,10171,Referral,APAC
+349,2023-03-22,Qualified Lead,0,Organic,US
+350,2023-10-11,Signup,0,Organic,EU
+351,2023-08-25,Proposal,0,Organic,US
+352,2023-11-16,Qualified Lead,0,Google Ads,APAC
+353,2023-10-03,Qualified Lead,0,Google Ads,EU
+354,2023-01-29,Signup,0,Google Ads,EU
+355,2023-11-19,Proposal,0,Google Ads,APAC
+356,2023-10-03,Qualified Lead,0,Organic,US
+357,2023-08-10,Proposal,0,Google Ads,US
+358,2023-01-16,Visit,0,Email,APAC
+359,2023-12-22,Qualified Lead,0,Organic,APAC
+360,2023-11-03,Signup,0,Email,APAC
+361,2023-11-02,Visit,0,Google Ads,US
+362,2023-06-09,Signup,0,Referral,EU
+363,2023-11-06,Qualified Lead,0,Google Ads,APAC
+364,2023-07-25,Visit,0,Google Ads,APAC
+365,2023-01-12,Visit,0,Google Ads,EU
+366,2023-05-09,Signup,0,Referral,US
+367,2023-04-19,Qualified Lead,0,Organic,US
+368,2023-06-29,Signup,0,Referral,US
+369,2023-05-30,Qualified Lead,0,Google Ads,EU
+370,2023-10-01,Signup,0,Organic,US
+371,2023-11-01,Visit,0,Referral,US
+372,2023-03-25,Signup,0,Referral,EU
+373,2023-01-06,Qualified Lead,0,Google Ads,APAC
+374,2023-12-16,Visit,0,Email,US
+375,2023-02-11,Qualified Lead,0,Google Ads,US
+376,2023-07-20,Signup,0,Referral,US
+377,2023-10-16,Qualified Lead,0,Organic,US
+378,2023-01-26,Proposal,0,Referral,US
+379,2023-03-11,Signup,0,Google Ads,US
+380,2023-04-02,Signup,0,Email,EU
+381,2023-04-24,Signup,0,Google Ads,EU
+382,2023-12-05,Visit,0,Email,US
+383,2023-05-16,Qualified Lead,0,Referral,APAC
+384,2023-02-20,Visit,0,Organic,APAC
+385,2023-04-07,Signup,0,Google Ads,APAC
+386,2023-04-11,Closed Won,1712,Organic,US
+387,2023-11-17,Visit,0,Organic,APAC
+388,2023-04-08,Visit,0,Email,US
+389,2023-11-14,Signup,0,Google Ads,APAC
+390,2023-01-25,Qualified Lead,0,Referral,EU
+391,2023-11-16,Signup,0,Google Ads,APAC
+392,2023-12-29,Visit,0,Google Ads,US
+393,2023-07-07,Signup,0,Organic,EU
+394,2023-07-09,Qualified Lead,0,Google Ads,US
+395,2023-11-11,Qualified Lead,0,Referral,EU
+396,2023-04-20,Signup,0,Referral,APAC
+397,2023-05-14,Visit,0,Email,EU
+398,2023-07-05,Signup,0,Organic,EU
+399,2023-08-25,Qualified Lead,0,Organic,US
+400,2023-10-01,Visit,0,Google Ads,APAC
+401,2023-02-25,Signup,0,Referral,US
+402,2023-09-23,Qualified Lead,0,Google Ads,US
+403,2023-04-12,Visit,0,Google Ads,EU
+404,2023-12-26,Visit,0,Referral,US
+405,2023-02-03,Signup,0,Referral,US
+406,2023-11-27,Signup,0,Organic,APAC
+407,2023-11-07,Qualified Lead,0,Organic,US
+408,2023-01-15,Visit,0,Organic,US
+409,2023-09-13,Signup,0,Google Ads,US
+410,2023-09-15,Visit,0,Referral,EU
+411,2023-01-12,Visit,0,Google Ads,APAC
+412,2023-05-18,Signup,0,Organic,APAC
+413,2023-10-01,Proposal,0,Referral,US
+414,2023-09-05,Signup,0,Referral,APAC
+415,2023-08-12,Visit,0,Organic,EU
+416,2023-08-17,Visit,0,Google Ads,US
+417,2023-05-06,Closed Won,1870,Email,EU
+418,2023-04-17,Closed Won,16951,Google Ads,US
+419,2023-03-21,Visit,0,Email,APAC
+420,2023-07-22,Signup,0,Email,APAC
+421,2023-08-08,Qualified Lead,0,Referral,APAC
+422,2023-08-27,Visit,0,Email,APAC
+423,2023-09-24,Visit,0,Google Ads,APAC
+424,2023-07-11,Qualified Lead,0,Organic,EU
+425,2023-06-15,Proposal,0,Referral,APAC
+426,2023-02-24,Signup,0,Google Ads,US
+427,2023-05-17,Signup,0,Organic,APAC
+428,2023-06-13,Signup,0,Email,APAC
+429,2023-09-17,Qualified Lead,0,Google Ads,US
+430,2023-06-07,Signup,0,Email,EU
+431,2023-03-15,Qualified Lead,0,Organic,US
+432,2023-01-02,Visit,0,Referral,APAC
+433,2023-11-30,Closed Won,10093,Organic,APAC
+434,2023-01-02,Visit,0,Referral,APAC
+435,2023-02-10,Signup,0,Email,US
+436,2023-03-05,Visit,0,Referral,US
+437,2023-08-02,Signup,0,Organic,EU
+438,2023-12-18,Visit,0,Referral,APAC
+439,2023-01-10,Visit,0,Referral,APAC
+440,2023-04-15,Qualified Lead,0,Organic,EU
+441,2023-07-21,Signup,0,Organic,APAC
+442,2023-08-07,Signup,0,Organic,APAC
+443,2023-09-21,Visit,0,Organic,US
+444,2023-06-18,Qualified Lead,0,Organic,APAC
+445,2023-03-28,Signup,0,Google Ads,APAC
+446,2023-11-07,Signup,0,Referral,APAC
+447,2023-08-30,Visit,0,Organic,APAC
+448,2023-12-21,Qualified Lead,0,Referral,APAC
+449,2023-02-28,Closed Won,13902,Referral,APAC
+450,2023-04-05,Qualified Lead,0,Organic,EU
+451,2023-11-14,Visit,0,Referral,APAC
+452,2023-08-27,Qualified Lead,0,Email,APAC
+453,2023-09-30,Proposal,0,Referral,APAC
+454,2023-09-22,Visit,0,Referral,APAC
+455,2023-09-14,Signup,0,Organic,EU
+456,2024-01-01,Visit,0,Organic,APAC
+457,2023-08-06,Closed Won,9539,Email,APAC
+458,2023-09-19,Qualified Lead,0,Referral,APAC
+459,2023-05-30,Signup,0,Email,EU
+460,2023-06-17,Signup,0,Email,APAC
+461,2023-02-07,Visit,0,Email,EU
+462,2023-05-06,Visit,0,Google Ads,APAC
+463,2023-07-20,Signup,0,Referral,EU
+464,2023-04-01,Visit,0,Email,APAC
+465,2023-05-22,Closed Won,8930,Email,US
+466,2023-09-28,Signup,0,Google Ads,APAC
+467,2023-04-09,Visit,0,Referral,US
+468,2023-02-12,Visit,0,Organic,APAC
+469,2023-12-22,Visit,0,Google Ads,US
+470,2023-06-11,Visit,0,Organic,US
+471,2023-06-29,Visit,0,Referral,EU
+472,2023-09-05,Visit,0,Referral,US
+473,2023-04-10,Visit,0,Referral,APAC
+474,2023-09-16,Visit,0,Google Ads,EU
+475,2023-07-31,Signup,0,Google Ads,US
+476,2023-06-13,Visit,0,Email,APAC
+477,2023-09-04,Proposal,0,Organic,US
+478,2023-05-09,Proposal,0,Google Ads,EU
+479,2023-03-30,Visit,0,Referral,APAC
+480,2023-12-24,Visit,0,Email,US
+481,2023-06-28,Signup,0,Google Ads,US
+482,2023-12-14,Proposal,0,Referral,US
+483,2023-02-15,Signup,0,Google Ads,APAC
+484,2023-08-05,Visit,0,Google Ads,EU
+485,2023-12-05,Visit,0,Google Ads,APAC
+486,2023-10-02,Proposal,0,Email,APAC
+487,2023-08-30,Visit,0,Referral,APAC
+488,2023-07-14,Visit,0,Email,EU
+489,2023-09-01,Qualified Lead,0,Email,EU
+490,2023-11-12,Visit,0,Organic,APAC
+491,2023-03-06,Proposal,0,Google Ads,EU
+492,2023-05-08,Signup,0,Referral,US
+493,2023-07-21,Signup,0,Google Ads,APAC
+494,2023-03-16,Qualified Lead,0,Google Ads,EU
+495,2023-01-08,Qualified Lead,0,Organic,US
+496,2023-03-18,Signup,0,Referral,EU
+497,2023-11-08,Qualified Lead,0,Organic,US
+498,2023-12-29,Visit,0,Referral,APAC
+499,2023-08-28,Signup,0,Google Ads,EU
+500,2023-07-08,Visit,0,Organic,APAC
+501,2023-03-28,Qualified Lead,0,Referral,EU
+502,2023-10-31,Visit,0,Organic,US
+503,2023-06-23,Visit,0,Organic,APAC
+504,2023-08-02,Signup,0,Referral,US
+505,2023-11-28,Visit,0,Email,US
+506,2023-07-01,Visit,0,Referral,US
+507,2023-03-10,Qualified Lead,0,Google Ads,US
+508,2023-09-28,Proposal,0,Organic,US
+509,2023-10-08,Signup,0,Google Ads,EU
+510,2023-10-22,Closed Won,6374,Referral,EU
+511,2023-09-21,Signup,0,Referral,EU
+512,2023-09-02,Closed Won,6135,Google Ads,US
+513,2023-09-23,Qualified Lead,0,Organic,EU
+514,2023-06-12,Signup,0,Email,US
+515,2023-02-11,Signup,0,Email,US
+516,2023-11-13,Signup,0,Referral,APAC
+517,2023-02-05,Signup,0,Referral,APAC
+518,2023-03-11,Closed Won,18606,Google Ads,US
+519,2023-08-15,Closed Won,18918,Referral,APAC
+520,2023-02-16,Proposal,0,Organic,US
+521,2023-11-08,Closed Won,7812,Organic,EU
+522,2023-08-08,Qualified Lead,0,Referral,US
+523,2023-08-26,Visit,0,Email,EU
+524,2023-11-14,Visit,0,Email,US
+525,2023-07-15,Signup,0,Email,EU
+526,2023-09-09,Closed Won,7277,Referral,EU
+527,2023-01-11,Visit,0,Organic,APAC
+528,2023-03-30,Qualified Lead,0,Organic,APAC
+529,2023-12-26,Signup,0,Organic,APAC
+530,2023-05-11,Proposal,0,Referral,APAC
+531,2023-07-17,Visit,0,Google Ads,US
+532,2023-08-15,Signup,0,Referral,US
+533,2023-07-25,Visit,0,Referral,US
+534,2023-05-09,Signup,0,Referral,US
+535,2023-11-03,Visit,0,Google Ads,US
+536,2023-09-29,Visit,0,Google Ads,EU
+537,2023-01-09,Signup,0,Google Ads,US
+538,2023-07-26,Signup,0,Email,EU
+539,2023-08-17,Visit,0,Referral,APAC
+540,2023-03-11,Proposal,0,Google Ads,EU
+541,2023-11-19,Signup,0,Referral,APAC
+542,2023-05-10,Qualified Lead,0,Referral,US
+543,2023-02-13,Signup,0,Google Ads,US
+544,2023-12-23,Visit,0,Google Ads,APAC
+545,2023-01-19,Signup,0,Referral,APAC
+546,2023-11-12,Signup,0,Referral,APAC
+547,2023-10-03,Visit,0,Referral,APAC
+548,2023-07-07,Visit,0,Google Ads,APAC
+549,2023-10-07,Qualified Lead,0,Organic,US
+550,2023-07-02,Proposal,0,Organic,US
+551,2023-01-23,Qualified Lead,0,Organic,US
+552,2023-11-12,Proposal,0,Email,APAC
+553,2023-10-15,Visit,0,Referral,APAC
+554,2023-02-18,Closed Won,6833,Google Ads,APAC
+555,2023-12-27,Closed Won,7291,Organic,US
+556,2023-04-11,Signup,0,Organic,EU
+557,2023-07-23,Signup,0,Organic,EU
+558,2023-05-20,Qualified Lead,0,Google Ads,EU
+559,2023-07-02,Visit,0,Email,EU
+560,2023-08-16,Signup,0,Email,US
+561,2023-09-18,Signup,0,Organic,APAC
+562,2023-12-05,Visit,0,Google Ads,EU
+563,2023-10-10,Qualified Lead,0,Email,US
+564,2023-09-03,Visit,0,Referral,EU
+565,2023-09-23,Proposal,0,Referral,US
+566,2023-12-17,Qualified Lead,0,Email,EU
+567,2023-12-02,Visit,0,Email,EU
+568,2023-08-05,Qualified Lead,0,Organic,APAC
+569,2023-09-26,Proposal,0,Organic,US
+570,2023-12-07,Visit,0,Email,US
+571,2023-02-27,Proposal,0,Referral,EU
+572,2023-04-24,Closed Won,2905,Email,APAC
+573,2023-12-26,Signup,0,Referral,EU
+574,2023-04-02,Signup,0,Referral,US
+575,2023-12-28,Visit,0,Organic,EU
+576,2023-01-15,Proposal,0,Email,EU
+577,2023-09-14,Signup,0,Email,EU
+578,2023-10-03,Visit,0,Google Ads,US
+579,2023-11-27,Signup,0,Organic,APAC
+580,2023-06-05,Qualified Lead,0,Organic,APAC
+581,2023-09-17,Visit,0,Google Ads,APAC
+582,2023-01-10,Qualified Lead,0,Referral,APAC
+583,2023-10-28,Visit,0,Referral,EU
+584,2023-04-13,Visit,0,Referral,APAC
+585,2023-01-06,Closed Won,13954,Email,APAC
+586,2023-10-14,Proposal,0,Organic,US
+587,2023-06-04,Qualified Lead,0,Organic,US
+588,2023-12-31,Visit,0,Email,APAC
+589,2023-03-03,Proposal,0,Referral,US
+590,2023-02-05,Qualified Lead,0,Google Ads,US
+591,2023-12-13,Visit,0,Email,EU
+592,2023-02-24,Signup,0,Organic,US
+593,2023-09-14,Qualified Lead,0,Email,EU
+594,2023-12-01,Visit,0,Organic,APAC
+595,2023-03-14,Qualified Lead,0,Referral,EU
+596,2023-10-28,Signup,0,Google Ads,EU
+597,2023-02-26,Proposal,0,Organic,APAC
+598,2023-04-28,Visit,0,Referral,EU
+599,2023-05-28,Visit,0,Organic,US
+600,2023-06-24,Signup,0,Email,EU
+601,2023-11-28,Proposal,0,Email,US
+602,2023-12-12,Visit,0,Referral,EU
+603,2023-04-27,Visit,0,Referral,APAC
+604,2023-07-09,Visit,0,Referral,EU
+605,2023-05-01,Qualified Lead,0,Email,EU
+606,2023-02-11,Proposal,0,Referral,US
+607,2023-12-12,Visit,0,Google Ads,EU
+608,2023-10-24,Signup,0,Email,APAC
+609,2023-07-20,Visit,0,Email,US
+610,2023-11-08,Qualified Lead,0,Referral,EU
+611,2023-02-27,Signup,0,Referral,EU
+612,2023-01-04,Signup,0,Google Ads,EU
+613,2023-07-21,Signup,0,Google Ads,US
+614,2023-04-03,Proposal,0,Email,US
+615,2023-08-22,Closed Won,1832,Organic,APAC
+616,2023-08-02,Qualified Lead,0,Email,US
+617,2023-12-07,Signup,0,Referral,APAC
+618,2023-03-25,Qualified Lead,0,Referral,US
+619,2023-11-26,Visit,0,Email,EU
+620,2023-06-11,Qualified Lead,0,Google Ads,EU
+621,2023-03-09,Visit,0,Google Ads,EU
+622,2023-08-17,Qualified Lead,0,Referral,APAC
+623,2023-08-08,Signup,0,Email,EU
+624,2023-02-18,Qualified Lead,0,Organic,US
+625,2023-01-19,Proposal,0,Referral,US
+626,2023-03-09,Signup,0,Organic,US
+627,2023-05-14,Signup,0,Organic,US
+628,2023-03-19,Signup,0,Referral,US
+629,2023-11-01,Visit,0,Organic,APAC
+630,2023-03-31,Qualified Lead,0,Google Ads,APAC
+631,2023-11-23,Signup,0,Email,APAC
+632,2023-12-25,Visit,0,Google Ads,US
+633,2023-06-26,Visit,0,Organic,APAC
+634,2023-06-30,Signup,0,Organic,APAC
+635,2023-12-20,Visit,0,Email,APAC
+636,2023-01-04,Signup,0,Google Ads,EU
+637,2023-12-22,Visit,0,Referral,APAC
+638,2023-08-12,Visit,0,Google Ads,EU
+639,2023-10-17,Visit,0,Google Ads,US
+640,2023-12-03,Visit,0,Google Ads,APAC
+641,2023-04-26,Signup,0,Organic,EU
+642,2023-08-07,Signup,0,Google Ads,APAC
+643,2023-11-19,Visit,0,Referral,APAC
+644,2023-05-23,Signup,0,Google Ads,APAC
+645,2023-01-16,Signup,0,Google Ads,US
+646,2023-01-10,Qualified Lead,0,Email,APAC
+647,2023-12-08,Qualified Lead,0,Email,EU
+648,2023-05-01,Qualified Lead,0,Email,US
+649,2023-04-13,Signup,0,Referral,EU
+650,2023-09-07,Visit,0,Organic,APAC
+651,2023-05-06,Visit,0,Email,APAC
+652,2023-10-02,Visit,0,Organic,APAC
+653,2023-04-29,Visit,0,Organic,APAC
+654,2023-05-17,Signup,0,Email,APAC
+655,2023-10-22,Visit,0,Google Ads,EU
+656,2023-04-12,Visit,0,Email,APAC
+657,2023-10-16,Qualified Lead,0,Referral,US
+658,2023-05-07,Qualified Lead,0,Referral,EU
+659,2023-04-21,Visit,0,Referral,EU
+660,2023-08-08,Signup,0,Referral,EU
+661,2023-09-24,Signup,0,Google Ads,APAC
+662,2023-03-19,Signup,0,Google Ads,US
+663,2023-04-28,Signup,0,Email,EU
+664,2023-08-17,Signup,0,Google Ads,EU
+665,2023-05-03,Visit,0,Google Ads,US
+666,2023-01-11,Visit,0,Email,US
+667,2023-08-17,Qualified Lead,0,Organic,APAC
+668,2023-02-24,Proposal,0,Email,US
+669,2023-05-23,Visit,0,Email,EU
+670,2023-07-31,Qualified Lead,0,Google Ads,US
+671,2023-01-22,Proposal,0,Email,EU
+672,2023-05-15,Visit,0,Organic,APAC
+673,2023-03-17,Visit,0,Google Ads,APAC
+674,2023-04-15,Qualified Lead,0,Referral,EU
+675,2023-03-18,Visit,0,Organic,US
+676,2023-08-10,Signup,0,Referral,APAC
+677,2023-02-23,Visit,0,Referral,APAC
+678,2023-04-17,Visit,0,Referral,EU
+679,2023-01-20,Qualified Lead,0,Referral,APAC
+680,2023-08-27,Visit,0,Google Ads,US
+681,2023-11-22,Visit,0,Email,EU
+682,2023-11-30,Signup,0,Referral,APAC
+683,2023-12-03,Visit,0,Organic,APAC
+684,2023-05-08,Visit,0,Organic,EU
+685,2023-09-15,Visit,0,Referral,APAC
+686,2023-05-08,Visit,0,Email,APAC
+687,2023-08-25,Qualified Lead,0,Google Ads,EU
+688,2023-06-06,Visit,0,Referral,US
+689,2023-11-20,Visit,0,Referral,US
+690,2023-04-16,Signup,0,Organic,APAC
+691,2023-03-24,Signup,0,Google Ads,US
+692,2023-11-21,Visit,0,Organic,US
+693,2023-01-08,Visit,0,Google Ads,APAC
+694,2023-02-04,Visit,0,Email,EU
+695,2023-07-01,Visit,0,Google Ads,US
+696,2023-06-08,Qualified Lead,0,Referral,EU
+697,2023-03-20,Qualified Lead,0,Google Ads,US
+698,2023-05-26,Qualified Lead,0,Google Ads,EU
+699,2023-02-22,Signup,0,Referral,APAC
+700,2023-09-25,Signup,0,Organic,US
+701,2023-09-17,Visit,0,Google Ads,US
+702,2023-01-31,Qualified Lead,0,Google Ads,EU
+703,2023-09-14,Signup,0,Google Ads,EU
+704,2023-05-06,Visit,0,Referral,EU
+705,2023-06-15,Proposal,0,Organic,EU
+706,2023-02-21,Visit,0,Google Ads,US
+707,2023-07-29,Qualified Lead,0,Referral,EU
+708,2023-08-09,Closed Won,17085,Organic,APAC
+709,2023-08-05,Signup,0,Referral,APAC
+710,2023-02-15,Visit,0,Referral,APAC
+711,2023-05-12,Visit,0,Email,APAC
+712,2023-09-06,Visit,0,Organic,EU
+713,2023-09-14,Closed Won,10067,Referral,EU
+714,2023-05-23,Visit,0,Google Ads,APAC
+715,2023-12-02,Closed Won,17240,Google Ads,US
+716,2023-08-30,Signup,0,Google Ads,APAC
+717,2023-06-17,Qualified Lead,0,Google Ads,EU
+718,2023-02-20,Visit,0,Email,US
+719,2023-08-24,Visit,0,Google Ads,APAC
+720,2023-01-01,Visit,0,Google Ads,APAC
+721,2023-06-25,Proposal,0,Referral,US
+722,2023-07-21,Qualified Lead,0,Referral,APAC
+723,2023-02-08,Signup,0,Organic,EU
+724,2023-03-09,Visit,0,Google Ads,EU
+725,2023-11-27,Visit,0,Organic,APAC
+726,2023-06-30,Visit,0,Email,EU
+727,2023-07-18,Closed Won,589,Organic,US
+728,2023-08-29,Signup,0,Referral,EU
+729,2023-12-19,Visit,0,Referral,EU
+730,2023-12-15,Signup,0,Google Ads,APAC
+731,2023-12-23,Signup,0,Organic,US
+732,2023-05-03,Proposal,0,Email,APAC
+733,2023-08-22,Qualified Lead,0,Referral,US
+734,2023-07-22,Visit,0,Referral,EU
+735,2023-06-04,Proposal,0,Referral,US
+736,2023-03-15,Signup,0,Email,APAC
+737,2023-10-30,Visit,0,Referral,APAC
+738,2023-12-04,Qualified Lead,0,Google Ads,US
+739,2023-09-30,Visit,0,Organic,EU
+740,2023-08-14,Visit,0,Email,US
+741,2023-06-19,Visit,0,Email,APAC
+742,2023-08-15,Visit,0,Organic,US
+743,2023-03-02,Visit,0,Organic,EU
+744,2023-07-06,Visit,0,Organic,APAC
+745,2023-08-19,Signup,0,Google Ads,US
+746,2023-10-16,Visit,0,Email,US
+747,2023-10-14,Visit,0,Email,EU
+748,2023-09-05,Proposal,0,Organic,US
+749,2023-07-15,Closed Won,6045,Referral,EU
+750,2023-01-02,Qualified Lead,0,Organic,EU
+751,2023-08-24,Visit,0,Referral,APAC
+752,2023-09-05,Signup,0,Organic,APAC
+753,2023-09-21,Qualified Lead,0,Organic,APAC
+754,2023-10-07,Visit,0,Referral,US
+755,2023-01-26,Qualified Lead,0,Google Ads,APAC
+756,2023-09-09,Signup,0,Organic,APAC
+757,2023-08-18,Visit,0,Email,APAC
+758,2023-03-24,Visit,0,Email,US
+759,2023-02-11,Proposal,0,Google Ads,EU
+760,2023-06-08,Qualified Lead,0,Email,US
+761,2023-09-28,Signup,0,Organic,APAC
+762,2023-08-19,Visit,0,Organic,US
+763,2023-06-21,Qualified Lead,0,Referral,APAC
+764,2023-02-15,Visit,0,Referral,EU
+765,2023-04-04,Visit,0,Organic,APAC
+766,2023-08-11,Proposal,0,Organic,EU
+767,2023-03-25,Visit,0,Google Ads,US
+768,2023-04-08,Signup,0,Referral,EU
+769,2023-10-19,Proposal,0,Organic,APAC
+770,2023-10-12,Proposal,0,Referral,US
+771,2023-10-15,Qualified Lead,0,Google Ads,APAC
+772,2023-11-01,Proposal,0,Email,US
+773,2023-03-24,Visit,0,Email,APAC
+774,2023-02-10,Proposal,0,Google Ads,APAC
+775,2023-11-23,Qualified Lead,0,Google Ads,APAC
+776,2023-10-23,Signup,0,Google Ads,US
+777,2023-12-24,Signup,0,Organic,APAC
+778,2023-05-24,Qualified Lead,0,Google Ads,EU
+779,2023-07-26,Signup,0,Email,APAC
+780,2023-03-31,Visit,0,Referral,APAC
+781,2023-10-09,Signup,0,Organic,APAC
+782,2023-03-10,Visit,0,Referral,US
+783,2023-09-15,Visit,0,Email,APAC
+784,2023-01-13,Signup,0,Organic,US
+785,2023-03-27,Signup,0,Google Ads,EU
+786,2023-03-21,Signup,0,Email,APAC
+787,2023-01-10,Proposal,0,Email,APAC
+788,2023-07-15,Proposal,0,Google Ads,APAC
+789,2023-06-09,Visit,0,Organic,APAC
+790,2023-07-24,Proposal,0,Referral,EU
+791,2023-11-03,Visit,0,Email,APAC
+792,2023-04-09,Visit,0,Referral,EU
+793,2023-06-15,Visit,0,Google Ads,APAC
+794,2023-10-15,Qualified Lead,0,Email,APAC
+795,2023-06-08,Visit,0,Referral,EU
+796,2023-05-02,Signup,0,Organic,APAC
+797,2023-06-08,Visit,0,Referral,APAC
+798,2023-09-26,Qualified Lead,0,Referral,EU
+799,2023-06-14,Qualified Lead,0,Referral,EU
+800,2023-05-24,Closed Won,2475,Email,EU
+801,2023-06-07,Signup,0,Referral,EU
+802,2023-02-13,Qualified Lead,0,Google Ads,EU
+803,2023-11-30,Visit,0,Google Ads,APAC
+804,2023-10-25,Qualified Lead,0,Google Ads,EU
+805,2023-03-24,Qualified Lead,0,Organic,EU
+806,2023-12-04,Proposal,0,Google Ads,EU
+807,2023-01-12,Visit,0,Google Ads,US
+808,2023-05-09,Closed Won,5723,Email,US
+809,2023-11-30,Proposal,0,Google Ads,US
+810,2023-09-09,Visit,0,Referral,APAC
+811,2023-09-28,Closed Won,9321,Google Ads,US
+812,2023-12-15,Visit,0,Google Ads,APAC
+813,2023-07-03,Visit,0,Referral,APAC
+814,2023-03-25,Signup,0,Google Ads,US
+815,2023-10-01,Visit,0,Google Ads,EU
+816,2023-04-21,Qualified Lead,0,Organic,EU
+817,2023-03-31,Proposal,0,Referral,EU
+818,2023-09-27,Visit,0,Organic,EU
+819,2023-08-28,Closed Won,8968,Google Ads,APAC
+820,2023-08-28,Visit,0,Referral,EU
+821,2023-12-21,Signup,0,Referral,APAC
+822,2023-09-08,Proposal,0,Google Ads,US
+823,2023-08-20,Visit,0,Organic,US
+824,2023-02-16,Closed Won,12540,Email,APAC
+825,2023-05-22,Qualified Lead,0,Google Ads,EU
+826,2023-07-02,Signup,0,Email,EU
+827,2023-05-30,Signup,0,Organic,APAC
+828,2023-12-02,Visit,0,Google Ads,APAC
+829,2023-09-04,Signup,0,Referral,EU
+830,2023-10-31,Qualified Lead,0,Google Ads,APAC
+831,2023-09-06,Proposal,0,Organic,EU
+832,2023-03-17,Signup,0,Referral,US
+833,2023-07-29,Visit,0,Email,APAC
+834,2023-09-20,Visit,0,Email,EU
+835,2023-06-02,Visit,0,Email,APAC
+836,2023-12-29,Qualified Lead,0,Email,EU
+837,2023-06-11,Visit,0,Google Ads,US
+838,2023-10-19,Proposal,0,Referral,EU
+839,2023-06-22,Signup,0,Google Ads,EU
+840,2023-03-27,Signup,0,Email,EU
+841,2023-05-07,Qualified Lead,0,Referral,APAC
+842,2023-06-07,Visit,0,Email,US
+843,2023-12-12,Visit,0,Organic,EU
+844,2023-06-20,Visit,0,Email,EU
+845,2023-07-07,Visit,0,Organic,APAC
+846,2023-08-27,Qualified Lead,0,Email,EU
+847,2023-10-28,Signup,0,Google Ads,EU
+848,2023-07-23,Qualified Lead,0,Google Ads,EU
+849,2023-03-31,Qualified Lead,0,Email,APAC
+850,2023-08-26,Proposal,0,Referral,APAC
+851,2023-11-02,Visit,0,Google Ads,APAC
+852,2023-07-13,Proposal,0,Referral,APAC
+853,2023-05-02,Qualified Lead,0,Email,EU
+854,2023-08-28,Signup,0,Google Ads,APAC
+855,2023-04-17,Signup,0,Google Ads,EU
+856,2023-10-06,Visit,0,Organic,EU
+857,2023-06-06,Visit,0,Email,APAC
+858,2023-09-29,Qualified Lead,0,Referral,EU
+859,2023-01-15,Visit,0,Email,APAC
+860,2023-01-14,Signup,0,Google Ads,APAC
+861,2023-07-23,Visit,0,Organic,US
+862,2023-11-19,Qualified Lead,0,Organic,US
+863,2023-10-23,Qualified Lead,0,Referral,US
+864,2023-11-03,Qualified Lead,0,Organic,APAC
+865,2023-05-10,Proposal,0,Email,APAC
+866,2023-07-03,Qualified Lead,0,Email,US
+867,2023-06-28,Visit,0,Google Ads,APAC
+868,2023-04-13,Proposal,0,Google Ads,EU
+869,2023-03-21,Qualified Lead,0,Referral,US
+870,2023-03-26,Qualified Lead,0,Organic,APAC
+871,2023-06-10,Proposal,0,Email,US
+872,2023-04-08,Signup,0,Google Ads,APAC
+873,2023-03-24,Visit,0,Email,APAC
+874,2023-01-07,Qualified Lead,0,Referral,APAC
+875,2023-02-14,Qualified Lead,0,Email,EU
+876,2023-01-30,Closed Won,5841,Google Ads,US
+877,2023-07-18,Closed Won,16947,Google Ads,APAC
+878,2023-10-11,Visit,0,Email,APAC
+879,2023-07-28,Visit,0,Referral,EU
+880,2023-07-14,Qualified Lead,0,Organic,EU
+881,2023-02-27,Closed Won,7700,Google Ads,APAC
+882,2023-04-26,Closed Won,17812,Email,APAC
+883,2023-03-10,Signup,0,Email,US
+884,2023-10-22,Signup,0,Email,US
+885,2023-10-10,Signup,0,Referral,US
+886,2023-12-06,Signup,0,Email,APAC
+887,2023-07-30,Visit,0,Organic,APAC
+888,2023-09-07,Signup,0,Google Ads,US
+889,2023-03-25,Visit,0,Referral,EU
+890,2023-01-21,Signup,0,Google Ads,EU
+891,2023-02-07,Qualified Lead,0,Email,EU
+892,2023-01-26,Signup,0,Organic,APAC
+893,2023-07-29,Signup,0,Google Ads,US
+894,2023-11-30,Signup,0,Organic,EU
+895,2023-12-08,Signup,0,Email,US
+896,2023-01-30,Signup,0,Google Ads,APAC
+897,2023-02-02,Qualified Lead,0,Organic,APAC
+898,2023-05-30,Visit,0,Organic,APAC
+899,2023-05-29,Qualified Lead,0,Google Ads,US
+900,2023-05-29,Signup,0,Email,EU
+901,2023-12-16,Visit,0,Email,EU
+902,2023-12-04,Signup,0,Referral,US
+903,2023-01-06,Signup,0,Google Ads,APAC
+904,2023-01-21,Visit,0,Referral,US
+905,2023-06-13,Qualified Lead,0,Email,US
+906,2023-01-28,Qualified Lead,0,Organic,US
+907,2023-04-10,Visit,0,Organic,EU
+908,2023-08-29,Signup,0,Email,EU
+909,2023-04-08,Visit,0,Google Ads,EU
+910,2023-06-16,Visit,0,Referral,US
+911,2023-07-21,Visit,0,Referral,EU
+912,2023-06-21,Visit,0,Organic,APAC
+913,2023-05-14,Proposal,0,Google Ads,EU
+914,2023-05-15,Visit,0,Email,EU
+915,2023-08-24,Signup,0,Referral,US
+916,2023-04-28,Visit,0,Email,EU
+917,2023-10-28,Visit,0,Organic,APAC
+918,2023-12-28,Qualified Lead,0,Organic,US
+919,2023-03-10,Signup,0,Google Ads,US
+920,2023-10-22,Visit,0,Referral,US
+921,2023-07-06,Visit,0,Organic,APAC
+922,2023-05-25,Qualified Lead,0,Email,US
+923,2023-08-16,Visit,0,Referral,EU
+924,2023-08-12,Signup,0,Organic,US
+925,2023-05-29,Qualified Lead,0,Email,APAC
+926,2023-04-08,Proposal,0,Referral,US
+927,2023-11-08,Visit,0,Organic,APAC
+928,2023-03-27,Visit,0,Email,US
+929,2023-05-24,Visit,0,Organic,US
+930,2023-11-29,Signup,0,Email,EU
+931,2023-07-18,Signup,0,Organic,EU
+932,2023-05-04,Closed Won,1591,Referral,US
+933,2023-04-21,Proposal,0,Referral,APAC
+934,2023-03-08,Visit,0,Email,APAC
+935,2023-11-22,Signup,0,Email,APAC
+936,2023-07-30,Qualified Lead,0,Organic,APAC
+937,2023-09-08,Signup,0,Referral,US
+938,2023-01-09,Visit,0,Organic,US
+939,2023-05-14,Qualified Lead,0,Email,EU
+940,2023-11-25,Visit,0,Google Ads,APAC
+941,2023-01-21,Closed Won,9611,Email,APAC
+942,2023-04-16,Visit,0,Organic,EU
+943,2023-07-24,Qualified Lead,0,Referral,EU
+944,2023-09-29,Proposal,0,Organic,EU
+945,2023-07-21,Visit,0,Google Ads,US
+946,2023-02-24,Visit,0,Google Ads,EU
+947,2023-10-03,Signup,0,Email,APAC
+948,2023-09-18,Qualified Lead,0,Email,EU
+949,2023-03-25,Closed Won,18673,Organic,EU
+950,2023-05-18,Signup,0,Google Ads,EU
+951,2023-01-19,Visit,0,Google Ads,US
+952,2023-08-22,Qualified Lead,0,Referral,APAC
+953,2023-10-07,Visit,0,Google Ads,APAC
+954,2023-02-12,Visit,0,Email,US
+955,2023-04-14,Visit,0,Referral,EU
+956,2023-02-15,Closed Won,13183,Organic,APAC
+957,2023-04-07,Proposal,0,Google Ads,EU
+958,2023-05-28,Qualified Lead,0,Organic,APAC
+959,2023-12-24,Proposal,0,Google Ads,US
+960,2023-06-11,Proposal,0,Organic,US
+961,2023-06-27,Visit,0,Referral,EU
+962,2023-09-13,Visit,0,Referral,US
+963,2023-05-12,Visit,0,Email,EU
+964,2023-10-30,Qualified Lead,0,Google Ads,EU
+965,2023-02-12,Qualified Lead,0,Referral,EU
+966,2023-06-17,Qualified Lead,0,Referral,APAC
+967,2023-07-15,Closed Won,10548,Organic,US
+968,2023-08-14,Proposal,0,Organic,US
+969,2023-05-25,Visit,0,Google Ads,EU
+970,2023-12-14,Qualified Lead,0,Email,EU
+971,2023-04-16,Qualified Lead,0,Email,US
+972,2023-12-19,Signup,0,Organic,EU
+973,2023-12-20,Closed Won,18511,Email,APAC
+974,2023-10-16,Closed Won,18904,Email,US
+975,2023-09-21,Qualified Lead,0,Referral,EU
+976,2023-03-11,Visit,0,Organic,EU
+977,2023-04-25,Signup,0,Google Ads,APAC
+978,2023-11-27,Proposal,0,Referral,APAC
+979,2023-11-01,Qualified Lead,0,Referral,EU
+980,2023-05-09,Qualified Lead,0,Google Ads,EU
+981,2023-07-06,Visit,0,Email,EU
+982,2023-02-06,Proposal,0,Organic,APAC
+983,2023-11-10,Visit,0,Referral,APAC
+984,2023-07-26,Signup,0,Referral,APAC
+985,2023-02-23,Visit,0,Google Ads,US
+986,2023-09-06,Visit,0,Organic,US
+987,2023-05-02,Visit,0,Google Ads,US
+988,2023-06-11,Qualified Lead,0,Organic,APAC
+989,2023-08-06,Visit,0,Google Ads,APAC
+990,2023-12-20,Signup,0,Google Ads,APAC
+991,2023-10-21,Visit,0,Google Ads,US
+992,2023-07-02,Qualified Lead,0,Organic,APAC
+993,2023-09-23,Visit,0,Organic,US
+994,2023-03-08,Signup,0,Referral,EU
+995,2023-01-03,Signup,0,Google Ads,EU
+996,2023-01-15,Signup,0,Email,APAC
+997,2023-10-24,Proposal,0,Organic,US
+998,2023-06-14,Qualified Lead,0,Email,APAC
+999,2023-01-27,Visit,0,Organic,APAC
+1000,2023-09-24,Signup,0,Email,US
+1001,2023-09-10,Visit,0,Organic,EU
+1002,2023-03-02,Proposal,0,Email,US
+1003,2023-07-11,Closed Won,13057,Referral,EU
+1004,2023-08-25,Visit,0,Referral,US
+1005,2023-04-02,Proposal,0,Referral,APAC
+1006,2023-01-12,Qualified Lead,0,Google Ads,US
+1007,2023-12-07,Visit,0,Email,US
+1008,2023-07-17,Signup,0,Referral,APAC
+1009,2023-03-16,Visit,0,Google Ads,APAC
+1010,2023-05-01,Qualified Lead,0,Referral,EU
+1011,2023-11-05,Qualified Lead,0,Email,US
+1012,2023-04-13,Qualified Lead,0,Organic,US
+1013,2023-01-25,Signup,0,Email,US
+1014,2023-02-25,Visit,0,Referral,EU
+1015,2023-01-07,Visit,0,Email,US
+1016,2023-12-21,Visit,0,Referral,APAC
+1017,2023-04-20,Visit,0,Google Ads,EU
+1018,2023-05-05,Qualified Lead,0,Email,EU
+1019,2023-07-30,Visit,0,Google Ads,US
+1020,2023-01-02,Proposal,0,Google Ads,US
+1021,2023-02-02,Visit,0,Organic,APAC
+1022,2023-11-24,Qualified Lead,0,Organic,APAC
+1023,2023-04-15,Visit,0,Organic,US
+1024,2023-09-18,Proposal,0,Organic,US
+1025,2023-04-27,Proposal,0,Organic,APAC
+1026,2023-11-15,Signup,0,Organic,APAC
+1027,2024-01-01,Visit,0,Organic,US
+1028,2023-04-06,Signup,0,Google Ads,APAC
+1029,2023-12-13,Qualified Lead,0,Organic,US
+1030,2023-03-30,Closed Won,4661,Organic,US
+1031,2023-10-19,Signup,0,Organic,APAC
+1032,2023-06-29,Visit,0,Google Ads,US
+1033,2023-01-25,Visit,0,Referral,APAC
+1034,2023-06-09,Signup,0,Email,APAC
+1035,2023-02-21,Visit,0,Email,US
+1036,2023-03-30,Qualified Lead,0,Google Ads,EU
+1037,2023-07-03,Qualified Lead,0,Google Ads,APAC
+1038,2023-06-07,Signup,0,Organic,APAC
+1039,2023-11-25,Qualified Lead,0,Organic,EU
+1040,2023-06-29,Signup,0,Google Ads,US
+1041,2023-02-09,Qualified Lead,0,Organic,EU
+1042,2023-07-05,Proposal,0,Organic,US
+1043,2023-01-29,Visit,0,Referral,APAC
+1044,2023-04-06,Visit,0,Google Ads,US
+1045,2023-10-22,Visit,0,Google Ads,APAC
+1046,2023-04-19,Visit,0,Organic,APAC
+1047,2023-10-18,Signup,0,Organic,US
+1048,2023-11-21,Visit,0,Organic,EU
+1049,2023-03-19,Visit,0,Google Ads,APAC
+1050,2023-06-07,Signup,0,Google Ads,APAC
+1051,2023-04-30,Signup,0,Referral,EU
+1052,2023-02-18,Visit,0,Email,EU
+1053,2023-07-31,Qualified Lead,0,Google Ads,EU
+1054,2023-05-02,Signup,0,Organic,US
+1055,2023-07-08,Visit,0,Referral,US
+1056,2023-11-04,Qualified Lead,0,Email,US
+1057,2023-04-01,Closed Won,4038,Referral,US
+1058,2023-06-30,Qualified Lead,0,Referral,APAC
+1059,2023-08-09,Signup,0,Email,EU
+1060,2023-10-12,Visit,0,Referral,EU
+1061,2023-01-27,Visit,0,Email,EU
+1062,2023-07-21,Visit,0,Organic,US
+1063,2023-10-06,Qualified Lead,0,Organic,US
+1064,2023-09-18,Signup,0,Email,APAC
+1065,2023-06-29,Visit,0,Email,APAC
+1066,2023-11-12,Proposal,0,Organic,EU
+1067,2023-09-29,Signup,0,Organic,APAC
+1068,2023-12-23,Proposal,0,Referral,EU
+1069,2023-06-21,Visit,0,Organic,US
+1070,2023-06-24,Proposal,0,Google Ads,US
+1071,2023-11-22,Closed Won,6451,Organic,EU
+1072,2023-06-30,Signup,0,Email,APAC
+1073,2023-08-24,Visit,0,Email,EU
+1074,2023-02-02,Proposal,0,Email,US
+1075,2023-05-12,Proposal,0,Email,EU
+1076,2023-05-21,Signup,0,Referral,EU
+1077,2023-09-04,Visit,0,Email,US
+1078,2023-10-01,Qualified Lead,0,Email,EU
+1079,2023-05-29,Visit,0,Organic,APAC
+1080,2023-10-18,Closed Won,13603,Email,EU
+1081,2023-03-01,Visit,0,Referral,US
+1082,2023-05-23,Visit,0,Google Ads,EU
+1083,2023-07-09,Visit,0,Referral,US
+1084,2023-11-04,Visit,0,Organic,US
+1085,2023-05-06,Qualified Lead,0,Referral,US
+1086,2023-08-03,Proposal,0,Email,US
+1087,2023-01-02,Qualified Lead,0,Organic,APAC
+1088,2023-04-11,Signup,0,Email,US
+1089,2023-10-06,Visit,0,Google Ads,APAC
+1090,2023-05-30,Signup,0,Google Ads,US
+1091,2023-11-29,Visit,0,Referral,EU
+1092,2023-11-22,Qualified Lead,0,Referral,US
+1093,2023-06-04,Visit,0,Email,APAC
+1094,2023-03-17,Qualified Lead,0,Google Ads,US
+1095,2023-11-02,Visit,0,Email,US
+1096,2023-12-11,Qualified Lead,0,Organic,US
+1097,2023-05-23,Visit,0,Google Ads,US
+1098,2023-11-18,Closed Won,11834,Referral,APAC
+1099,2023-10-05,Visit,0,Referral,APAC
+1100,2023-01-01,Signup,0,Organic,APAC
+1101,2023-01-17,Visit,0,Email,EU
+1102,2023-03-24,Signup,0,Google Ads,APAC
+1103,2023-01-21,Signup,0,Organic,APAC
+1104,2023-11-01,Visit,0,Organic,US
+1105,2023-04-10,Proposal,0,Organic,US
+1106,2023-12-12,Qualified Lead,0,Google Ads,APAC
+1107,2023-04-08,Closed Won,12128,Google Ads,APAC
+1108,2023-09-15,Visit,0,Organic,EU
+1109,2023-04-28,Visit,0,Email,EU
+1110,2023-11-27,Visit,0,Google Ads,APAC
+1111,2023-02-14,Proposal,0,Email,US
+1112,2023-02-01,Proposal,0,Organic,APAC
+1113,2023-05-25,Visit,0,Organic,US
+1114,2023-01-02,Qualified Lead,0,Google Ads,APAC
+1115,2023-11-29,Proposal,0,Google Ads,US
+1116,2023-10-18,Signup,0,Organic,US
+1117,2023-11-21,Signup,0,Referral,APAC
+1118,2023-01-05,Qualified Lead,0,Organic,US
+1119,2023-10-17,Proposal,0,Email,US
+1120,2023-11-24,Qualified Lead,0,Referral,US
+1121,2023-04-01,Visit,0,Email,APAC
+1122,2023-11-10,Signup,0,Referral,EU
+1123,2023-05-27,Closed Won,12350,Organic,US
+1124,2023-03-12,Visit,0,Google Ads,US
+1125,2023-11-26,Qualified Lead,0,Organic,US
+1126,2023-03-22,Visit,0,Organic,EU
+1127,2023-02-23,Visit,0,Google Ads,US
+1128,2023-05-15,Closed Won,14475,Google Ads,US
+1129,2023-05-27,Proposal,0,Referral,EU
+1130,2023-03-14,Signup,0,Referral,EU
+1131,2023-02-28,Signup,0,Referral,EU
+1132,2023-10-29,Proposal,0,Organic,US
+1133,2023-07-10,Signup,0,Google Ads,APAC
+1134,2023-07-05,Qualified Lead,0,Organic,EU
+1135,2023-11-27,Qualified Lead,0,Referral,EU
+1136,2023-01-24,Visit,0,Google Ads,APAC
+1137,2023-07-02,Signup,0,Email,US
+1138,2023-01-24,Visit,0,Email,APAC
+1139,2023-12-17,Qualified Lead,0,Organic,EU
+1140,2023-08-25,Signup,0,Google Ads,US
+1141,2023-07-29,Signup,0,Referral,APAC
+1142,2023-01-28,Signup,0,Google Ads,APAC
+1143,2023-10-14,Signup,0,Referral,EU
+1144,2023-12-27,Qualified Lead,0,Organic,APAC
+1145,2023-02-16,Signup,0,Organic,US
+1146,2023-03-09,Qualified Lead,0,Google Ads,US
+1147,2023-06-07,Visit,0,Email,US
+1148,2023-09-28,Signup,0,Referral,EU
+1149,2023-02-28,Qualified Lead,0,Organic,APAC
+1150,2023-09-27,Visit,0,Email,US
+1151,2023-06-15,Visit,0,Organic,APAC
+1152,2023-08-27,Proposal,0,Organic,APAC
+1153,2023-07-01,Signup,0,Organic,EU
+1154,2023-01-08,Proposal,0,Email,APAC
+1155,2023-05-04,Qualified Lead,0,Referral,APAC
+1156,2023-05-18,Qualified Lead,0,Organic,US
+1157,2023-07-10,Qualified Lead,0,Google Ads,EU
+1158,2023-02-04,Signup,0,Email,APAC
+1159,2023-08-26,Visit,0,Referral,EU
+1160,2023-09-17,Signup,0,Google Ads,APAC
+1161,2023-03-25,Visit,0,Email,EU
+1162,2023-03-14,Visit,0,Referral,US
+1163,2023-11-12,Proposal,0,Organic,US
+1164,2023-08-25,Visit,0,Organic,EU
+1165,2023-12-01,Visit,0,Google Ads,EU
+1166,2023-09-21,Visit,0,Google Ads,EU
+1167,2023-08-20,Signup,0,Organic,APAC
+1168,2023-09-22,Qualified Lead,0,Google Ads,US
+1169,2023-09-03,Visit,0,Google Ads,APAC
+1170,2023-09-27,Closed Won,5755,Google Ads,APAC
+1171,2023-09-08,Qualified Lead,0,Google Ads,US
+1172,2023-08-16,Closed Won,16795,Organic,US
+1173,2023-08-07,Qualified Lead,0,Organic,US
+1174,2023-11-09,Signup,0,Organic,US
+1175,2023-06-20,Qualified Lead,0,Email,APAC
+1176,2023-11-09,Visit,0,Email,US
+1177,2023-04-27,Qualified Lead,0,Google Ads,APAC
+1178,2023-04-16,Closed Won,10523,Email,EU
+1179,2023-12-14,Closed Won,693,Email,US
+1180,2023-07-30,Visit,0,Email,APAC
+1181,2023-08-12,Signup,0,Google Ads,EU
+1182,2023-08-15,Signup,0,Email,EU
+1183,2023-08-06,Qualified Lead,0,Organic,EU
+1184,2023-07-07,Signup,0,Referral,EU
+1185,2023-03-30,Visit,0,Referral,EU
+1186,2023-08-18,Closed Won,15151,Referral,EU
+1187,2023-06-20,Proposal,0,Organic,EU
+1188,2023-02-13,Signup,0,Google Ads,APAC
+1189,2023-10-31,Qualified Lead,0,Google Ads,EU
+1190,2023-05-27,Signup,0,Email,US
+1191,2023-10-19,Closed Won,7367,Email,APAC
+1192,2023-07-06,Signup,0,Organic,APAC
+1193,2023-10-03,Signup,0,Email,APAC
+1194,2023-03-18,Visit,0,Referral,US
+1195,2023-07-17,Visit,0,Google Ads,EU
+1196,2023-01-31,Signup,0,Organic,EU
+1197,2023-03-27,Visit,0,Referral,US
+1198,2023-05-28,Closed Won,17952,Email,APAC
+1199,2023-01-25,Visit,0,Referral,APAC
+1200,2023-09-23,Signup,0,Organic,APAC
+1201,2023-10-11,Proposal,0,Referral,US
+1202,2023-11-08,Visit,0,Referral,APAC
+1203,2023-11-06,Proposal,0,Email,US
+1204,2023-09-30,Signup,0,Google Ads,APAC
+1205,2023-01-30,Visit,0,Organic,US
+1206,2023-02-05,Visit,0,Referral,US
+1207,2023-07-22,Signup,0,Google Ads,EU
+1208,2023-01-06,Visit,0,Referral,EU
+1209,2023-03-31,Visit,0,Google Ads,EU
+1210,2023-11-02,Signup,0,Referral,US
+1211,2023-04-19,Visit,0,Organic,APAC
+1212,2023-11-24,Visit,0,Organic,EU
+1213,2023-07-29,Signup,0,Organic,APAC
+1214,2023-12-27,Qualified Lead,0,Referral,EU
+1215,2023-02-06,Qualified Lead,0,Organic,EU
+1216,2023-12-12,Qualified Lead,0,Email,APAC
+1217,2023-06-05,Signup,0,Referral,APAC
+1218,2023-04-30,Visit,0,Referral,EU
+1219,2023-05-27,Qualified Lead,0,Google Ads,US
+1220,2023-11-25,Signup,0,Google Ads,APAC
+1221,2023-12-15,Proposal,0,Email,EU
+1222,2023-06-07,Signup,0,Organic,APAC
+1223,2023-06-17,Signup,0,Referral,EU
+1224,2023-03-20,Proposal,0,Referral,APAC
+1225,2023-04-07,Visit,0,Referral,EU
+1226,2023-08-10,Visit,0,Referral,APAC
+1227,2023-12-18,Visit,0,Referral,US
+1228,2023-05-29,Signup,0,Organic,APAC
+1229,2023-01-04,Visit,0,Referral,US
+1230,2023-11-15,Qualified Lead,0,Referral,EU
+1231,2023-01-11,Visit,0,Referral,EU
+1232,2023-08-05,Qualified Lead,0,Referral,APAC
+1233,2023-03-23,Visit,0,Email,EU
+1234,2023-04-12,Visit,0,Google Ads,EU
+1235,2023-04-23,Signup,0,Google Ads,EU
+1236,2023-03-15,Signup,0,Referral,US
+1237,2023-05-07,Visit,0,Email,US
+1238,2023-06-10,Qualified Lead,0,Organic,APAC
+1239,2023-03-08,Qualified Lead,0,Organic,EU
+1240,2023-08-22,Visit,0,Email,EU
+1241,2023-06-19,Signup,0,Organic,EU
+1242,2023-08-19,Visit,0,Email,US
+1243,2023-04-23,Visit,0,Email,EU
+1244,2023-01-20,Signup,0,Organic,US
+1245,2023-06-16,Signup,0,Email,EU
+1246,2023-09-20,Signup,0,Email,US
+1247,2023-05-03,Signup,0,Google Ads,US
+1248,2023-11-08,Closed Won,6991,Email,US
+1249,2023-02-09,Signup,0,Referral,US
+1250,2023-09-18,Visit,0,Organic,US
+1251,2023-11-15,Visit,0,Referral,EU
+1252,2023-11-30,Signup,0,Referral,EU
+1253,2023-08-23,Signup,0,Referral,EU
+1254,2023-05-22,Visit,0,Email,EU
+1255,2023-11-28,Signup,0,Google Ads,APAC
+1256,2023-05-30,Signup,0,Email,EU
+1257,2023-05-24,Qualified Lead,0,Organic,EU
+1258,2023-11-19,Qualified Lead,0,Organic,US
+1259,2023-02-13,Visit,0,Google Ads,APAC
+1260,2023-05-23,Visit,0,Email,US
+1261,2023-01-14,Proposal,0,Email,APAC
+1262,2023-06-02,Signup,0,Google Ads,APAC
+1263,2023-11-24,Qualified Lead,0,Email,US
+1264,2023-02-08,Qualified Lead,0,Email,APAC
+1265,2023-05-12,Signup,0,Google Ads,EU
+1266,2023-01-28,Signup,0,Referral,APAC
+1267,2023-05-14,Qualified Lead,0,Organic,EU
+1268,2023-10-16,Visit,0,Google Ads,US
+1269,2023-08-12,Proposal,0,Organic,EU
+1270,2023-07-04,Signup,0,Google Ads,US
+1271,2023-04-15,Signup,0,Referral,US
+1272,2023-04-23,Qualified Lead,0,Referral,APAC
+1273,2023-07-19,Signup,0,Google Ads,APAC
+1274,2023-12-05,Qualified Lead,0,Organic,APAC
+1275,2023-12-09,Signup,0,Referral,EU
+1276,2023-07-09,Proposal,0,Email,EU
+1277,2023-11-06,Visit,0,Email,US
+1278,2023-10-26,Signup,0,Organic,EU
+1279,2023-01-31,Visit,0,Referral,EU
+1280,2023-08-13,Signup,0,Organic,US
+1281,2023-08-24,Visit,0,Organic,US
+1282,2023-04-22,Qualified Lead,0,Organic,US
+1283,2023-08-15,Visit,0,Email,US
+1284,2023-04-04,Visit,0,Email,EU
+1285,2023-10-19,Visit,0,Referral,US
+1286,2023-10-29,Signup,0,Email,EU
+1287,2023-08-02,Qualified Lead,0,Email,EU
+1288,2023-05-20,Qualified Lead,0,Referral,US
+1289,2023-01-08,Closed Won,5100,Google Ads,APAC
+1290,2023-07-05,Signup,0,Google Ads,US
+1291,2023-02-25,Visit,0,Email,EU
+1292,2023-09-04,Closed Won,16899,Referral,EU
+1293,2023-03-30,Visit,0,Email,US
+1294,2023-02-11,Visit,0,Referral,APAC
+1295,2023-04-12,Signup,0,Email,APAC
+1296,2023-06-28,Qualified Lead,0,Referral,EU
+1297,2023-09-16,Visit,0,Google Ads,APAC
+1298,2023-02-26,Qualified Lead,0,Organic,US
+1299,2023-09-19,Visit,0,Referral,APAC
+1300,2023-11-15,Signup,0,Organic,EU
+1301,2023-02-15,Proposal,0,Referral,US
+1302,2023-02-27,Visit,0,Organic,EU
+1303,2023-04-01,Visit,0,Email,EU
+1304,2023-12-13,Qualified Lead,0,Referral,US
+1305,2023-01-24,Visit,0,Google Ads,APAC
+1306,2023-09-03,Signup,0,Organic,US
+1307,2023-04-21,Visit,0,Email,APAC
+1308,2023-03-29,Proposal,0,Email,US
+1309,2023-09-05,Visit,0,Organic,APAC
+1310,2023-09-04,Signup,0,Google Ads,APAC
+1311,2023-12-04,Visit,0,Email,EU
+1312,2023-09-09,Signup,0,Referral,US
+1313,2023-12-13,Qualified Lead,0,Google Ads,US
+1314,2023-02-20,Visit,0,Google Ads,EU
+1315,2023-10-15,Visit,0,Google Ads,APAC
+1316,2023-10-10,Qualified Lead,0,Email,US
+1317,2023-03-16,Signup,0,Organic,EU
+1318,2023-11-22,Proposal,0,Organic,EU
+1319,2023-01-29,Signup,0,Referral,US
+1320,2023-04-17,Signup,0,Referral,APAC
+1321,2023-10-20,Signup,0,Google Ads,APAC
+1322,2023-04-08,Proposal,0,Organic,US
+1323,2023-11-19,Visit,0,Referral,US
+1324,2023-03-27,Qualified Lead,0,Email,APAC
+1325,2023-12-02,Visit,0,Organic,EU
+1326,2023-08-18,Qualified Lead,0,Google Ads,EU
+1327,2023-01-08,Qualified Lead,0,Organic,US
+1328,2023-11-28,Signup,0,Google Ads,APAC
+1329,2023-05-30,Proposal,0,Organic,APAC
+1330,2023-05-18,Visit,0,Organic,EU
+1331,2023-07-29,Signup,0,Google Ads,EU
+1332,2023-05-27,Visit,0,Organic,APAC
+1333,2023-05-30,Proposal,0,Google Ads,EU
+1334,2023-06-15,Signup,0,Organic,US
+1335,2023-04-09,Visit,0,Email,US
+1336,2023-05-23,Signup,0,Google Ads,APAC
+1337,2023-03-23,Qualified Lead,0,Email,EU
+1338,2023-09-30,Visit,0,Email,US
+1339,2023-09-21,Signup,0,Organic,APAC
+1340,2023-12-13,Visit,0,Organic,APAC
+1341,2023-04-08,Qualified Lead,0,Organic,US
+1342,2023-03-26,Visit,0,Google Ads,EU
+1343,2023-08-25,Signup,0,Google Ads,APAC
+1344,2023-02-16,Proposal,0,Google Ads,US
+1345,2023-09-24,Signup,0,Email,APAC
+1346,2023-01-07,Qualified Lead,0,Email,US
+1347,2023-09-09,Visit,0,Google Ads,EU
+1348,2023-04-25,Proposal,0,Organic,US
+1349,2023-05-02,Visit,0,Referral,EU
+1350,2023-05-26,Visit,0,Google Ads,EU
+1351,2023-05-09,Qualified Lead,0,Referral,APAC
+1352,2023-09-21,Qualified Lead,0,Organic,EU
+1353,2023-08-29,Visit,0,Email,APAC
+1354,2023-05-04,Visit,0,Referral,US
+1355,2023-03-24,Proposal,0,Email,US
+1356,2023-11-05,Proposal,0,Google Ads,EU
+1357,2023-06-23,Qualified Lead,0,Referral,APAC
+1358,2023-01-22,Qualified Lead,0,Google Ads,US
+1359,2023-04-30,Proposal,0,Organic,EU
+1360,2023-02-16,Qualified Lead,0,Organic,US
+1361,2023-01-01,Qualified Lead,0,Google Ads,EU
+1362,2023-08-20,Signup,0,Referral,APAC
+1363,2023-04-21,Visit,0,Organic,EU
+1364,2023-02-21,Visit,0,Google Ads,EU
+1365,2023-06-28,Visit,0,Referral,US
+1366,2023-11-02,Proposal,0,Google Ads,APAC
+1367,2023-06-24,Visit,0,Referral,US
+1368,2023-04-11,Visit,0,Organic,APAC
+1369,2023-04-23,Qualified Lead,0,Organic,US
+1370,2023-05-27,Visit,0,Google Ads,US
+1371,2023-02-08,Signup,0,Email,APAC
+1372,2023-11-22,Qualified Lead,0,Google Ads,US
+1373,2023-10-09,Visit,0,Referral,APAC
+1374,2023-10-10,Qualified Lead,0,Google Ads,APAC
+1375,2023-08-18,Visit,0,Organic,APAC
+1376,2023-10-07,Qualified Lead,0,Google Ads,EU
+1377,2023-12-23,Proposal,0,Referral,EU
+1378,2023-11-05,Signup,0,Organic,US
+1379,2023-11-06,Proposal,0,Referral,EU
+1380,2023-09-25,Visit,0,Google Ads,APAC
+1381,2023-09-05,Visit,0,Email,US
+1382,2023-12-19,Signup,0,Organic,APAC
+1383,2023-06-11,Visit,0,Google Ads,APAC
+1384,2023-11-26,Visit,0,Google Ads,EU
+1385,2023-08-26,Visit,0,Referral,EU
+1386,2023-01-10,Visit,0,Organic,APAC
+1387,2023-10-01,Visit,0,Google Ads,US
+1388,2023-09-17,Visit,0,Google Ads,APAC
+1389,2023-11-14,Visit,0,Referral,EU
+1390,2023-07-03,Visit,0,Organic,US
+1391,2023-12-29,Qualified Lead,0,Google Ads,APAC
+1392,2024-01-01,Visit,0,Organic,APAC
+1393,2023-06-07,Visit,0,Google Ads,EU
+1394,2023-09-22,Qualified Lead,0,Referral,APAC
+1395,2023-02-20,Visit,0,Email,APAC
+1396,2023-01-01,Visit,0,Organic,US
+1397,2023-02-10,Visit,0,Referral,US
+1398,2023-09-17,Visit,0,Referral,US
+1399,2023-08-02,Signup,0,Referral,US
+1400,2023-12-27,Signup,0,Google Ads,EU
+1401,2023-04-15,Closed Won,4319,Email,US
+1402,2023-11-06,Visit,0,Email,EU
+1403,2023-03-25,Visit,0,Organic,US
+1404,2024-01-01,Signup,0,Organic,APAC
+1405,2023-04-02,Visit,0,Organic,US
+1406,2023-05-13,Proposal,0,Email,APAC
+1407,2023-03-22,Signup,0,Email,APAC
+1408,2023-07-10,Signup,0,Referral,APAC
+1409,2023-04-02,Signup,0,Organic,APAC
+1410,2023-01-25,Visit,0,Google Ads,US
+1411,2023-07-11,Qualified Lead,0,Google Ads,EU
+1412,2023-02-23,Signup,0,Referral,EU
+1413,2023-08-12,Visit,0,Organic,EU
+1414,2023-06-02,Visit,0,Organic,APAC
+1415,2023-12-23,Qualified Lead,0,Organic,APAC
+1416,2023-11-07,Qualified Lead,0,Organic,EU
+1417,2023-03-06,Visit,0,Organic,EU
+1418,2023-01-31,Signup,0,Referral,EU
+1419,2023-02-15,Signup,0,Google Ads,US
+1420,2023-04-30,Visit,0,Google Ads,APAC
+1421,2023-05-28,Qualified Lead,0,Email,US
+1422,2023-05-18,Visit,0,Email,APAC
+1423,2023-12-09,Signup,0,Email,US
+1424,2023-06-25,Qualified Lead,0,Google Ads,APAC
+1425,2023-08-18,Visit,0,Referral,EU
+1426,2023-09-06,Signup,0,Organic,APAC
+1427,2023-07-23,Visit,0,Organic,APAC
+1428,2023-06-11,Visit,0,Email,EU
+1429,2023-03-20,Visit,0,Organic,US
+1430,2023-05-20,Qualified Lead,0,Email,APAC
+1431,2023-05-13,Visit,0,Referral,APAC
+1432,2023-02-08,Visit,0,Organic,EU
+1433,2023-10-25,Visit,0,Referral,EU
+1434,2023-02-09,Visit,0,Organic,EU
+1435,2023-09-10,Visit,0,Referral,US
+1436,2023-11-03,Closed Won,10984,Organic,EU
+1437,2023-05-13,Visit,0,Organic,US
+1438,2023-02-04,Closed Won,3514,Google Ads,APAC
+1439,2023-03-25,Signup,0,Referral,APAC
+1440,2023-05-16,Visit,0,Google Ads,US
+1441,2023-07-10,Qualified Lead,0,Organic,US
+1442,2023-03-27,Visit,0,Google Ads,US
+1443,2023-04-25,Signup,0,Organic,APAC
+1444,2023-03-07,Visit,0,Email,APAC
+1445,2023-05-07,Signup,0,Google Ads,EU
+1446,2023-04-09,Signup,0,Email,EU
+1447,2023-12-22,Proposal,0,Email,EU
+1448,2023-06-25,Visit,0,Email,US
+1449,2023-07-19,Visit,0,Email,EU
+1450,2023-02-22,Visit,0,Email,APAC
+1451,2023-05-10,Signup,0,Referral,EU
+1452,2023-05-02,Signup,0,Email,US
+1453,2023-09-02,Qualified Lead,0,Email,APAC
+1454,2023-12-16,Qualified Lead,0,Email,APAC
+1455,2023-10-08,Signup,0,Google Ads,EU
+1456,2023-08-21,Visit,0,Referral,EU
+1457,2023-02-27,Qualified Lead,0,Referral,US
+1458,2023-06-17,Visit,0,Google Ads,APAC
+1459,2023-06-20,Qualified Lead,0,Organic,APAC
+1460,2023-03-24,Visit,0,Referral,APAC
+1461,2023-01-11,Visit,0,Google Ads,EU
+1462,2023-06-10,Signup,0,Email,EU
+1463,2023-01-04,Closed Won,16852,Referral,APAC
+1464,2023-08-01,Proposal,0,Organic,APAC
+1465,2023-04-07,Signup,0,Organic,APAC
+1466,2023-02-24,Qualified Lead,0,Referral,US
+1467,2023-03-29,Signup,0,Email,EU
+1468,2023-04-25,Visit,0,Referral,US
+1469,2023-08-20,Visit,0,Email,US
+1470,2023-02-02,Signup,0,Google Ads,US
+1471,2023-08-02,Qualified Lead,0,Google Ads,APAC
+1472,2023-07-31,Signup,0,Referral,US
+1473,2023-08-31,Visit,0,Email,EU
+1474,2023-05-17,Visit,0,Referral,US
+1475,2023-02-19,Visit,0,Google Ads,EU
+1476,2023-02-15,Qualified Lead,0,Organic,APAC
+1477,2023-11-07,Qualified Lead,0,Google Ads,EU
+1478,2023-01-17,Visit,0,Email,EU
+1479,2023-03-08,Proposal,0,Email,US
+1480,2023-04-17,Visit,0,Referral,US
+1481,2023-11-24,Visit,0,Google Ads,EU
+1482,2023-04-08,Signup,0,Email,US
+1483,2023-12-04,Visit,0,Email,EU
+1484,2023-04-20,Visit,0,Email,APAC
+1485,2023-11-18,Proposal,0,Organic,EU
+1486,2023-09-16,Signup,0,Referral,APAC
+1487,2023-04-16,Closed Won,17074,Referral,EU
+1488,2023-12-08,Visit,0,Email,US
+1489,2023-11-24,Qualified Lead,0,Email,APAC
+1490,2023-03-31,Qualified Lead,0,Referral,US
+1491,2023-10-11,Visit,0,Email,EU
+1492,2023-10-24,Visit,0,Referral,US
+1493,2023-08-04,Visit,0,Referral,APAC
+1494,2023-11-13,Visit,0,Email,US
+1495,2023-08-03,Signup,0,Email,APAC
+1496,2023-09-08,Visit,0,Google Ads,EU
+1497,2023-01-03,Qualified Lead,0,Google Ads,EU
+1498,2023-10-20,Qualified Lead,0,Referral,US
+1499,2023-07-30,Proposal,0,Email,US
+1500,2023-01-19,Visit,0,Organic,APAC
+1501,2023-12-18,Signup,0,Email,US
+1502,2023-09-23,Visit,0,Email,APAC
+1503,2023-05-25,Visit,0,Referral,EU
+1504,2023-06-01,Qualified Lead,0,Organic,APAC
+1505,2023-06-06,Qualified Lead,0,Email,APAC
+1506,2023-05-29,Qualified Lead,0,Organic,US
+1507,2023-01-14,Visit,0,Email,APAC
+1508,2023-02-14,Visit,0,Email,US
+1509,2023-04-24,Signup,0,Referral,EU
+1510,2023-03-12,Visit,0,Email,US
+1511,2023-04-30,Visit,0,Referral,EU
+1512,2023-11-24,Signup,0,Google Ads,APAC
+1513,2023-04-22,Signup,0,Referral,EU
+1514,2023-12-14,Visit,0,Google Ads,APAC
+1515,2023-06-23,Visit,0,Email,US
+1516,2023-12-21,Signup,0,Referral,EU
+1517,2023-06-24,Signup,0,Email,US
+1518,2023-03-05,Visit,0,Email,EU
+1519,2023-09-19,Visit,0,Organic,APAC
+1520,2023-02-17,Visit,0,Organic,US
+1521,2023-11-06,Signup,0,Google Ads,EU
+1522,2023-10-17,Signup,0,Organic,US
+1523,2023-12-12,Proposal,0,Referral,US
+1524,2023-12-11,Visit,0,Email,APAC
+1525,2023-04-26,Visit,0,Referral,EU
+1526,2023-03-13,Visit,0,Organic,EU
+1527,2023-06-29,Signup,0,Email,EU
+1528,2023-09-13,Visit,0,Organic,APAC
+1529,2023-04-16,Proposal,0,Referral,US
+1530,2023-10-15,Qualified Lead,0,Google Ads,EU
+1531,2023-05-07,Visit,0,Email,US
+1532,2023-02-23,Qualified Lead,0,Referral,APAC
+1533,2023-05-23,Qualified Lead,0,Google Ads,APAC
+1534,2023-10-25,Visit,0,Organic,US
+1535,2023-02-02,Signup,0,Referral,EU
+1536,2023-05-12,Visit,0,Referral,EU
+1537,2023-06-09,Qualified Lead,0,Google Ads,EU
+1538,2023-07-30,Qualified Lead,0,Email,US
+1539,2023-04-30,Signup,0,Organic,US
+1540,2023-07-22,Visit,0,Email,APAC
+1541,2023-03-15,Visit,0,Referral,APAC
+1542,2023-09-19,Signup,0,Organic,US
+1543,2023-02-27,Signup,0,Google Ads,US
+1544,2023-09-29,Proposal,0,Organic,EU
+1545,2023-07-08,Qualified Lead,0,Email,EU
+1546,2023-10-11,Qualified Lead,0,Organic,US
+1547,2023-06-19,Qualified Lead,0,Referral,APAC
+1548,2023-02-14,Visit,0,Organic,EU
+1549,2023-09-07,Visit,0,Email,US
+1550,2023-07-11,Visit,0,Google Ads,APAC
+1551,2023-04-18,Proposal,0,Google Ads,EU
+1552,2023-03-09,Qualified Lead,0,Google Ads,APAC
+1553,2023-10-15,Visit,0,Email,US
+1554,2023-10-04,Signup,0,Organic,EU
+1555,2023-12-06,Qualified Lead,0,Referral,EU
+1556,2023-03-27,Proposal,0,Organic,APAC
+1557,2023-12-18,Visit,0,Google Ads,EU
+1558,2023-06-10,Qualified Lead,0,Email,APAC
+1559,2023-03-07,Visit,0,Google Ads,US
+1560,2023-01-14,Proposal,0,Organic,EU
+1561,2023-09-23,Qualified Lead,0,Organic,US
+1562,2023-09-09,Closed Won,1516,Email,APAC
+1563,2023-11-20,Signup,0,Referral,EU
+1564,2023-07-02,Signup,0,Google Ads,US
+1565,2023-11-30,Signup,0,Organic,EU
+1566,2023-08-24,Signup,0,Referral,APAC
+1567,2023-04-23,Visit,0,Google Ads,EU
+1568,2023-06-17,Visit,0,Email,EU
+1569,2023-07-01,Proposal,0,Email,EU
+1570,2023-06-06,Closed Won,8336,Referral,US
+1571,2023-07-30,Qualified Lead,0,Organic,US
+1572,2023-11-06,Qualified Lead,0,Referral,APAC
+1573,2023-02-13,Qualified Lead,0,Referral,US
+1574,2023-03-20,Proposal,0,Organic,APAC
+1575,2023-12-07,Visit,0,Organic,EU
+1576,2023-10-16,Signup,0,Referral,APAC
+1577,2023-04-18,Visit,0,Organic,APAC
+1578,2023-11-10,Qualified Lead,0,Google Ads,APAC
+1579,2023-08-03,Signup,0,Email,EU
+1580,2023-01-05,Visit,0,Google Ads,APAC
+1581,2023-05-11,Visit,0,Email,US
+1582,2023-05-23,Proposal,0,Google Ads,EU
+1583,2023-08-15,Visit,0,Google Ads,EU
+1584,2023-01-12,Visit,0,Google Ads,APAC
+1585,2023-07-23,Qualified Lead,0,Organic,APAC
+1586,2023-12-26,Proposal,0,Referral,US
+1587,2023-05-10,Visit,0,Google Ads,US
+1588,2023-11-08,Signup,0,Organic,US
+1589,2023-08-12,Signup,0,Email,APAC
+1590,2023-01-09,Signup,0,Referral,EU
+1591,2023-11-22,Signup,0,Google Ads,APAC
+1592,2023-09-22,Visit,0,Organic,APAC
+1593,2023-04-03,Signup,0,Organic,EU
+1594,2023-05-04,Signup,0,Organic,US
+1595,2023-04-05,Signup,0,Email,US
+1596,2023-03-20,Qualified Lead,0,Organic,APAC
+1597,2023-04-09,Qualified Lead,0,Google Ads,APAC
+1598,2023-06-02,Visit,0,Referral,APAC
+1599,2023-04-30,Visit,0,Google Ads,APAC
+1600,2023-08-06,Signup,0,Google Ads,US
+1601,2023-09-18,Visit,0,Email,US
+1602,2023-12-30,Visit,0,Referral,US
+1603,2023-07-19,Signup,0,Referral,EU
+1604,2023-05-14,Visit,0,Google Ads,EU
+1605,2023-08-07,Signup,0,Google Ads,EU
+1606,2023-09-12,Proposal,0,Organic,US
+1607,2023-03-18,Proposal,0,Organic,US
+1608,2023-03-30,Qualified Lead,0,Organic,EU
+1609,2023-09-19,Visit,0,Referral,EU
+1610,2023-12-28,Visit,0,Google Ads,EU
+1611,2023-07-07,Visit,0,Organic,EU
+1612,2023-01-08,Signup,0,Referral,US
+1613,2023-12-16,Visit,0,Referral,EU
+1614,2023-10-24,Visit,0,Email,EU
+1615,2023-12-27,Visit,0,Organic,EU
+1616,2023-01-19,Visit,0,Google Ads,APAC
+1617,2023-12-14,Visit,0,Email,APAC
+1618,2023-04-26,Qualified Lead,0,Google Ads,APAC
+1619,2023-03-16,Signup,0,Organic,US
+1620,2023-06-09,Visit,0,Google Ads,APAC
+1621,2023-11-23,Signup,0,Organic,APAC
+1622,2023-04-26,Qualified Lead,0,Organic,US
+1623,2023-10-30,Closed Won,9730,Email,APAC
+1624,2023-02-04,Qualified Lead,0,Organic,APAC
+1625,2023-07-30,Signup,0,Google Ads,EU
+1626,2023-11-29,Signup,0,Email,APAC
+1627,2023-11-14,Qualified Lead,0,Organic,APAC
+1628,2023-10-06,Visit,0,Email,APAC
+1629,2023-04-25,Signup,0,Email,US
+1630,2023-12-08,Signup,0,Google Ads,APAC
+1631,2023-12-19,Signup,0,Referral,US
+1632,2023-09-04,Signup,0,Email,APAC
+1633,2023-09-14,Closed Won,10432,Google Ads,APAC
+1634,2023-03-30,Visit,0,Google Ads,US
+1635,2023-03-03,Qualified Lead,0,Google Ads,US
+1636,2023-07-22,Visit,0,Referral,US
+1637,2023-05-26,Visit,0,Organic,EU
+1638,2023-04-26,Proposal,0,Referral,US
+1639,2023-10-01,Proposal,0,Organic,EU
+1640,2023-03-13,Signup,0,Referral,EU
+1641,2023-03-26,Visit,0,Google Ads,US
+1642,2023-05-29,Signup,0,Google Ads,APAC
+1643,2023-03-28,Signup,0,Google Ads,EU
+1644,2023-01-06,Visit,0,Email,APAC
+1645,2023-08-14,Proposal,0,Organic,EU
+1646,2023-08-03,Signup,0,Email,EU
+1647,2023-05-01,Visit,0,Referral,EU
+1648,2023-06-02,Signup,0,Referral,EU
+1649,2023-10-05,Visit,0,Email,US
+1650,2023-05-28,Qualified Lead,0,Google Ads,US
+1651,2023-07-03,Signup,0,Google Ads,US
+1652,2023-12-13,Signup,0,Organic,US
+1653,2023-05-23,Visit,0,Referral,APAC
+1654,2023-08-19,Visit,0,Referral,EU
+1655,2023-06-17,Signup,0,Organic,US
+1656,2023-04-22,Signup,0,Organic,US
+1657,2023-01-03,Qualified Lead,0,Email,APAC
+1658,2023-12-19,Proposal,0,Referral,US
+1659,2023-04-28,Signup,0,Organic,APAC
+1660,2023-08-04,Visit,0,Organic,US
+1661,2023-09-16,Signup,0,Referral,EU
+1662,2023-12-15,Visit,0,Email,APAC
+1663,2023-12-10,Qualified Lead,0,Referral,US
+1664,2023-02-02,Visit,0,Referral,EU
+1665,2023-09-29,Visit,0,Google Ads,APAC
+1666,2023-10-10,Signup,0,Email,US
+1667,2023-01-13,Visit,0,Organic,EU
+1668,2023-04-02,Signup,0,Google Ads,US
+1669,2023-10-13,Proposal,0,Google Ads,EU
+1670,2023-06-24,Signup,0,Email,APAC
+1671,2023-09-04,Signup,0,Email,APAC
+1672,2023-10-06,Qualified Lead,0,Google Ads,US
+1673,2023-05-08,Visit,0,Referral,APAC
+1674,2023-08-27,Visit,0,Organic,US
+1675,2023-07-05,Signup,0,Google Ads,EU
+1676,2023-04-23,Visit,0,Google Ads,US
+1677,2023-02-08,Qualified Lead,0,Google Ads,APAC
+1678,2023-09-20,Visit,0,Google Ads,APAC
+1679,2023-09-24,Signup,0,Referral,EU
+1680,2023-07-22,Visit,0,Organic,US
+1681,2023-02-25,Visit,0,Referral,US
+1682,2023-10-08,Qualified Lead,0,Referral,EU
+1683,2023-01-08,Visit,0,Email,US
+1684,2023-09-18,Signup,0,Organic,APAC
+1685,2023-02-17,Signup,0,Organic,US
+1686,2023-08-01,Visit,0,Email,US
+1687,2023-07-13,Visit,0,Email,EU
+1688,2023-05-03,Qualified Lead,0,Email,EU
+1689,2023-03-02,Visit,0,Organic,EU
+1690,2023-08-07,Visit,0,Organic,APAC
+1691,2023-03-24,Qualified Lead,0,Email,EU
+1692,2023-08-15,Visit,0,Google Ads,US
+1693,2023-04-27,Qualified Lead,0,Google Ads,APAC
+1694,2023-11-13,Signup,0,Organic,US
+1695,2023-04-18,Closed Won,17045,Organic,APAC
+1696,2023-11-16,Visit,0,Organic,EU
+1697,2023-01-21,Qualified Lead,0,Organic,EU
+1698,2023-06-08,Visit,0,Referral,US
+1699,2023-06-04,Closed Won,17031,Google Ads,APAC
+1700,2023-12-09,Visit,0,Email,EU
+1701,2023-05-08,Visit,0,Organic,US
+1702,2023-01-26,Proposal,0,Organic,EU
+1703,2023-06-22,Signup,0,Organic,APAC
+1704,2023-05-30,Closed Won,8205,Email,US
+1705,2023-05-03,Proposal,0,Google Ads,EU
+1706,2023-12-12,Visit,0,Email,APAC
+1707,2023-10-11,Qualified Lead,0,Email,US
+1708,2023-03-19,Signup,0,Organic,US
+1709,2023-12-28,Visit,0,Referral,EU
+1710,2023-02-09,Signup,0,Organic,EU
+1711,2023-08-09,Signup,0,Referral,EU
+1712,2023-05-28,Signup,0,Organic,EU
+1713,2023-08-03,Visit,0,Google Ads,US
+1714,2023-11-08,Proposal,0,Referral,US
+1715,2023-07-23,Visit,0,Referral,EU
+1716,2023-09-03,Proposal,0,Organic,EU
+1717,2023-11-30,Visit,0,Organic,APAC
+1718,2023-05-27,Visit,0,Organic,EU
+1719,2023-05-11,Qualified Lead,0,Organic,US
+1720,2023-01-12,Visit,0,Organic,EU
+1721,2023-04-24,Signup,0,Email,US
+1722,2023-06-09,Visit,0,Google Ads,US
+1723,2023-01-26,Visit,0,Referral,US
+1724,2023-12-06,Proposal,0,Google Ads,EU
+1725,2023-07-07,Signup,0,Organic,US
+1726,2023-07-07,Qualified Lead,0,Email,US
+1727,2023-08-04,Visit,0,Google Ads,EU
+1728,2023-01-26,Visit,0,Google Ads,US
+1729,2023-03-22,Signup,0,Google Ads,EU
+1730,2023-05-11,Proposal,0,Referral,EU
+1731,2023-02-20,Signup,0,Google Ads,US
+1732,2023-11-17,Qualified Lead,0,Organic,APAC
+1733,2023-06-19,Signup,0,Organic,US
+1734,2023-03-11,Visit,0,Referral,APAC
+1735,2023-11-15,Visit,0,Email,US
+1736,2023-11-23,Qualified Lead,0,Organic,EU
+1737,2023-11-08,Signup,0,Email,EU
+1738,2023-07-24,Signup,0,Email,APAC
+1739,2023-01-27,Visit,0,Email,US
+1740,2023-03-15,Visit,0,Email,EU
+1741,2023-09-16,Qualified Lead,0,Organic,US
+1742,2023-06-06,Signup,0,Organic,US
+1743,2023-02-18,Qualified Lead,0,Email,EU
+1744,2023-02-18,Visit,0,Referral,APAC
+1745,2023-05-05,Visit,0,Email,US
+1746,2023-08-17,Visit,0,Google Ads,EU
+1747,2023-07-27,Visit,0,Referral,APAC
+1748,2023-04-04,Proposal,0,Organic,EU
+1749,2023-09-08,Proposal,0,Email,US
+1750,2023-06-13,Visit,0,Email,EU
+1751,2023-10-21,Signup,0,Organic,APAC
+1752,2023-09-09,Proposal,0,Email,EU
+1753,2023-09-24,Visit,0,Organic,US
+1754,2024-01-01,Qualified Lead,0,Email,EU
+1755,2023-09-28,Qualified Lead,0,Email,US
+1756,2023-08-09,Signup,0,Google Ads,US
+1757,2023-06-11,Visit,0,Organic,US
+1758,2023-05-26,Visit,0,Organic,APAC
+1759,2023-08-06,Signup,0,Referral,US
+1760,2023-07-09,Visit,0,Google Ads,US
+1761,2023-03-09,Proposal,0,Google Ads,EU
+1762,2023-06-03,Qualified Lead,0,Email,APAC
+1763,2023-08-11,Signup,0,Organic,US
+1764,2023-04-19,Signup,0,Organic,US
+1765,2023-07-19,Signup,0,Google Ads,APAC
+1766,2023-01-23,Qualified Lead,0,Email,US
+1767,2023-02-11,Qualified Lead,0,Google Ads,US
+1768,2023-05-05,Signup,0,Organic,US
+1769,2023-08-01,Proposal,0,Organic,US
+1770,2023-07-01,Visit,0,Referral,APAC
+1771,2023-08-27,Visit,0,Google Ads,US
+1772,2023-12-22,Visit,0,Organic,US
+1773,2023-02-27,Qualified Lead,0,Email,US
+1774,2023-01-06,Qualified Lead,0,Organic,EU
+1775,2023-05-11,Signup,0,Email,EU
+1776,2023-06-05,Qualified Lead,0,Email,APAC
+1777,2023-07-26,Qualified Lead,0,Organic,APAC
+1778,2023-09-17,Closed Won,4323,Email,US
+1779,2023-05-15,Visit,0,Referral,EU
+1780,2023-01-29,Visit,0,Referral,US
+1781,2023-02-25,Signup,0,Email,US
+1782,2023-09-10,Visit,0,Referral,APAC
+1783,2023-07-03,Signup,0,Google Ads,APAC
+1784,2023-01-31,Closed Won,5193,Referral,APAC
+1785,2023-03-27,Qualified Lead,0,Organic,US
+1786,2023-06-24,Visit,0,Email,EU
+1787,2023-10-06,Signup,0,Email,US
+1788,2023-09-24,Proposal,0,Email,EU
+1789,2023-03-22,Closed Won,3146,Email,EU
+1790,2023-06-30,Signup,0,Organic,EU
+1791,2023-08-23,Visit,0,Referral,US
+1792,2023-01-05,Signup,0,Referral,APAC
+1793,2023-10-20,Visit,0,Email,EU
+1794,2023-08-14,Signup,0,Google Ads,EU
+1795,2023-06-29,Signup,0,Email,APAC
+1796,2023-08-06,Signup,0,Referral,US
+1797,2023-10-02,Visit,0,Referral,EU
+1798,2023-06-18,Signup,0,Referral,APAC
+1799,2023-06-13,Visit,0,Referral,US
+1800,2023-02-23,Proposal,0,Organic,EU
+1801,2023-11-18,Visit,0,Referral,APAC
+1802,2023-09-29,Qualified Lead,0,Organic,US
+1803,2023-11-28,Signup,0,Email,APAC
+1804,2023-09-10,Signup,0,Google Ads,APAC
+1805,2023-10-12,Visit,0,Email,US
+1806,2023-05-10,Visit,0,Organic,US
+1807,2023-02-04,Visit,0,Referral,US
+1808,2023-03-02,Visit,0,Google Ads,EU
+1809,2023-09-10,Visit,0,Google Ads,APAC
+1810,2023-04-13,Visit,0,Referral,EU
+1811,2023-06-02,Visit,0,Referral,EU
+1812,2023-08-19,Visit,0,Email,APAC
+1813,2023-10-23,Qualified Lead,0,Referral,APAC
+1814,2023-09-22,Visit,0,Google Ads,US
+1815,2023-05-26,Qualified Lead,0,Referral,US
+1816,2023-01-31,Signup,0,Email,APAC
+1817,2023-07-12,Visit,0,Referral,US
+1818,2023-11-10,Visit,0,Organic,EU
+1819,2023-12-15,Proposal,0,Email,APAC
+1820,2023-12-18,Visit,0,Organic,APAC
+1821,2023-10-05,Signup,0,Organic,APAC
+1822,2023-12-21,Signup,0,Google Ads,US
+1823,2023-11-27,Visit,0,Email,APAC
+1824,2023-12-12,Visit,0,Organic,US
+1825,2023-01-18,Visit,0,Referral,APAC
+1826,2023-10-24,Visit,0,Google Ads,APAC
+1827,2023-12-05,Signup,0,Organic,US
+1828,2023-05-18,Signup,0,Referral,APAC
+1829,2023-04-26,Signup,0,Referral,APAC
+1830,2023-03-15,Qualified Lead,0,Email,APAC
+1831,2023-06-20,Qualified Lead,0,Referral,APAC
+1832,2023-03-24,Visit,0,Organic,APAC
+1833,2023-08-05,Signup,0,Organic,APAC
+1834,2023-01-29,Proposal,0,Email,EU
+1835,2023-05-08,Signup,0,Organic,APAC
+1836,2023-12-20,Visit,0,Google Ads,APAC
+1837,2023-05-03,Visit,0,Google Ads,US
+1838,2023-08-12,Qualified Lead,0,Email,US
+1839,2023-01-20,Visit,0,Referral,APAC
+1840,2023-11-20,Closed Won,18991,Organic,EU
+1841,2023-06-05,Proposal,0,Organic,EU
+1842,2023-06-03,Closed Won,5418,Referral,EU
+1843,2023-06-17,Proposal,0,Referral,APAC
+1844,2023-04-21,Visit,0,Email,EU
+1845,2023-03-19,Qualified Lead,0,Google Ads,EU
+1846,2023-06-03,Qualified Lead,0,Referral,APAC
+1847,2023-12-06,Proposal,0,Organic,APAC
+1848,2023-09-05,Proposal,0,Referral,US
+1849,2023-12-04,Qualified Lead,0,Google Ads,APAC
+1850,2023-04-13,Visit,0,Google Ads,EU
+1851,2023-05-23,Qualified Lead,0,Email,APAC
+1852,2023-09-17,Proposal,0,Referral,APAC
+1853,2023-08-15,Signup,0,Google Ads,US
+1854,2023-12-31,Proposal,0,Google Ads,EU
+1855,2023-02-09,Signup,0,Referral,EU
+1856,2023-12-22,Visit,0,Referral,APAC
+1857,2023-01-06,Signup,0,Google Ads,APAC
+1858,2023-05-15,Visit,0,Referral,APAC
+1859,2023-06-24,Qualified Lead,0,Referral,EU
+1860,2023-09-12,Proposal,0,Google Ads,US
+1861,2023-03-27,Visit,0,Organic,APAC
+1862,2023-05-17,Visit,0,Organic,APAC
+1863,2023-05-25,Closed Won,5574,Email,EU
+1864,2023-09-09,Visit,0,Referral,EU
+1865,2023-01-15,Proposal,0,Organic,EU
+1866,2023-06-22,Visit,0,Organic,US
+1867,2023-05-17,Signup,0,Organic,EU
+1868,2023-08-09,Signup,0,Referral,APAC
+1869,2023-06-11,Visit,0,Google Ads,EU
+1870,2023-09-18,Signup,0,Email,EU
+1871,2023-09-21,Visit,0,Referral,APAC
+1872,2023-10-08,Signup,0,Google Ads,APAC
+1873,2023-11-30,Signup,0,Google Ads,US
+1874,2023-04-07,Signup,0,Organic,US
+1875,2023-08-21,Signup,0,Organic,APAC
+1876,2023-05-13,Signup,0,Referral,APAC
+1877,2023-12-21,Qualified Lead,0,Organic,EU
+1878,2023-05-10,Qualified Lead,0,Email,EU
+1879,2023-07-18,Visit,0,Email,APAC
+1880,2023-03-04,Proposal,0,Referral,EU
+1881,2023-12-04,Signup,0,Email,US
+1882,2023-11-26,Signup,0,Email,APAC
+1883,2023-03-06,Signup,0,Google Ads,APAC
+1884,2023-12-25,Visit,0,Referral,EU
+1885,2023-09-18,Qualified Lead,0,Google Ads,US
+1886,2023-07-11,Signup,0,Organic,EU
+1887,2023-12-12,Visit,0,Referral,EU
+1888,2023-04-09,Signup,0,Google Ads,APAC
+1889,2023-08-17,Proposal,0,Google Ads,APAC
+1890,2023-09-09,Signup,0,Referral,US
+1891,2023-03-11,Signup,0,Email,US
+1892,2023-08-22,Signup,0,Google Ads,EU
+1893,2023-09-11,Qualified Lead,0,Organic,EU
+1894,2023-12-09,Signup,0,Google Ads,US
+1895,2023-02-07,Signup,0,Referral,US
+1896,2023-05-31,Qualified Lead,0,Referral,EU
+1897,2023-05-24,Visit,0,Organic,US
+1898,2023-04-11,Visit,0,Organic,APAC
+1899,2023-04-29,Qualified Lead,0,Organic,US
+1900,2023-11-11,Visit,0,Google Ads,APAC
+1901,2023-02-17,Proposal,0,Organic,US
+1902,2023-05-20,Signup,0,Email,EU
+1903,2023-12-18,Visit,0,Google Ads,US
+1904,2023-01-09,Signup,0,Referral,US
+1905,2023-05-09,Qualified Lead,0,Email,EU
+1906,2023-01-22,Signup,0,Email,US
+1907,2023-06-04,Signup,0,Google Ads,EU
+1908,2023-02-08,Visit,0,Email,US
+1909,2023-06-05,Visit,0,Google Ads,EU
+1910,2023-06-02,Closed Won,5054,Referral,US
+1911,2023-07-13,Visit,0,Organic,APAC
+1912,2023-01-14,Visit,0,Referral,EU
+1913,2023-03-04,Signup,0,Referral,EU
+1914,2023-01-23,Proposal,0,Organic,US
+1915,2023-05-06,Qualified Lead,0,Google Ads,EU
+1916,2023-05-04,Signup,0,Organic,APAC
+1917,2023-07-07,Proposal,0,Email,APAC
+1918,2023-01-06,Proposal,0,Referral,US
+1919,2023-03-31,Visit,0,Referral,EU
+1920,2023-08-17,Visit,0,Google Ads,APAC
+1921,2023-10-19,Visit,0,Google Ads,APAC
+1922,2023-09-16,Visit,0,Referral,EU
+1923,2023-04-10,Visit,0,Referral,EU
+1924,2023-10-12,Visit,0,Google Ads,US
+1925,2023-09-06,Signup,0,Google Ads,EU
+1926,2023-07-29,Signup,0,Google Ads,US
+1927,2023-02-16,Signup,0,Organic,US
+1928,2023-01-07,Visit,0,Referral,US
+1929,2023-01-26,Visit,0,Referral,APAC
+1930,2023-01-29,Signup,0,Google Ads,EU
+1931,2023-03-10,Visit,0,Google Ads,APAC
+1932,2023-12-10,Signup,0,Email,EU
+1933,2023-02-16,Qualified Lead,0,Referral,US
+1934,2023-08-14,Signup,0,Organic,US
+1935,2023-05-15,Signup,0,Organic,US
+1936,2023-09-14,Proposal,0,Google Ads,APAC
+1937,2023-06-23,Proposal,0,Organic,APAC
+1938,2023-08-07,Signup,0,Email,EU
+1939,2023-11-04,Visit,0,Referral,APAC
+1940,2023-01-02,Qualified Lead,0,Referral,US
+1941,2023-03-13,Qualified Lead,0,Email,EU
+1942,2023-06-02,Proposal,0,Google Ads,APAC
+1943,2023-12-20,Signup,0,Organic,EU
+1944,2023-11-11,Signup,0,Referral,US
+1945,2023-11-18,Signup,0,Email,US
+1946,2023-09-13,Visit,0,Organic,APAC
+1947,2023-02-15,Signup,0,Organic,APAC
+1948,2023-07-18,Visit,0,Email,EU
+1949,2023-06-30,Visit,0,Organic,US
+1950,2023-03-17,Visit,0,Google Ads,EU
+1951,2023-07-04,Qualified Lead,0,Organic,US
+1952,2023-05-28,Qualified Lead,0,Organic,US
+1953,2023-07-19,Proposal,0,Referral,US
+1954,2023-08-02,Visit,0,Referral,US
+1955,2023-12-15,Qualified Lead,0,Google Ads,EU
+1956,2023-03-09,Visit,0,Email,EU
+1957,2023-07-26,Visit,0,Email,APAC
+1958,2023-08-05,Signup,0,Google Ads,US
+1959,2023-01-24,Signup,0,Email,US
+1960,2023-04-19,Qualified Lead,0,Organic,US
+1961,2023-09-22,Visit,0,Google Ads,EU
+1962,2023-03-26,Visit,0,Google Ads,EU
+1963,2023-09-15,Proposal,0,Google Ads,EU
+1964,2023-10-20,Qualified Lead,0,Google Ads,US
+1965,2023-08-07,Qualified Lead,0,Google Ads,US
+1966,2023-09-05,Visit,0,Email,APAC
+1967,2023-06-14,Visit,0,Google Ads,EU
+1968,2023-08-06,Signup,0,Google Ads,US
+1969,2023-09-04,Visit,0,Organic,EU
+1970,2023-05-06,Visit,0,Google Ads,US
+1971,2023-07-30,Visit,0,Google Ads,EU
+1972,2023-03-25,Signup,0,Organic,EU
+1973,2023-06-04,Proposal,0,Google Ads,US
+1974,2023-08-22,Visit,0,Organic,EU
+1975,2023-03-06,Visit,0,Organic,APAC
+1976,2023-09-04,Visit,0,Organic,EU
+1977,2023-08-20,Closed Won,14656,Referral,EU
+1978,2023-12-11,Visit,0,Email,EU
+1979,2023-01-12,Qualified Lead,0,Google Ads,APAC
+1980,2023-11-20,Qualified Lead,0,Email,EU
+1981,2023-10-15,Signup,0,Google Ads,EU
+1982,2023-11-14,Qualified Lead,0,Google Ads,US
+1983,2023-03-03,Visit,0,Organic,APAC
+1984,2023-01-19,Signup,0,Referral,EU
+1985,2023-08-03,Qualified Lead,0,Google Ads,APAC
+1986,2023-05-06,Signup,0,Referral,EU
+1987,2023-03-11,Signup,0,Referral,APAC
+1988,2023-12-10,Signup,0,Email,APAC
+1989,2023-09-14,Closed Won,5045,Google Ads,US
+1990,2023-10-27,Visit,0,Google Ads,EU
+1991,2023-08-30,Signup,0,Email,EU
+1992,2023-10-01,Qualified Lead,0,Referral,APAC
+1993,2023-03-02,Signup,0,Email,US
+1994,2023-07-13,Visit,0,Email,EU
+1995,2023-05-25,Signup,0,Email,US
+1996,2023-10-27,Signup,0,Google Ads,APAC
+1997,2023-03-22,Qualified Lead,0,Google Ads,APAC
+1998,2023-08-15,Visit,0,Organic,EU
+1999,2023-09-28,Visit,0,Google Ads,US
+2000,2023-03-21,Qualified Lead,0,Email,APAC
+2001,2023-09-21,Visit,0,Google Ads,US
+2002,2023-07-18,Visit,0,Google Ads,US
+2003,2023-08-11,Signup,0,Google Ads,US
+2004,2023-08-16,Visit,0,Email,EU
+2005,2023-08-17,Qualified Lead,0,Email,EU
+2006,2023-01-29,Proposal,0,Email,US
+2007,2024-01-01,Visit,0,Organic,APAC
+2008,2023-08-04,Visit,0,Referral,APAC
+2009,2023-08-20,Visit,0,Email,APAC
+2010,2023-11-15,Visit,0,Organic,EU
+2011,2023-08-12,Visit,0,Email,EU
+2012,2023-11-18,Signup,0,Google Ads,EU
+2013,2023-04-30,Qualified Lead,0,Email,APAC
+2014,2023-12-22,Proposal,0,Google Ads,US
+2015,2023-11-18,Qualified Lead,0,Organic,EU
+2016,2023-07-19,Signup,0,Referral,US
+2017,2023-06-03,Visit,0,Referral,EU
+2018,2023-05-17,Signup,0,Referral,EU
+2019,2023-06-14,Qualified Lead,0,Email,EU
+2020,2023-05-29,Qualified Lead,0,Referral,US
+2021,2023-03-20,Visit,0,Organic,EU
+2022,2023-12-08,Visit,0,Referral,APAC
+2023,2023-02-12,Signup,0,Google Ads,EU
+2024,2023-12-08,Visit,0,Referral,EU
+2025,2023-10-27,Proposal,0,Referral,US
+2026,2023-01-21,Visit,0,Email,APAC
+2027,2023-10-15,Visit,0,Google Ads,US
+2028,2023-12-23,Signup,0,Google Ads,EU
+2029,2023-06-28,Proposal,0,Referral,US
+2030,2023-05-31,Signup,0,Google Ads,EU
+2031,2023-07-16,Visit,0,Organic,EU
+2032,2023-01-19,Closed Won,13386,Referral,EU
+2033,2023-08-09,Qualified Lead,0,Email,US
+2034,2023-02-27,Proposal,0,Referral,EU
+2035,2023-10-07,Visit,0,Referral,APAC
+2036,2023-05-31,Visit,0,Referral,EU
+2037,2023-12-15,Visit,0,Email,APAC
+2038,2023-08-05,Qualified Lead,0,Referral,US
+2039,2023-02-28,Visit,0,Google Ads,APAC
+2040,2023-11-20,Visit,0,Referral,EU
+2041,2023-03-26,Qualified Lead,0,Referral,EU
+2042,2023-01-06,Visit,0,Referral,APAC
+2043,2023-10-27,Visit,0,Referral,APAC
+2044,2023-10-13,Qualified Lead,0,Google Ads,APAC
+2045,2023-01-29,Visit,0,Referral,EU
+2046,2023-09-19,Visit,0,Google Ads,APAC
+2047,2023-07-30,Proposal,0,Google Ads,APAC
+2048,2023-08-25,Qualified Lead,0,Email,US
+2049,2023-03-27,Visit,0,Google Ads,APAC
+2050,2023-05-13,Signup,0,Email,US
+2051,2023-01-25,Qualified Lead,0,Google Ads,US
+2052,2023-10-05,Proposal,0,Referral,EU
+2053,2023-04-03,Qualified Lead,0,Google Ads,APAC
+2054,2023-02-01,Closed Won,2655,Referral,APAC
+2055,2023-05-06,Signup,0,Referral,US
+2056,2023-11-23,Qualified Lead,0,Email,US
+2057,2023-02-07,Signup,0,Organic,US
+2058,2023-07-07,Qualified Lead,0,Email,APAC
+2059,2023-04-10,Signup,0,Google Ads,EU
+2060,2023-05-23,Signup,0,Referral,APAC
+2061,2023-04-05,Visit,0,Organic,US
+2062,2023-04-27,Qualified Lead,0,Organic,US
+2063,2023-08-30,Signup,0,Referral,EU
+2064,2023-01-28,Visit,0,Organic,EU
+2065,2023-04-13,Qualified Lead,0,Google Ads,APAC
+2066,2023-01-11,Signup,0,Google Ads,APAC
+2067,2023-10-03,Visit,0,Referral,APAC
+2068,2023-01-17,Qualified Lead,0,Google Ads,EU
+2069,2023-02-20,Visit,0,Referral,EU
+2070,2023-12-05,Visit,0,Organic,APAC
+2071,2023-04-19,Qualified Lead,0,Referral,EU
+2072,2023-08-03,Visit,0,Google Ads,US
+2073,2023-02-01,Closed Won,3267,Email,APAC
+2074,2023-07-30,Qualified Lead,0,Google Ads,APAC
+2075,2023-11-25,Signup,0,Google Ads,EU
+2076,2023-07-17,Signup,0,Referral,APAC
+2077,2023-04-04,Visit,0,Organic,APAC
+2078,2023-11-11,Qualified Lead,0,Google Ads,EU
+2079,2023-08-16,Proposal,0,Google Ads,US
+2080,2023-01-19,Signup,0,Email,EU
+2081,2023-01-29,Visit,0,Referral,APAC
+2082,2023-05-22,Signup,0,Organic,US
+2083,2023-10-15,Proposal,0,Email,APAC
+2084,2023-04-02,Visit,0,Organic,APAC
+2085,2023-09-25,Visit,0,Email,EU
+2086,2023-04-17,Signup,0,Referral,EU
+2087,2023-04-16,Visit,0,Referral,APAC
+2088,2023-09-05,Closed Won,2055,Organic,US
+2089,2023-09-29,Signup,0,Organic,EU
+2090,2023-04-23,Signup,0,Referral,US
+2091,2023-08-31,Signup,0,Google Ads,APAC
+2092,2023-10-05,Signup,0,Email,EU
+2093,2023-06-12,Qualified Lead,0,Email,US
+2094,2023-08-12,Qualified Lead,0,Organic,APAC
+2095,2023-03-14,Visit,0,Email,US
+2096,2023-02-05,Visit,0,Referral,EU
+2097,2023-07-18,Visit,0,Email,EU
+2098,2023-04-06,Signup,0,Email,APAC
+2099,2023-07-13,Visit,0,Email,US
+2100,2023-08-10,Qualified Lead,0,Organic,APAC
+2101,2023-12-09,Proposal,0,Organic,APAC
+2102,2023-05-30,Qualified Lead,0,Organic,EU
+2103,2023-05-13,Closed Won,11505,Referral,EU
+2104,2023-06-15,Qualified Lead,0,Referral,US
+2105,2023-02-24,Qualified Lead,0,Email,US
+2106,2023-02-09,Proposal,0,Email,US
+2107,2023-01-25,Qualified Lead,0,Google Ads,EU
+2108,2023-03-30,Visit,0,Email,APAC
+2109,2023-06-10,Visit,0,Email,APAC
+2110,2023-04-24,Visit,0,Organic,APAC
+2111,2023-03-15,Qualified Lead,0,Referral,EU
+2112,2023-12-22,Proposal,0,Organic,US
+2113,2023-08-03,Closed Won,17930,Email,US
+2114,2023-11-29,Proposal,0,Organic,APAC
+2115,2023-03-18,Qualified Lead,0,Referral,APAC
+2116,2023-12-10,Signup,0,Referral,US
+2117,2023-09-22,Qualified Lead,0,Google Ads,EU
+2118,2023-12-04,Proposal,0,Email,US
+2119,2023-06-16,Qualified Lead,0,Email,APAC
+2120,2023-08-05,Visit,0,Google Ads,EU
+2121,2023-05-30,Qualified Lead,0,Google Ads,EU
+2122,2023-05-21,Visit,0,Email,EU
+2123,2023-12-11,Signup,0,Organic,US
+2124,2023-08-10,Signup,0,Email,US
+2125,2023-07-02,Visit,0,Organic,EU
+2126,2023-01-08,Qualified Lead,0,Google Ads,EU
+2127,2023-07-25,Signup,0,Referral,APAC
+2128,2023-05-07,Qualified Lead,0,Google Ads,EU
+2129,2023-11-23,Visit,0,Google Ads,US
+2130,2023-02-12,Visit,0,Referral,APAC
+2131,2023-04-08,Visit,0,Google Ads,US
+2132,2023-07-08,Qualified Lead,0,Referral,US
+2133,2023-04-13,Visit,0,Referral,APAC
+2134,2023-04-29,Visit,0,Google Ads,EU
+2135,2023-05-28,Signup,0,Referral,APAC
+2136,2023-06-07,Visit,0,Referral,US
+2137,2023-09-09,Visit,0,Google Ads,APAC
+2138,2023-10-19,Visit,0,Email,APAC
+2139,2023-12-03,Signup,0,Organic,APAC
+2140,2023-03-28,Closed Won,8161,Email,APAC
+2141,2023-05-14,Visit,0,Organic,EU
+2142,2023-03-21,Qualified Lead,0,Google Ads,APAC
+2143,2023-01-08,Visit,0,Organic,EU
+2144,2023-12-16,Proposal,0,Email,US
+2145,2023-08-18,Visit,0,Google Ads,US
+2146,2023-11-28,Signup,0,Email,US
+2147,2023-08-21,Qualified Lead,0,Referral,EU
+2148,2023-12-21,Qualified Lead,0,Referral,APAC
+2149,2023-01-03,Signup,0,Organic,APAC
+2150,2023-05-01,Visit,0,Google Ads,EU
+2151,2023-11-10,Visit,0,Email,US
+2152,2023-04-21,Signup,0,Organic,US
+2153,2023-09-09,Proposal,0,Organic,APAC
+2154,2023-12-30,Closed Won,2624,Organic,US
+2155,2023-08-08,Signup,0,Email,EU
+2156,2023-02-07,Visit,0,Google Ads,EU
+2157,2023-12-19,Visit,0,Referral,EU
+2158,2023-12-30,Signup,0,Google Ads,APAC
+2159,2023-06-11,Qualified Lead,0,Organic,EU
+2160,2023-10-05,Closed Won,5142,Email,APAC
+2161,2023-02-21,Visit,0,Email,EU
+2162,2023-04-30,Visit,0,Google Ads,APAC
+2163,2023-08-27,Signup,0,Email,US
+2164,2023-12-27,Visit,0,Organic,APAC
+2165,2023-12-21,Signup,0,Organic,APAC
+2166,2023-08-06,Visit,0,Google Ads,EU
+2167,2023-09-02,Signup,0,Email,US
+2168,2023-05-29,Visit,0,Referral,APAC
+2169,2023-05-20,Visit,0,Google Ads,EU
+2170,2023-03-29,Visit,0,Google Ads,EU
+2171,2023-02-01,Qualified Lead,0,Google Ads,US
+2172,2023-12-13,Signup,0,Google Ads,US
+2173,2023-02-13,Visit,0,Referral,APAC
+2174,2023-04-02,Visit,0,Google Ads,EU
+2175,2023-11-21,Signup,0,Organic,US
+2176,2023-11-03,Proposal,0,Google Ads,EU
+2177,2023-10-17,Visit,0,Organic,EU
+2178,2023-07-09,Signup,0,Google Ads,US
+2179,2023-02-16,Signup,0,Referral,US
+2180,2023-07-30,Signup,0,Google Ads,APAC
+2181,2023-11-10,Qualified Lead,0,Google Ads,US
+2182,2023-06-19,Qualified Lead,0,Email,APAC
+2183,2023-09-14,Signup,0,Email,APAC
+2184,2023-12-18,Visit,0,Email,US
+2185,2023-10-06,Visit,0,Referral,APAC
+2186,2023-12-01,Proposal,0,Organic,US
+2187,2023-10-20,Visit,0,Google Ads,US
+2188,2023-05-09,Visit,0,Email,APAC
+2189,2023-11-25,Proposal,0,Google Ads,APAC
+2190,2023-10-04,Visit,0,Referral,EU
+2191,2023-12-01,Visit,0,Email,APAC
+2192,2023-01-16,Qualified Lead,0,Google Ads,APAC
+2193,2023-10-31,Qualified Lead,0,Referral,APAC
+2194,2023-12-31,Qualified Lead,0,Referral,EU
+2195,2023-09-18,Qualified Lead,0,Organic,US
+2196,2023-07-07,Visit,0,Email,US
+2197,2023-03-04,Visit,0,Referral,EU
+2198,2023-02-09,Visit,0,Organic,EU
+2199,2023-09-29,Signup,0,Organic,EU
+2200,2023-01-13,Signup,0,Email,APAC
+2201,2023-09-08,Qualified Lead,0,Email,APAC
+2202,2023-08-24,Signup,0,Referral,EU
+2203,2023-11-05,Visit,0,Google Ads,US
+2204,2023-12-29,Signup,0,Google Ads,US
+2205,2023-12-09,Signup,0,Referral,US
+2206,2023-12-07,Qualified Lead,0,Email,APAC
+2207,2023-06-23,Visit,0,Google Ads,APAC
+2208,2023-05-11,Qualified Lead,0,Organic,APAC
+2209,2023-11-28,Visit,0,Referral,EU
+2210,2023-06-04,Proposal,0,Organic,US
+2211,2023-11-16,Visit,0,Email,APAC
+2212,2023-08-15,Qualified Lead,0,Organic,EU
+2213,2023-04-07,Qualified Lead,0,Organic,EU
+2214,2023-02-07,Qualified Lead,0,Email,US
+2215,2023-12-11,Proposal,0,Referral,EU
+2216,2023-02-07,Visit,0,Referral,US
+2217,2023-09-26,Qualified Lead,0,Organic,APAC
+2218,2023-10-01,Visit,0,Referral,US
+2219,2023-11-28,Signup,0,Organic,EU
+2220,2023-10-14,Signup,0,Email,US
+2221,2023-04-14,Proposal,0,Referral,US
+2222,2023-01-01,Signup,0,Organic,APAC
+2223,2023-09-08,Visit,0,Google Ads,APAC
+2224,2023-08-13,Qualified Lead,0,Email,US
+2225,2023-10-09,Signup,0,Organic,EU
+2226,2023-07-08,Signup,0,Referral,EU
+2227,2023-09-05,Visit,0,Organic,US
+2228,2023-04-04,Signup,0,Email,EU
+2229,2023-03-21,Proposal,0,Organic,US
+2230,2023-02-08,Visit,0,Organic,US
+2231,2023-04-19,Signup,0,Email,APAC
+2232,2023-12-28,Signup,0,Referral,APAC
+2233,2023-10-16,Visit,0,Email,US
+2234,2023-04-24,Proposal,0,Email,EU
+2235,2023-07-17,Signup,0,Organic,EU
+2236,2023-01-26,Qualified Lead,0,Referral,APAC
+2237,2023-03-01,Signup,0,Email,APAC
+2238,2023-08-13,Visit,0,Email,APAC
+2239,2023-08-26,Signup,0,Organic,EU
+2240,2023-06-17,Qualified Lead,0,Google Ads,APAC
+2241,2023-12-25,Visit,0,Email,US
+2242,2023-12-25,Visit,0,Referral,US
+2243,2023-06-11,Visit,0,Email,APAC
+2244,2023-09-26,Signup,0,Organic,US
+2245,2023-10-31,Qualified Lead,0,Referral,EU
+2246,2023-08-08,Qualified Lead,0,Referral,EU
+2247,2023-02-13,Qualified Lead,0,Email,EU
+2248,2023-05-28,Qualified Lead,0,Google Ads,EU
+2249,2023-05-13,Closed Won,19125,Email,US
+2250,2023-06-08,Qualified Lead,0,Email,APAC
+2251,2023-02-13,Closed Won,12760,Email,APAC
+2252,2023-10-09,Qualified Lead,0,Google Ads,APAC
+2253,2023-06-22,Proposal,0,Google Ads,APAC
+2254,2023-07-12,Visit,0,Google Ads,APAC
+2255,2023-02-01,Signup,0,Google Ads,US
+2256,2023-06-13,Visit,0,Google Ads,US
+2257,2023-06-04,Closed Won,3223,Organic,APAC
+2258,2023-06-14,Visit,0,Referral,EU
+2259,2023-10-31,Visit,0,Email,EU
+2260,2023-11-25,Visit,0,Email,US
+2261,2023-11-01,Qualified Lead,0,Email,APAC
+2262,2023-03-06,Signup,0,Email,US
+2263,2023-07-16,Closed Won,8094,Email,EU
+2264,2023-07-04,Signup,0,Google Ads,APAC
+2265,2023-02-07,Visit,0,Organic,US
+2266,2023-12-23,Qualified Lead,0,Referral,APAC
+2267,2023-07-11,Qualified Lead,0,Google Ads,US
+2268,2023-10-08,Signup,0,Email,US
+2269,2023-02-05,Qualified Lead,0,Email,US
+2270,2023-10-11,Visit,0,Email,EU
+2271,2023-05-16,Visit,0,Organic,EU
+2272,2023-12-06,Visit,0,Organic,APAC
+2273,2023-10-10,Proposal,0,Email,US
+2274,2023-09-02,Closed Won,16405,Google Ads,APAC
+2275,2023-04-01,Visit,0,Organic,EU
+2276,2023-12-05,Visit,0,Google Ads,APAC
+2277,2023-07-26,Visit,0,Email,EU
+2278,2023-02-11,Closed Won,4651,Email,EU
+2279,2023-06-05,Visit,0,Referral,EU
+2280,2023-12-02,Visit,0,Google Ads,EU
+2281,2023-07-03,Qualified Lead,0,Organic,APAC
+2282,2023-12-29,Signup,0,Referral,APAC
+2283,2023-05-02,Qualified Lead,0,Organic,EU
+2284,2023-02-02,Visit,0,Organic,APAC
+2285,2023-01-18,Visit,0,Google Ads,US
+2286,2023-11-23,Visit,0,Referral,APAC
+2287,2023-06-09,Visit,0,Google Ads,EU
+2288,2023-08-19,Proposal,0,Organic,EU
+2289,2023-01-31,Signup,0,Organic,US
+2290,2023-07-11,Proposal,0,Google Ads,APAC
+2291,2023-08-15,Visit,0,Email,EU
+2292,2023-04-13,Signup,0,Email,US
+2293,2023-12-01,Signup,0,Email,APAC
+2294,2023-10-10,Signup,0,Referral,APAC
+2295,2023-12-27,Visit,0,Google Ads,US
+2296,2023-07-19,Visit,0,Referral,APAC
+2297,2023-06-06,Visit,0,Google Ads,US
+2298,2023-03-31,Proposal,0,Google Ads,EU
+2299,2023-03-21,Signup,0,Organic,EU
+2300,2023-10-02,Visit,0,Referral,US
+2301,2023-11-03,Signup,0,Organic,EU
+2302,2023-07-10,Signup,0,Referral,US
+2303,2023-11-16,Visit,0,Referral,US
+2304,2023-09-14,Visit,0,Referral,EU
+2305,2023-01-01,Visit,0,Email,APAC
+2306,2023-01-14,Proposal,0,Referral,APAC
+2307,2023-03-16,Proposal,0,Referral,APAC
+2308,2023-07-02,Qualified Lead,0,Google Ads,APAC
+2309,2023-09-06,Visit,0,Google Ads,US
+2310,2023-02-17,Visit,0,Google Ads,EU
+2311,2023-12-16,Proposal,0,Referral,APAC
+2312,2023-11-22,Qualified Lead,0,Referral,US
+2313,2023-12-26,Visit,0,Email,APAC
+2314,2023-05-05,Proposal,0,Referral,US
+2315,2023-04-25,Qualified Lead,0,Referral,APAC
+2316,2023-05-28,Signup,0,Referral,US
+2317,2023-02-06,Qualified Lead,0,Email,EU
+2318,2023-09-20,Proposal,0,Email,US
+2319,2023-09-15,Visit,0,Google Ads,US
+2320,2023-12-08,Visit,0,Google Ads,APAC
+2321,2023-08-28,Qualified Lead,0,Organic,EU
+2322,2023-06-22,Visit,0,Referral,EU
+2323,2023-12-12,Signup,0,Organic,US
+2324,2023-09-03,Qualified Lead,0,Organic,US
+2325,2023-06-23,Visit,0,Google Ads,EU
+2326,2023-06-24,Visit,0,Google Ads,EU
+2327,2023-06-26,Visit,0,Referral,APAC
+2328,2023-01-16,Visit,0,Organic,EU
+2329,2023-01-31,Signup,0,Google Ads,APAC
+2330,2023-07-03,Visit,0,Google Ads,EU
+2331,2023-03-17,Visit,0,Referral,APAC
+2332,2023-08-07,Qualified Lead,0,Organic,US
+2333,2023-03-03,Visit,0,Referral,APAC
+2334,2023-05-25,Visit,0,Email,US
+2335,2023-04-10,Visit,0,Google Ads,US
+2336,2023-03-25,Qualified Lead,0,Google Ads,APAC
+2337,2023-09-01,Qualified Lead,0,Email,EU
+2338,2023-01-08,Visit,0,Email,APAC
+2339,2023-06-29,Qualified Lead,0,Email,US
+2340,2023-02-07,Qualified Lead,0,Organic,EU
+2341,2023-12-19,Visit,0,Google Ads,US
+2342,2023-04-28,Proposal,0,Email,US
+2343,2023-10-25,Visit,0,Organic,APAC
+2344,2023-10-18,Visit,0,Email,US
+2345,2023-09-12,Signup,0,Email,US
+2346,2023-08-31,Visit,0,Organic,US
+2347,2023-07-30,Visit,0,Organic,US
+2348,2023-10-15,Signup,0,Organic,US
+2349,2023-07-06,Visit,0,Google Ads,APAC
+2350,2023-07-02,Qualified Lead,0,Referral,EU
+2351,2023-08-08,Proposal,0,Organic,US
+2352,2023-01-28,Proposal,0,Referral,APAC
+2353,2023-10-31,Qualified Lead,0,Organic,US
+2354,2023-07-12,Signup,0,Email,APAC
+2355,2023-03-21,Proposal,0,Email,EU
+2356,2023-12-10,Qualified Lead,0,Referral,EU
+2357,2023-04-18,Proposal,0,Referral,US
+2358,2023-11-26,Proposal,0,Google Ads,US
+2359,2023-01-06,Visit,0,Organic,APAC
+2360,2023-10-02,Visit,0,Referral,US
+2361,2023-06-24,Signup,0,Organic,US
+2362,2023-02-11,Proposal,0,Google Ads,EU
+2363,2023-12-24,Signup,0,Email,US
+2364,2023-10-27,Visit,0,Organic,APAC
+2365,2023-06-29,Signup,0,Referral,US
+2366,2023-12-18,Qualified Lead,0,Organic,EU
+2367,2023-01-14,Visit,0,Email,APAC
+2368,2023-11-03,Visit,0,Referral,APAC
+2369,2023-03-01,Signup,0,Referral,US
+2370,2023-08-14,Visit,0,Organic,APAC
+2371,2023-07-26,Signup,0,Organic,US
+2372,2023-08-21,Visit,0,Google Ads,US
+2373,2023-01-18,Visit,0,Referral,EU
+2374,2023-03-12,Qualified Lead,0,Referral,US
+2375,2023-03-12,Visit,0,Referral,APAC
+2376,2023-02-21,Visit,0,Google Ads,US
+2377,2023-12-12,Visit,0,Organic,APAC
+2378,2023-01-10,Signup,0,Google Ads,US
+2379,2023-11-30,Signup,0,Google Ads,EU
+2380,2023-12-09,Qualified Lead,0,Referral,APAC
+2381,2023-01-10,Signup,0,Referral,US
+2382,2023-08-31,Proposal,0,Organic,EU
+2383,2023-10-15,Qualified Lead,0,Organic,US
+2384,2023-04-09,Visit,0,Organic,EU
+2385,2023-02-09,Visit,0,Google Ads,APAC
+2386,2023-08-25,Signup,0,Organic,US
+2387,2023-09-17,Visit,0,Email,EU
+2388,2023-10-02,Proposal,0,Organic,US
+2389,2023-09-13,Signup,0,Email,APAC
+2390,2023-05-16,Visit,0,Google Ads,APAC
+2391,2023-12-06,Signup,0,Google Ads,APAC
+2392,2023-04-23,Signup,0,Referral,APAC
+2393,2023-05-11,Closed Won,13958,Email,APAC
+2394,2023-09-28,Visit,0,Google Ads,APAC
+2395,2023-03-15,Proposal,0,Referral,EU
+2396,2023-05-12,Signup,0,Google Ads,EU
+2397,2023-06-29,Signup,0,Email,US
+2398,2023-05-06,Visit,0,Google Ads,EU
+2399,2023-10-04,Signup,0,Organic,APAC
+2400,2023-10-10,Visit,0,Email,US
+2401,2023-09-03,Signup,0,Google Ads,US
+2402,2023-05-18,Closed Won,4555,Google Ads,US
+2403,2023-12-03,Visit,0,Google Ads,EU
+2404,2023-05-01,Visit,0,Email,APAC
+2405,2023-06-11,Proposal,0,Organic,EU
+2406,2023-07-20,Signup,0,Email,APAC
+2407,2023-10-28,Closed Won,3891,Email,EU
+2408,2023-05-30,Qualified Lead,0,Organic,US
+2409,2023-03-08,Signup,0,Google Ads,US
+2410,2023-03-21,Visit,0,Google Ads,US
+2411,2023-03-24,Proposal,0,Email,EU
+2412,2023-08-15,Closed Won,12504,Google Ads,US
+2413,2023-01-02,Qualified Lead,0,Email,EU
+2414,2023-07-25,Visit,0,Referral,EU
+2415,2023-11-19,Signup,0,Referral,US
+2416,2023-10-15,Signup,0,Organic,EU
+2417,2023-07-20,Signup,0,Organic,APAC
+2418,2023-02-06,Visit,0,Organic,US
+2419,2023-12-26,Signup,0,Email,EU
+2420,2023-06-20,Visit,0,Referral,EU
+2421,2023-05-07,Signup,0,Referral,EU
+2422,2023-05-13,Visit,0,Email,EU
+2423,2023-06-28,Closed Won,13603,Referral,EU
+2424,2023-03-26,Signup,0,Referral,APAC
+2425,2023-12-01,Closed Won,18957,Email,EU
+2426,2023-08-17,Signup,0,Referral,APAC
+2427,2023-03-18,Signup,0,Google Ads,EU
+2428,2023-02-09,Signup,0,Google Ads,US
+2429,2023-05-08,Signup,0,Google Ads,US
+2430,2023-01-22,Signup,0,Organic,EU
+2431,2023-04-20,Signup,0,Organic,EU
+2432,2023-10-16,Visit,0,Referral,EU
+2433,2023-03-25,Qualified Lead,0,Referral,APAC
+2434,2023-10-05,Signup,0,Organic,EU
+2435,2023-07-09,Proposal,0,Email,US
+2436,2023-12-30,Visit,0,Email,APAC
+2437,2023-10-10,Signup,0,Email,APAC
+2438,2023-07-10,Visit,0,Google Ads,US
+2439,2023-01-28,Qualified Lead,0,Referral,US
+2440,2023-07-16,Visit,0,Google Ads,APAC
+2441,2023-05-10,Visit,0,Email,US
+2442,2023-04-28,Visit,0,Email,EU
+2443,2023-05-17,Visit,0,Google Ads,APAC
+2444,2023-09-26,Signup,0,Referral,EU
+2445,2023-05-02,Visit,0,Referral,APAC
+2446,2023-05-31,Visit,0,Referral,US
+2447,2023-03-26,Signup,0,Google Ads,APAC
+2448,2023-04-24,Visit,0,Email,APAC
+2449,2023-03-02,Proposal,0,Organic,US
+2450,2023-06-19,Signup,0,Organic,EU
+2451,2023-01-21,Visit,0,Organic,EU
+2452,2023-02-15,Qualified Lead,0,Google Ads,APAC
+2453,2023-02-28,Qualified Lead,0,Organic,US
+2454,2023-05-24,Signup,0,Email,APAC
+2455,2023-01-12,Signup,0,Email,EU
+2456,2023-03-28,Visit,0,Email,APAC
+2457,2023-05-17,Qualified Lead,0,Google Ads,US
+2458,2023-05-13,Visit,0,Google Ads,APAC
+2459,2023-12-23,Visit,0,Email,APAC
+2460,2023-02-13,Qualified Lead,0,Organic,APAC
+2461,2023-10-13,Signup,0,Google Ads,US
+2462,2023-11-06,Qualified Lead,0,Referral,EU
+2463,2023-07-03,Visit,0,Organic,US
+2464,2023-05-10,Signup,0,Google Ads,APAC
+2465,2023-09-26,Signup,0,Google Ads,APAC
+2466,2023-05-28,Visit,0,Organic,EU
+2467,2023-07-05,Signup,0,Referral,APAC
+2468,2023-10-17,Visit,0,Email,APAC
+2469,2023-04-22,Qualified Lead,0,Organic,APAC
+2470,2023-02-16,Visit,0,Google Ads,APAC
+2471,2023-09-02,Signup,0,Referral,APAC
+2472,2023-08-03,Closed Won,7369,Google Ads,US
+2473,2023-11-17,Visit,0,Google Ads,US
+2474,2023-09-19,Closed Won,17793,Email,EU
+2475,2023-11-01,Proposal,0,Organic,APAC
+2476,2023-05-14,Qualified Lead,0,Referral,US
+2477,2023-08-07,Signup,0,Organic,EU
+2478,2023-06-29,Signup,0,Organic,US
+2479,2023-08-18,Visit,0,Google Ads,APAC
+2480,2023-09-03,Visit,0,Google Ads,EU
+2481,2023-12-01,Qualified Lead,0,Referral,US
+2482,2023-11-03,Visit,0,Google Ads,EU
+2483,2023-03-16,Visit,0,Organic,APAC
+2484,2023-04-04,Visit,0,Email,APAC
+2485,2023-09-29,Signup,0,Organic,EU
+2486,2023-03-15,Signup,0,Referral,EU
+2487,2023-01-21,Visit,0,Organic,US
+2488,2023-09-02,Qualified Lead,0,Referral,EU
+2489,2023-10-16,Signup,0,Referral,US
+2490,2023-02-12,Signup,0,Google Ads,EU
+2491,2023-02-17,Closed Won,10731,Referral,EU
+2492,2023-11-24,Proposal,0,Referral,APAC
+2493,2023-08-29,Visit,0,Email,US
+2494,2023-11-23,Visit,0,Email,EU
+2495,2023-12-15,Visit,0,Google Ads,EU
+2496,2023-02-14,Signup,0,Google Ads,APAC
+2497,2023-06-16,Signup,0,Email,US
+2498,2023-08-19,Signup,0,Email,US
+2499,2023-02-04,Signup,0,Email,EU
+2500,2023-11-10,Closed Won,8884,Organic,US
+2501,2023-04-15,Closed Won,18520,Referral,US
+2502,2023-03-02,Visit,0,Email,APAC
+2503,2023-01-10,Signup,0,Referral,EU
+2504,2023-08-28,Signup,0,Email,APAC
+2505,2023-03-27,Qualified Lead,0,Referral,EU
+2506,2023-06-02,Visit,0,Referral,APAC
+2507,2023-08-01,Qualified Lead,0,Referral,APAC
+2508,2023-10-28,Signup,0,Referral,EU
+2509,2023-10-23,Signup,0,Email,US
+2510,2023-10-27,Visit,0,Email,US
+2511,2023-10-06,Signup,0,Organic,APAC
+2512,2023-08-03,Signup,0,Google Ads,EU
+2513,2023-06-22,Closed Won,15563,Organic,EU
+2514,2023-03-22,Visit,0,Google Ads,APAC
+2515,2023-04-01,Signup,0,Organic,EU
+2516,2023-01-12,Visit,0,Organic,US
+2517,2023-09-09,Proposal,0,Referral,EU
+2518,2023-02-08,Signup,0,Referral,APAC
+2519,2023-04-06,Signup,0,Email,EU
+2520,2023-12-15,Visit,0,Email,APAC
+2521,2023-08-05,Signup,0,Google Ads,US
+2522,2023-03-21,Qualified Lead,0,Email,US
+2523,2023-09-19,Qualified Lead,0,Organic,EU
+2524,2023-01-25,Visit,0,Organic,APAC
+2525,2023-11-29,Visit,0,Referral,US
+2526,2023-09-14,Signup,0,Email,APAC
+2527,2023-04-01,Visit,0,Referral,EU
+2528,2023-11-15,Visit,0,Referral,APAC
+2529,2023-03-28,Signup,0,Referral,EU
+2530,2023-03-14,Qualified Lead,0,Google Ads,US
+2531,2023-12-09,Qualified Lead,0,Referral,APAC
+2532,2023-04-04,Proposal,0,Referral,APAC
+2533,2023-08-26,Visit,0,Organic,US
+2534,2023-02-17,Signup,0,Organic,APAC
+2535,2023-07-08,Visit,0,Organic,APAC
+2536,2023-06-12,Signup,0,Organic,US
+2537,2023-10-25,Proposal,0,Email,US
+2538,2023-06-16,Signup,0,Google Ads,EU
+2539,2023-10-24,Visit,0,Organic,EU
+2540,2023-06-29,Visit,0,Organic,APAC
+2541,2023-10-19,Visit,0,Organic,EU
+2542,2023-12-20,Signup,0,Email,EU
+2543,2023-08-27,Signup,0,Referral,APAC
+2544,2023-06-24,Signup,0,Referral,APAC
+2545,2023-01-31,Proposal,0,Referral,APAC
+2546,2023-10-03,Visit,0,Organic,APAC
+2547,2023-05-14,Visit,0,Organic,EU
+2548,2023-01-07,Qualified Lead,0,Organic,APAC
+2549,2023-02-12,Proposal,0,Google Ads,EU
+2550,2023-05-19,Visit,0,Google Ads,US
+2551,2023-05-01,Visit,0,Email,US
+2552,2023-03-02,Signup,0,Google Ads,EU
+2553,2023-05-22,Signup,0,Referral,US
+2554,2023-05-17,Visit,0,Referral,EU
+2555,2023-08-30,Visit,0,Email,US
+2556,2023-03-27,Qualified Lead,0,Organic,APAC
+2557,2023-06-08,Visit,0,Email,US
+2558,2023-03-03,Visit,0,Email,APAC
+2559,2023-04-28,Closed Won,15666,Email,US
+2560,2023-06-09,Visit,0,Organic,EU
+2561,2023-09-02,Qualified Lead,0,Referral,APAC
+2562,2023-08-18,Qualified Lead,0,Google Ads,EU
+2563,2023-02-08,Visit,0,Google Ads,APAC
+2564,2023-10-27,Visit,0,Email,US
+2565,2023-12-19,Visit,0,Referral,APAC
+2566,2023-06-08,Visit,0,Google Ads,APAC
+2567,2023-03-09,Visit,0,Google Ads,US
+2568,2023-08-14,Qualified Lead,0,Referral,EU
+2569,2023-12-05,Signup,0,Email,US
+2570,2023-12-31,Visit,0,Email,APAC
+2571,2023-10-29,Signup,0,Google Ads,APAC
+2572,2023-04-04,Visit,0,Organic,APAC
+2573,2023-08-05,Visit,0,Google Ads,EU
+2574,2023-09-05,Visit,0,Email,EU
+2575,2023-07-12,Signup,0,Referral,EU
+2576,2023-11-23,Qualified Lead,0,Referral,EU
+2577,2023-07-12,Signup,0,Google Ads,APAC
+2578,2023-03-20,Signup,0,Referral,APAC
+2579,2023-11-07,Closed Won,4761,Email,US
+2580,2023-10-13,Signup,0,Referral,EU
+2581,2023-08-29,Signup,0,Google Ads,APAC
+2582,2023-07-19,Signup,0,Organic,US
+2583,2023-12-31,Visit,0,Organic,US
+2584,2023-03-15,Visit,0,Email,EU
+2585,2023-12-19,Qualified Lead,0,Google Ads,US
+2586,2023-11-07,Qualified Lead,0,Email,US
+2587,2023-03-08,Proposal,0,Referral,US
+2588,2023-06-28,Visit,0,Email,EU
+2589,2023-05-24,Qualified Lead,0,Email,EU
+2590,2023-06-04,Qualified Lead,0,Referral,EU
+2591,2023-06-30,Qualified Lead,0,Referral,APAC
+2592,2023-07-04,Qualified Lead,0,Email,US
+2593,2023-05-01,Closed Won,7584,Organic,EU
+2594,2023-07-10,Visit,0,Organic,APAC
+2595,2023-01-14,Visit,0,Referral,US
+2596,2023-12-16,Signup,0,Organic,US
+2597,2023-02-24,Closed Won,2022,Organic,EU
+2598,2023-02-10,Visit,0,Email,APAC
+2599,2023-04-26,Visit,0,Referral,US
+2600,2023-01-06,Closed Won,14646,Email,APAC
+2601,2023-03-16,Proposal,0,Google Ads,APAC
+2602,2023-08-11,Signup,0,Organic,APAC
+2603,2023-06-01,Visit,0,Referral,US
+2604,2023-09-26,Visit,0,Organic,EU
+2605,2023-08-10,Closed Won,13987,Referral,EU
+2606,2023-08-23,Visit,0,Email,APAC
+2607,2023-08-24,Signup,0,Organic,US
+2608,2023-05-03,Visit,0,Google Ads,APAC
+2609,2023-10-18,Visit,0,Referral,US
+2610,2023-03-12,Signup,0,Email,EU
+2611,2023-05-19,Visit,0,Google Ads,APAC
+2612,2023-06-15,Signup,0,Organic,APAC
+2613,2023-09-05,Visit,0,Organic,US
+2614,2023-11-06,Signup,0,Google Ads,US
+2615,2023-04-27,Signup,0,Google Ads,EU
+2616,2023-04-24,Visit,0,Google Ads,US
+2617,2023-06-19,Proposal,0,Email,EU
+2618,2023-01-05,Qualified Lead,0,Email,APAC
+2619,2023-07-08,Qualified Lead,0,Referral,US
+2620,2023-10-18,Visit,0,Email,US
+2621,2023-05-27,Proposal,0,Organic,APAC
+2622,2023-05-04,Qualified Lead,0,Google Ads,US
+2623,2023-01-01,Visit,0,Referral,EU
+2624,2023-08-04,Closed Won,9235,Referral,US
+2625,2023-08-09,Proposal,0,Email,EU
+2626,2023-08-10,Signup,0,Organic,EU
+2627,2023-07-27,Signup,0,Referral,US
+2628,2023-05-22,Qualified Lead,0,Google Ads,US
+2629,2023-11-30,Signup,0,Referral,US
+2630,2023-05-12,Visit,0,Google Ads,APAC
+2631,2023-05-05,Signup,0,Google Ads,APAC
+2632,2023-02-08,Visit,0,Email,US
+2633,2023-02-05,Signup,0,Google Ads,EU
+2634,2023-09-16,Qualified Lead,0,Organic,EU
+2635,2023-03-23,Qualified Lead,0,Email,EU
+2636,2023-08-08,Qualified Lead,0,Google Ads,US
+2637,2023-04-14,Visit,0,Email,EU
+2638,2023-04-26,Visit,0,Referral,US
+2639,2023-11-10,Visit,0,Google Ads,APAC
+2640,2023-12-11,Visit,0,Referral,US
+2641,2023-04-17,Closed Won,12135,Referral,APAC
+2642,2023-11-01,Qualified Lead,0,Referral,EU
+2643,2023-12-06,Signup,0,Email,APAC
+2644,2023-12-09,Qualified Lead,0,Referral,EU
+2645,2023-07-06,Qualified Lead,0,Google Ads,US
+2646,2023-07-19,Visit,0,Organic,US
+2647,2023-03-28,Qualified Lead,0,Referral,EU
+2648,2023-11-11,Signup,0,Referral,US
+2649,2023-07-28,Proposal,0,Email,APAC
+2650,2023-08-01,Visit,0,Google Ads,APAC
+2651,2023-03-08,Proposal,0,Google Ads,US
+2652,2023-08-04,Signup,0,Email,EU
+2653,2023-09-21,Visit,0,Referral,APAC
+2654,2023-11-10,Signup,0,Referral,APAC
+2655,2023-05-31,Visit,0,Email,APAC
+2656,2023-07-19,Qualified Lead,0,Referral,APAC
+2657,2023-04-20,Signup,0,Google Ads,EU
+2658,2023-12-24,Visit,0,Organic,US
+2659,2023-04-14,Signup,0,Organic,APAC
+2660,2023-03-31,Visit,0,Google Ads,APAC
+2661,2023-02-04,Visit,0,Email,EU
+2662,2023-06-12,Visit,0,Organic,EU
+2663,2023-07-29,Signup,0,Google Ads,APAC
+2664,2023-07-05,Visit,0,Organic,US
+2665,2023-07-01,Signup,0,Organic,APAC
+2666,2023-04-04,Signup,0,Google Ads,EU
+2667,2023-02-04,Qualified Lead,0,Organic,APAC
+2668,2023-10-28,Visit,0,Email,US
+2669,2023-06-01,Signup,0,Referral,APAC
+2670,2023-10-08,Qualified Lead,0,Email,APAC
+2671,2023-07-14,Qualified Lead,0,Email,US
+2672,2023-01-13,Visit,0,Email,US
+2673,2023-05-18,Signup,0,Referral,APAC
+2674,2023-08-29,Signup,0,Referral,APAC
+2675,2023-10-22,Proposal,0,Referral,APAC
+2676,2023-02-19,Visit,0,Referral,EU
+2677,2023-04-24,Proposal,0,Email,US
+2678,2023-08-29,Proposal,0,Google Ads,EU
+2679,2023-02-13,Qualified Lead,0,Referral,EU
+2680,2023-04-07,Signup,0,Referral,EU
+2681,2023-10-21,Signup,0,Referral,EU
+2682,2023-04-02,Visit,0,Google Ads,US
+2683,2023-12-13,Qualified Lead,0,Google Ads,US
+2684,2023-12-25,Qualified Lead,0,Email,APAC
+2685,2023-10-06,Visit,0,Organic,EU
+2686,2023-09-06,Visit,0,Referral,APAC
+2687,2023-11-05,Visit,0,Email,EU
+2688,2023-03-18,Visit,0,Organic,US
+2689,2023-05-16,Visit,0,Google Ads,APAC
+2690,2023-01-10,Signup,0,Email,US
+2691,2023-02-19,Proposal,0,Referral,APAC
+2692,2023-02-06,Proposal,0,Email,APAC
+2693,2023-02-22,Visit,0,Organic,EU
+2694,2023-03-17,Signup,0,Organic,US
+2695,2023-02-03,Proposal,0,Email,US
+2696,2023-01-26,Visit,0,Google Ads,US
+2697,2023-03-06,Qualified Lead,0,Google Ads,EU
+2698,2023-05-15,Proposal,0,Email,US
+2699,2023-09-12,Visit,0,Google Ads,EU
+2700,2023-10-03,Closed Won,6718,Organic,APAC
+2701,2023-01-25,Qualified Lead,0,Email,APAC
+2702,2023-05-05,Signup,0,Google Ads,US
+2703,2023-07-09,Visit,0,Google Ads,EU
+2704,2023-12-20,Signup,0,Referral,US
+2705,2023-08-14,Signup,0,Google Ads,EU
+2706,2023-08-29,Signup,0,Referral,US
+2707,2023-09-06,Signup,0,Google Ads,EU
+2708,2023-12-21,Proposal,0,Organic,APAC
+2709,2023-09-07,Visit,0,Referral,APAC
+2710,2023-01-29,Visit,0,Google Ads,US
+2711,2023-03-28,Visit,0,Email,APAC
+2712,2023-09-22,Signup,0,Referral,EU
+2713,2023-05-06,Signup,0,Google Ads,US
+2714,2023-01-09,Signup,0,Email,US
+2715,2023-03-16,Signup,0,Organic,US
+2716,2023-03-31,Visit,0,Email,US
+2717,2023-04-12,Qualified Lead,0,Google Ads,US
+2718,2023-03-23,Proposal,0,Email,US
+2719,2023-10-05,Signup,0,Email,US
+2720,2023-02-08,Visit,0,Organic,EU
+2721,2023-08-05,Signup,0,Google Ads,US
+2722,2023-03-08,Visit,0,Organic,US
+2723,2023-07-08,Qualified Lead,0,Google Ads,EU
+2724,2023-10-19,Qualified Lead,0,Email,APAC
+2725,2023-04-05,Visit,0,Google Ads,US
+2726,2023-06-04,Qualified Lead,0,Referral,APAC
+2727,2023-06-30,Signup,0,Referral,US
+2728,2023-09-11,Visit,0,Email,EU
+2729,2023-06-11,Signup,0,Organic,US
+2730,2023-12-25,Proposal,0,Organic,EU
+2731,2023-11-10,Visit,0,Organic,US
+2732,2023-04-14,Qualified Lead,0,Google Ads,US
+2733,2023-07-30,Qualified Lead,0,Email,US
+2734,2023-11-07,Proposal,0,Organic,EU
+2735,2023-11-06,Proposal,0,Organic,US
+2736,2023-12-13,Visit,0,Referral,US
+2737,2023-04-09,Visit,0,Organic,APAC
+2738,2023-11-30,Visit,0,Email,US
+2739,2023-02-22,Proposal,0,Referral,APAC
+2740,2023-04-09,Qualified Lead,0,Email,APAC
+2741,2023-11-14,Signup,0,Email,US
+2742,2023-02-16,Visit,0,Google Ads,EU
+2743,2023-11-10,Qualified Lead,0,Email,US
+2744,2023-06-16,Signup,0,Referral,EU
+2745,2023-05-09,Qualified Lead,0,Google Ads,EU
+2746,2023-09-29,Visit,0,Google Ads,US
+2747,2023-07-30,Visit,0,Referral,APAC
+2748,2023-05-06,Visit,0,Email,US
+2749,2023-09-16,Qualified Lead,0,Email,APAC
+2750,2023-03-19,Signup,0,Referral,US
+2751,2023-11-18,Signup,0,Google Ads,APAC
+2752,2023-03-24,Signup,0,Organic,US
+2753,2023-01-10,Visit,0,Referral,EU
+2754,2023-01-28,Signup,0,Email,US
+2755,2023-12-09,Visit,0,Email,US
+2756,2023-08-16,Visit,0,Email,US
+2757,2023-01-13,Signup,0,Organic,US
+2758,2023-02-22,Visit,0,Organic,APAC
+2759,2023-09-13,Signup,0,Email,US
+2760,2023-12-29,Visit,0,Google Ads,US
+2761,2023-09-16,Qualified Lead,0,Organic,US
+2762,2023-08-27,Signup,0,Referral,EU
+2763,2023-03-10,Proposal,0,Organic,US
+2764,2023-07-13,Visit,0,Email,US
+2765,2023-12-27,Qualified Lead,0,Referral,EU
+2766,2023-03-11,Qualified Lead,0,Email,APAC
+2767,2023-12-31,Signup,0,Referral,US
+2768,2023-04-21,Visit,0,Email,APAC
+2769,2023-04-09,Signup,0,Referral,APAC
+2770,2023-04-19,Visit,0,Referral,APAC
+2771,2023-09-20,Visit,0,Email,APAC
+2772,2023-04-05,Signup,0,Organic,US
+2773,2023-07-08,Visit,0,Google Ads,US
+2774,2023-05-23,Qualified Lead,0,Email,EU
+2775,2023-04-11,Signup,0,Organic,US
+2776,2023-04-28,Visit,0,Organic,EU
+2777,2023-07-02,Visit,0,Organic,EU
+2778,2023-03-14,Proposal,0,Email,EU
+2779,2023-10-16,Closed Won,19079,Email,US
+2780,2023-01-15,Proposal,0,Email,APAC
+2781,2023-01-06,Qualified Lead,0,Email,APAC
+2782,2023-06-16,Qualified Lead,0,Organic,US
+2783,2023-05-20,Signup,0,Google Ads,US
+2784,2023-04-21,Visit,0,Google Ads,APAC
+2785,2023-10-14,Signup,0,Google Ads,US
+2786,2023-12-04,Visit,0,Referral,APAC
+2787,2023-07-16,Visit,0,Referral,APAC
+2788,2023-08-01,Signup,0,Google Ads,APAC
+2789,2023-11-16,Visit,0,Referral,EU
+2790,2023-02-26,Proposal,0,Google Ads,US
+2791,2023-05-16,Signup,0,Organic,APAC
+2792,2023-07-22,Visit,0,Email,APAC
+2793,2023-03-17,Proposal,0,Email,US
+2794,2023-07-12,Qualified Lead,0,Email,APAC
+2795,2023-03-30,Qualified Lead,0,Organic,US
+2796,2023-03-17,Qualified Lead,0,Referral,EU
+2797,2023-05-19,Signup,0,Email,EU
+2798,2023-07-26,Proposal,0,Referral,EU
+2799,2023-11-21,Qualified Lead,0,Referral,US
+2800,2023-07-24,Signup,0,Google Ads,EU
+2801,2023-12-09,Signup,0,Email,EU
+2802,2023-09-23,Visit,0,Organic,APAC
+2803,2023-06-14,Signup,0,Google Ads,EU
+2804,2023-04-26,Visit,0,Referral,US
+2805,2023-02-12,Visit,0,Referral,US
+2806,2023-04-06,Qualified Lead,0,Organic,EU
+2807,2023-07-27,Signup,0,Email,EU
+2808,2023-09-22,Closed Won,4485,Referral,EU
+2809,2023-01-05,Qualified Lead,0,Email,EU
+2810,2023-01-06,Proposal,0,Email,US
+2811,2023-05-12,Signup,0,Google Ads,APAC
+2812,2023-06-20,Signup,0,Referral,EU
+2813,2023-11-08,Visit,0,Organic,EU
+2814,2023-05-09,Visit,0,Google Ads,US
+2815,2023-02-06,Closed Won,652,Google Ads,EU
+2816,2023-08-23,Proposal,0,Referral,US
+2817,2023-04-07,Visit,0,Email,APAC
+2818,2023-01-29,Signup,0,Email,US
+2819,2023-05-28,Signup,0,Google Ads,APAC
+2820,2023-05-07,Visit,0,Referral,US
+2821,2023-04-14,Visit,0,Email,US
+2822,2023-09-05,Signup,0,Email,APAC
+2823,2023-12-18,Visit,0,Email,APAC
+2824,2023-11-27,Visit,0,Organic,APAC
+2825,2023-11-24,Visit,0,Google Ads,US
+2826,2023-04-14,Visit,0,Google Ads,EU
+2827,2023-12-01,Visit,0,Referral,US
+2828,2023-06-12,Signup,0,Email,US
+2829,2023-12-28,Visit,0,Referral,APAC
+2830,2023-12-10,Visit,0,Google Ads,EU
+2831,2023-08-03,Signup,0,Google Ads,APAC
+2832,2023-03-05,Visit,0,Referral,APAC
+2833,2023-06-25,Visit,0,Email,US
+2834,2023-07-20,Visit,0,Email,EU
+2835,2023-03-02,Closed Won,6431,Referral,EU
+2836,2023-01-20,Qualified Lead,0,Google Ads,US
+2837,2023-07-29,Qualified Lead,0,Google Ads,EU
+2838,2023-02-03,Signup,0,Organic,US
+2839,2023-12-04,Signup,0,Email,EU
+2840,2023-03-23,Signup,0,Google Ads,EU
+2841,2023-08-01,Signup,0,Email,EU
+2842,2023-02-06,Qualified Lead,0,Organic,US
+2843,2023-05-13,Signup,0,Organic,US
+2844,2023-02-21,Visit,0,Referral,US
+2845,2023-12-28,Proposal,0,Organic,EU
+2846,2023-11-26,Visit,0,Referral,US
+2847,2023-05-01,Signup,0,Organic,EU
+2848,2023-09-01,Visit,0,Organic,EU
+2849,2023-07-05,Signup,0,Referral,EU
+2850,2023-11-28,Signup,0,Google Ads,APAC
+2851,2023-12-16,Qualified Lead,0,Organic,APAC
+2852,2023-01-29,Visit,0,Email,APAC
+2853,2023-12-04,Proposal,0,Email,EU
+2854,2023-05-08,Qualified Lead,0,Organic,APAC
+2855,2023-02-17,Proposal,0,Email,US
+2856,2023-11-30,Visit,0,Organic,US
+2857,2023-10-28,Signup,0,Organic,APAC
+2858,2023-10-19,Signup,0,Google Ads,EU
+2859,2023-11-26,Visit,0,Organic,EU
+2860,2023-07-03,Qualified Lead,0,Email,APAC
+2861,2023-07-12,Qualified Lead,0,Referral,APAC
+2862,2023-02-28,Visit,0,Email,APAC
+2863,2023-07-26,Signup,0,Email,APAC
+2864,2023-07-16,Visit,0,Google Ads,EU
+2865,2023-05-01,Closed Won,8464,Email,EU
+2866,2023-04-06,Visit,0,Email,EU
+2867,2023-10-20,Visit,0,Referral,APAC
+2868,2023-07-27,Visit,0,Email,APAC
+2869,2023-06-07,Signup,0,Email,EU
+2870,2023-03-01,Qualified Lead,0,Referral,US
+2871,2023-03-30,Signup,0,Referral,APAC
+2872,2023-08-06,Visit,0,Organic,APAC
+2873,2023-02-15,Visit,0,Referral,US
+2874,2023-01-05,Qualified Lead,0,Referral,EU
+2875,2023-10-02,Proposal,0,Email,US
+2876,2023-10-13,Visit,0,Organic,APAC
+2877,2023-07-05,Qualified Lead,0,Referral,EU
+2878,2023-04-03,Closed Won,6665,Organic,APAC
+2879,2023-08-08,Proposal,0,Organic,US
+2880,2023-10-24,Proposal,0,Email,APAC
+2881,2023-09-07,Qualified Lead,0,Referral,US
+2882,2023-05-15,Signup,0,Google Ads,EU
+2883,2023-09-17,Visit,0,Referral,US
+2884,2023-06-10,Visit,0,Google Ads,US
+2885,2023-04-15,Visit,0,Email,APAC
+2886,2023-03-07,Visit,0,Referral,US
+2887,2023-01-18,Visit,0,Referral,APAC
+2888,2023-11-21,Closed Won,13725,Referral,US
+2889,2023-10-28,Visit,0,Organic,US
+2890,2023-06-10,Signup,0,Email,APAC
+2891,2023-09-14,Signup,0,Google Ads,EU
+2892,2023-12-28,Visit,0,Referral,EU
+2893,2023-12-16,Visit,0,Referral,APAC
+2894,2023-12-10,Qualified Lead,0,Organic,APAC
+2895,2023-09-08,Qualified Lead,0,Email,US
+2896,2023-08-29,Signup,0,Google Ads,APAC
+2897,2023-11-23,Visit,0,Email,US
+2898,2023-05-16,Proposal,0,Email,APAC
+2899,2023-12-26,Proposal,0,Organic,US
+2900,2023-10-02,Signup,0,Organic,EU
+2901,2023-10-02,Visit,0,Email,EU
+2902,2023-03-15,Qualified Lead,0,Organic,US
+2903,2023-05-03,Visit,0,Organic,APAC
+2904,2023-01-31,Signup,0,Referral,APAC
+2905,2023-09-23,Qualified Lead,0,Google Ads,APAC
+2906,2023-09-07,Visit,0,Email,APAC
+2907,2023-04-18,Visit,0,Google Ads,APAC
+2908,2023-04-14,Visit,0,Organic,US
+2909,2023-06-07,Qualified Lead,0,Organic,EU
+2910,2023-10-27,Visit,0,Referral,APAC
+2911,2023-10-23,Visit,0,Referral,EU
+2912,2023-04-03,Visit,0,Organic,APAC
+2913,2023-07-08,Signup,0,Referral,EU
+2914,2023-01-16,Qualified Lead,0,Google Ads,US
+2915,2023-02-23,Signup,0,Organic,APAC
+2916,2023-12-03,Visit,0,Email,US
+2917,2023-02-25,Signup,0,Email,APAC
+2918,2023-10-02,Visit,0,Organic,US
+2919,2023-02-19,Signup,0,Google Ads,US
+2920,2023-11-11,Closed Won,14890,Email,APAC
+2921,2023-05-14,Qualified Lead,0,Referral,US
+2922,2023-08-29,Signup,0,Email,US
+2923,2023-11-23,Proposal,0,Google Ads,US
+2924,2023-11-01,Visit,0,Email,APAC
+2925,2023-07-05,Visit,0,Google Ads,EU
+2926,2023-07-17,Signup,0,Organic,US
+2927,2023-04-25,Visit,0,Google Ads,EU
+2928,2023-12-10,Visit,0,Google Ads,EU
+2929,2023-05-23,Signup,0,Email,APAC
+2930,2023-11-26,Signup,0,Referral,EU
+2931,2023-04-05,Signup,0,Organic,APAC
+2932,2023-02-03,Proposal,0,Email,US
+2933,2023-01-28,Qualified Lead,0,Google Ads,EU
+2934,2023-12-04,Signup,0,Organic,APAC
+2935,2023-11-07,Visit,0,Referral,EU
+2936,2023-11-03,Proposal,0,Organic,APAC
+2937,2023-12-14,Proposal,0,Email,US
+2938,2023-05-05,Visit,0,Organic,EU
+2939,2023-09-24,Visit,0,Organic,EU
+2940,2023-09-04,Signup,0,Email,US
+2941,2023-04-12,Visit,0,Google Ads,EU
+2942,2023-08-21,Visit,0,Organic,APAC
+2943,2023-01-26,Visit,0,Referral,APAC
+2944,2023-04-27,Qualified Lead,0,Google Ads,EU
+2945,2023-07-29,Visit,0,Google Ads,EU
+2946,2023-05-06,Signup,0,Email,APAC
+2947,2023-05-14,Visit,0,Email,US
+2948,2023-09-28,Proposal,0,Referral,APAC
+2949,2023-10-24,Signup,0,Referral,EU
+2950,2023-06-30,Proposal,0,Google Ads,APAC
+2951,2023-07-23,Signup,0,Referral,EU
+2952,2023-07-02,Signup,0,Google Ads,APAC
+2953,2023-03-02,Visit,0,Google Ads,APAC
+2954,2023-07-29,Closed Won,7572,Organic,US
+2955,2023-05-26,Visit,0,Email,US
+2956,2023-09-12,Qualified Lead,0,Referral,US
+2957,2023-01-01,Signup,0,Email,US
+2958,2023-05-20,Qualified Lead,0,Organic,US
+2959,2023-01-15,Signup,0,Organic,EU
+2960,2023-02-20,Visit,0,Organic,EU
+2961,2023-07-29,Qualified Lead,0,Organic,US
+2962,2023-04-05,Qualified Lead,0,Email,EU
+2963,2023-04-09,Proposal,0,Google Ads,EU
+2964,2023-06-13,Signup,0,Google Ads,APAC
+2965,2023-01-22,Visit,0,Organic,APAC
+2966,2023-08-24,Visit,0,Email,EU
+2967,2023-11-18,Visit,0,Organic,EU
+2968,2023-02-19,Signup,0,Referral,EU
+2969,2023-02-15,Qualified Lead,0,Email,EU
+2970,2023-12-08,Signup,0,Organic,EU
+2971,2023-08-01,Signup,0,Google Ads,EU
+2972,2023-06-12,Qualified Lead,0,Referral,US
+2973,2023-02-21,Visit,0,Email,APAC
+2974,2023-07-29,Visit,0,Organic,EU
+2975,2023-05-14,Visit,0,Email,EU
+2976,2023-07-18,Visit,0,Email,EU
+2977,2023-05-03,Proposal,0,Organic,US
+2978,2023-06-29,Visit,0,Email,EU
+2979,2023-04-18,Closed Won,17335,Referral,APAC
+2980,2023-08-11,Proposal,0,Google Ads,APAC
+2981,2023-03-07,Signup,0,Google Ads,EU
+2982,2023-05-28,Signup,0,Email,US
+2983,2023-10-26,Signup,0,Referral,US
+2984,2023-01-13,Visit,0,Referral,US
+2985,2023-04-09,Visit,0,Google Ads,APAC
+2986,2023-02-28,Qualified Lead,0,Google Ads,US
+2987,2023-01-27,Visit,0,Referral,US
+2988,2023-01-21,Visit,0,Google Ads,APAC
+2989,2023-02-18,Signup,0,Referral,US
+2990,2023-06-07,Closed Won,8485,Email,APAC
+2991,2023-07-04,Signup,0,Referral,APAC
+2992,2023-04-27,Qualified Lead,0,Email,APAC
+2993,2023-05-15,Visit,0,Referral,EU
+2994,2023-11-27,Visit,0,Organic,APAC
+2995,2023-06-07,Visit,0,Organic,US
+2996,2023-06-19,Signup,0,Email,US
+2997,2023-07-03,Visit,0,Google Ads,APAC
+2998,2023-04-26,Visit,0,Google Ads,EU
+2999,2023-11-19,Visit,0,Google Ads,EU
+3000,2023-03-20,Qualified Lead,0,Organic,EU
+3001,2023-05-21,Qualified Lead,0,Email,EU
+3002,2023-01-23,Visit,0,Google Ads,APAC
+3003,2023-06-07,Qualified Lead,0,Email,US
+3004,2023-05-01,Proposal,0,Google Ads,APAC
+3005,2023-04-12,Visit,0,Organic,APAC
+3006,2023-04-07,Qualified Lead,0,Google Ads,US
+3007,2023-04-01,Closed Won,1509,Google Ads,US
+3008,2023-05-24,Visit,0,Email,EU
+3009,2023-12-27,Signup,0,Email,US
+3010,2023-12-21,Visit,0,Organic,US
+3011,2023-08-04,Visit,0,Referral,APAC
+3012,2023-10-04,Proposal,0,Email,EU
+3013,2023-08-17,Closed Won,14600,Email,US
+3014,2023-01-08,Signup,0,Referral,EU
+3015,2023-03-19,Visit,0,Google Ads,APAC
+3016,2023-03-08,Qualified Lead,0,Google Ads,EU
+3017,2023-03-09,Visit,0,Email,US
+3018,2023-02-15,Closed Won,19664,Email,APAC
+3019,2023-01-07,Qualified Lead,0,Google Ads,EU
+3020,2023-11-16,Visit,0,Email,APAC
+3021,2023-02-12,Signup,0,Google Ads,APAC
+3022,2023-10-26,Visit,0,Email,US
+3023,2023-07-05,Qualified Lead,0,Referral,US
+3024,2023-05-21,Signup,0,Organic,APAC
+3025,2023-08-01,Visit,0,Organic,EU
+3026,2023-01-08,Visit,0,Email,US
+3027,2023-05-20,Qualified Lead,0,Referral,US
+3028,2023-02-14,Visit,0,Referral,EU
+3029,2023-02-10,Visit,0,Referral,APAC
+3030,2023-12-07,Visit,0,Google Ads,APAC
+3031,2023-12-01,Qualified Lead,0,Email,EU
+3032,2023-03-09,Qualified Lead,0,Organic,EU
+3033,2023-02-19,Visit,0,Organic,US
+3034,2023-10-22,Signup,0,Email,US
+3035,2023-09-04,Signup,0,Organic,EU
+3036,2023-04-06,Signup,0,Referral,EU
+3037,2023-06-15,Visit,0,Organic,APAC
+3038,2023-05-28,Qualified Lead,0,Email,EU
+3039,2023-05-06,Signup,0,Referral,EU
+3040,2023-09-30,Visit,0,Organic,APAC
+3041,2023-03-29,Visit,0,Referral,APAC
+3042,2023-02-01,Proposal,0,Organic,APAC
+3043,2023-04-09,Signup,0,Referral,APAC
+3044,2023-10-20,Qualified Lead,0,Referral,APAC
+3045,2023-04-23,Qualified Lead,0,Referral,EU
+3046,2023-08-11,Visit,0,Email,US
+3047,2023-04-07,Signup,0,Email,EU
+3048,2023-12-11,Signup,0,Organic,EU
+3049,2023-07-30,Signup,0,Google Ads,APAC
+3050,2023-05-08,Visit,0,Organic,APAC
+3051,2023-01-18,Visit,0,Organic,APAC
+3052,2023-05-19,Signup,0,Google Ads,EU
+3053,2023-09-11,Signup,0,Referral,US
+3054,2023-02-03,Signup,0,Organic,US
+3055,2023-01-24,Signup,0,Google Ads,US
+3056,2023-12-22,Proposal,0,Email,EU
+3057,2023-09-16,Qualified Lead,0,Referral,US
+3058,2023-08-31,Visit,0,Google Ads,US
+3059,2023-12-11,Visit,0,Google Ads,EU
+3060,2023-09-17,Visit,0,Referral,EU
+3061,2023-01-20,Qualified Lead,0,Email,EU
+3062,2023-10-03,Qualified Lead,0,Referral,EU
+3063,2023-06-27,Visit,0,Referral,US
+3064,2023-08-05,Signup,0,Organic,US
+3065,2023-10-28,Signup,0,Referral,EU
+3066,2023-02-11,Signup,0,Email,APAC
+3067,2023-07-07,Signup,0,Email,APAC
+3068,2023-05-03,Proposal,0,Google Ads,APAC
+3069,2023-10-13,Visit,0,Google Ads,US
+3070,2023-10-06,Qualified Lead,0,Google Ads,US
+3071,2023-08-31,Closed Won,9689,Organic,APAC
+3072,2023-04-30,Visit,0,Referral,US
+3073,2023-03-21,Signup,0,Google Ads,EU
+3074,2023-09-17,Visit,0,Google Ads,APAC
+3075,2023-07-23,Signup,0,Referral,US
+3076,2023-07-23,Proposal,0,Organic,US
+3077,2023-12-22,Proposal,0,Email,EU
+3078,2023-01-06,Signup,0,Referral,APAC
+3079,2023-07-30,Signup,0,Referral,APAC
+3080,2023-10-25,Visit,0,Referral,APAC
+3081,2023-01-10,Proposal,0,Referral,EU
+3082,2023-04-22,Visit,0,Organic,US
+3083,2023-05-28,Visit,0,Email,US
+3084,2023-02-02,Visit,0,Google Ads,APAC
+3085,2023-09-03,Qualified Lead,0,Organic,APAC
+3086,2023-11-24,Qualified Lead,0,Google Ads,EU
+3087,2023-01-15,Qualified Lead,0,Google Ads,APAC
+3088,2023-10-24,Visit,0,Referral,EU
+3089,2023-01-04,Qualified Lead,0,Organic,US
+3090,2023-06-15,Visit,0,Google Ads,EU
+3091,2023-04-07,Visit,0,Google Ads,EU
+3092,2023-11-09,Signup,0,Referral,EU
+3093,2023-03-25,Signup,0,Organic,APAC
+3094,2023-01-04,Visit,0,Email,APAC
+3095,2023-02-08,Visit,0,Organic,APAC
+3096,2023-10-01,Signup,0,Google Ads,US
+3097,2023-03-23,Qualified Lead,0,Organic,EU
+3098,2023-11-20,Signup,0,Organic,EU
+3099,2023-02-15,Visit,0,Email,US
+3100,2023-05-09,Qualified Lead,0,Google Ads,APAC
+3101,2023-10-28,Visit,0,Google Ads,US
+3102,2023-02-17,Qualified Lead,0,Email,APAC
+3103,2023-12-27,Visit,0,Email,US
+3104,2023-11-12,Qualified Lead,0,Referral,APAC
+3105,2023-06-23,Visit,0,Email,EU
+3106,2023-06-26,Qualified Lead,0,Google Ads,EU
+3107,2023-02-17,Signup,0,Organic,APAC
+3108,2023-11-03,Visit,0,Google Ads,EU
+3109,2023-06-09,Closed Won,10213,Referral,APAC
+3110,2023-02-20,Visit,0,Google Ads,US
+3111,2023-05-15,Closed Won,2898,Referral,EU
+3112,2023-10-20,Closed Won,8169,Google Ads,EU
+3113,2023-08-06,Qualified Lead,0,Referral,US
+3114,2023-05-16,Signup,0,Organic,US
+3115,2023-11-11,Visit,0,Google Ads,APAC
+3116,2023-08-02,Qualified Lead,0,Referral,EU
+3117,2023-02-26,Visit,0,Organic,EU
+3118,2023-10-30,Qualified Lead,0,Email,APAC
+3119,2023-02-27,Visit,0,Email,US
+3120,2023-03-05,Proposal,0,Google Ads,EU
+3121,2023-09-07,Qualified Lead,0,Email,APAC
+3122,2023-05-01,Closed Won,16419,Organic,APAC
+3123,2023-12-08,Signup,0,Google Ads,APAC
+3124,2023-12-26,Signup,0,Email,US
+3125,2023-06-22,Signup,0,Google Ads,APAC
+3126,2023-10-20,Signup,0,Referral,US
+3127,2023-11-26,Visit,0,Referral,EU
+3128,2023-06-15,Visit,0,Email,APAC
+3129,2023-08-26,Visit,0,Organic,US
+3130,2023-01-04,Qualified Lead,0,Organic,US
+3131,2023-03-26,Visit,0,Google Ads,APAC
+3132,2023-07-07,Visit,0,Organic,APAC
+3133,2023-04-25,Visit,0,Google Ads,US
+3134,2023-01-27,Qualified Lead,0,Email,US
+3135,2023-06-09,Visit,0,Organic,APAC
+3136,2023-09-10,Signup,0,Organic,US
+3137,2023-11-18,Signup,0,Referral,EU
+3138,2023-07-21,Qualified Lead,0,Organic,EU
+3139,2023-09-25,Closed Won,11414,Google Ads,EU
+3140,2023-05-09,Closed Won,19382,Organic,APAC
+3141,2023-10-09,Visit,0,Google Ads,APAC
+3142,2023-11-24,Visit,0,Google Ads,US
+3143,2023-08-03,Visit,0,Google Ads,APAC
+3144,2023-11-15,Signup,0,Email,US
+3145,2023-04-10,Closed Won,18722,Organic,APAC
+3146,2023-11-26,Qualified Lead,0,Organic,APAC
+3147,2023-09-12,Qualified Lead,0,Google Ads,APAC
+3148,2023-05-26,Signup,0,Email,EU
+3149,2023-05-20,Qualified Lead,0,Email,US
+3150,2023-01-10,Visit,0,Referral,APAC
+3151,2023-07-28,Qualified Lead,0,Referral,APAC
+3152,2023-07-05,Visit,0,Email,US
+3153,2023-07-30,Proposal,0,Google Ads,EU
+3154,2023-03-17,Qualified Lead,0,Organic,APAC
+3155,2023-12-14,Signup,0,Email,EU
+3156,2023-11-02,Visit,0,Google Ads,EU
+3157,2023-07-31,Visit,0,Organic,EU
+3158,2023-03-02,Signup,0,Email,EU
+3159,2023-09-10,Visit,0,Email,APAC
+3160,2023-11-20,Visit,0,Google Ads,APAC
+3161,2023-08-06,Visit,0,Referral,APAC
+3162,2023-01-12,Visit,0,Email,APAC
+3163,2023-06-26,Signup,0,Referral,APAC
+3164,2023-04-16,Signup,0,Google Ads,US
+3165,2023-08-21,Visit,0,Google Ads,EU
+3166,2023-10-07,Visit,0,Referral,US
+3167,2023-07-22,Proposal,0,Google Ads,APAC
+3168,2023-04-07,Proposal,0,Referral,US
+3169,2023-12-23,Proposal,0,Google Ads,US
+3170,2023-09-06,Qualified Lead,0,Email,US
+3171,2023-04-04,Signup,0,Referral,APAC
+3172,2023-07-11,Proposal,0,Google Ads,US
+3173,2023-09-04,Proposal,0,Organic,EU
+3174,2023-11-30,Visit,0,Email,EU
+3175,2023-04-20,Qualified Lead,0,Referral,APAC
+3176,2023-10-02,Visit,0,Referral,EU
+3177,2023-07-07,Visit,0,Organic,US
+3178,2023-06-07,Signup,0,Google Ads,EU
+3179,2023-05-09,Proposal,0,Email,US
+3180,2023-04-13,Visit,0,Organic,APAC
+3181,2023-03-06,Visit,0,Email,APAC
+3182,2023-02-17,Visit,0,Email,APAC
+3183,2023-06-28,Visit,0,Google Ads,US
+3184,2023-10-19,Signup,0,Google Ads,APAC
+3185,2023-03-04,Visit,0,Email,APAC
+3186,2023-04-29,Visit,0,Google Ads,US
+3187,2023-02-10,Visit,0,Email,APAC
+3188,2023-01-16,Qualified Lead,0,Google Ads,EU
+3189,2023-09-22,Closed Won,9927,Email,US
+3190,2023-04-01,Visit,0,Email,APAC
+3191,2023-04-20,Signup,0,Organic,APAC
+3192,2023-06-24,Qualified Lead,0,Referral,US
+3193,2023-04-13,Visit,0,Email,EU
+3194,2023-05-05,Signup,0,Google Ads,US
+3195,2023-01-04,Visit,0,Google Ads,US
+3196,2023-05-30,Qualified Lead,0,Email,US
+3197,2023-06-18,Visit,0,Organic,US
+3198,2023-09-24,Visit,0,Organic,APAC
+3199,2023-02-22,Visit,0,Organic,EU
+3200,2023-10-07,Closed Won,5114,Referral,APAC
+3201,2023-04-04,Qualified Lead,0,Organic,US
+3202,2023-11-02,Signup,0,Email,EU
+3203,2023-01-15,Signup,0,Referral,APAC
+3204,2023-01-01,Signup,0,Referral,US
+3205,2023-11-23,Signup,0,Referral,EU
+3206,2023-02-07,Visit,0,Organic,EU
+3207,2023-09-07,Visit,0,Referral,EU
+3208,2023-04-03,Proposal,0,Email,APAC
+3209,2023-05-02,Signup,0,Google Ads,APAC
+3210,2023-06-01,Qualified Lead,0,Email,APAC
+3211,2023-11-08,Qualified Lead,0,Referral,US
+3212,2023-06-24,Qualified Lead,0,Referral,US
+3213,2023-05-17,Signup,0,Referral,EU
+3214,2023-07-12,Visit,0,Referral,US
+3215,2023-10-23,Visit,0,Google Ads,US
+3216,2023-07-24,Closed Won,9436,Google Ads,APAC
+3217,2023-10-09,Qualified Lead,0,Organic,US
+3218,2023-09-29,Visit,0,Organic,EU
+3219,2023-05-31,Visit,0,Referral,EU
+3220,2023-08-12,Proposal,0,Google Ads,EU
+3221,2023-05-27,Visit,0,Referral,US
+3222,2023-08-07,Signup,0,Google Ads,EU
+3223,2023-02-26,Qualified Lead,0,Organic,APAC
+3224,2023-10-21,Signup,0,Email,APAC
+3225,2023-03-04,Qualified Lead,0,Organic,EU
+3226,2023-11-03,Visit,0,Organic,EU
+3227,2023-12-07,Visit,0,Email,US
+3228,2023-05-19,Qualified Lead,0,Google Ads,EU
+3229,2023-06-22,Proposal,0,Organic,APAC
+3230,2023-08-27,Signup,0,Referral,US
+3231,2023-02-14,Visit,0,Referral,US
+3232,2023-06-22,Signup,0,Referral,EU
+3233,2023-03-15,Visit,0,Email,EU
+3234,2023-06-03,Visit,0,Referral,APAC
+3235,2023-05-07,Signup,0,Google Ads,APAC
+3236,2023-11-12,Signup,0,Email,US
+3237,2023-04-16,Visit,0,Referral,EU
+3238,2023-12-08,Visit,0,Google Ads,EU
+3239,2023-06-07,Closed Won,17757,Email,APAC
+3240,2023-10-25,Visit,0,Email,EU
+3241,2023-05-08,Proposal,0,Email,US
+3242,2023-01-13,Closed Won,5847,Organic,APAC
+3243,2023-07-15,Qualified Lead,0,Referral,APAC
+3244,2023-12-25,Visit,0,Organic,EU
+3245,2023-10-25,Signup,0,Google Ads,EU
+3246,2023-07-21,Signup,0,Organic,EU
+3247,2023-09-20,Closed Won,14957,Organic,US
+3248,2023-12-02,Proposal,0,Referral,APAC
+3249,2023-12-01,Signup,0,Referral,EU
+3250,2023-07-19,Visit,0,Referral,APAC
+3251,2023-05-11,Visit,0,Email,APAC
+3252,2023-07-18,Visit,0,Organic,EU
+3253,2023-11-08,Visit,0,Email,US
+3254,2023-01-16,Proposal,0,Referral,APAC
+3255,2023-07-08,Visit,0,Email,EU
+3256,2023-12-17,Proposal,0,Google Ads,US
+3257,2023-02-02,Proposal,0,Google Ads,EU
+3258,2023-08-25,Visit,0,Email,EU
+3259,2023-05-03,Qualified Lead,0,Referral,EU
+3260,2023-03-05,Signup,0,Email,US
+3261,2023-11-02,Signup,0,Google Ads,EU
+3262,2023-11-20,Visit,0,Email,EU
+3263,2023-12-08,Visit,0,Google Ads,US
+3264,2023-03-17,Qualified Lead,0,Referral,EU
+3265,2023-01-28,Signup,0,Email,US
+3266,2023-05-15,Proposal,0,Email,US
+3267,2023-07-25,Proposal,0,Google Ads,US
+3268,2023-03-12,Proposal,0,Referral,EU
+3269,2023-10-30,Visit,0,Email,US
+3270,2023-07-19,Signup,0,Email,EU
+3271,2023-07-13,Signup,0,Organic,US
+3272,2023-06-16,Visit,0,Organic,APAC
+3273,2023-06-30,Qualified Lead,0,Referral,APAC
+3274,2023-11-01,Qualified Lead,0,Google Ads,US
+3275,2023-10-05,Visit,0,Email,APAC
+3276,2023-06-28,Signup,0,Referral,EU
+3277,2023-10-28,Qualified Lead,0,Google Ads,US
+3278,2023-02-10,Proposal,0,Google Ads,APAC
+3279,2023-06-10,Visit,0,Email,US
+3280,2023-11-02,Signup,0,Email,APAC
+3281,2023-10-01,Proposal,0,Organic,APAC
+3282,2023-03-04,Signup,0,Email,US
+3283,2023-02-23,Qualified Lead,0,Referral,EU
+3284,2023-12-14,Visit,0,Organic,APAC
+3285,2023-10-19,Signup,0,Referral,EU
+3286,2023-07-09,Qualified Lead,0,Organic,EU
+3287,2023-12-28,Visit,0,Organic,US
+3288,2023-09-20,Qualified Lead,0,Organic,APAC
+3289,2023-06-04,Visit,0,Google Ads,EU
+3290,2023-01-07,Closed Won,10458,Google Ads,APAC
+3291,2023-06-05,Signup,0,Organic,EU
+3292,2023-09-12,Signup,0,Referral,APAC
+3293,2023-03-28,Signup,0,Email,EU
+3294,2023-03-13,Visit,0,Email,APAC
+3295,2023-02-16,Visit,0,Organic,EU
+3296,2023-11-18,Signup,0,Email,US
+3297,2023-02-22,Visit,0,Google Ads,EU
+3298,2023-04-13,Qualified Lead,0,Referral,APAC
+3299,2023-02-11,Visit,0,Organic,US
+3300,2023-01-25,Visit,0,Organic,EU
+3301,2023-06-08,Signup,0,Referral,EU
+3302,2023-09-06,Proposal,0,Google Ads,APAC
+3303,2023-05-09,Signup,0,Google Ads,US
+3304,2023-12-15,Visit,0,Email,US
+3305,2023-11-05,Visit,0,Google Ads,APAC
+3306,2023-07-09,Proposal,0,Organic,APAC
+3307,2023-01-29,Signup,0,Google Ads,APAC
+3308,2023-04-08,Qualified Lead,0,Referral,US
+3309,2023-08-27,Proposal,0,Google Ads,US
+3310,2023-06-04,Visit,0,Email,US
+3311,2023-11-15,Signup,0,Organic,APAC
+3312,2023-04-03,Visit,0,Organic,US
+3313,2023-12-21,Visit,0,Organic,US
+3314,2023-11-23,Qualified Lead,0,Organic,EU
+3315,2023-09-11,Signup,0,Organic,US
+3316,2023-07-05,Signup,0,Google Ads,US
+3317,2023-02-03,Signup,0,Organic,EU
+3318,2023-03-01,Qualified Lead,0,Organic,APAC
+3319,2023-08-03,Visit,0,Organic,APAC
+3320,2023-04-23,Visit,0,Referral,EU
+3321,2024-01-01,Visit,0,Google Ads,APAC
+3322,2023-02-17,Proposal,0,Organic,APAC
+3323,2023-01-25,Signup,0,Email,US
+3324,2023-12-12,Closed Won,11413,Referral,APAC
+3325,2023-04-17,Qualified Lead,0,Google Ads,EU
+3326,2023-09-11,Qualified Lead,0,Google Ads,EU
+3327,2023-05-10,Visit,0,Organic,US
+3328,2023-09-05,Signup,0,Email,US
+3329,2023-11-27,Visit,0,Organic,US
+3330,2023-09-12,Signup,0,Google Ads,EU
+3331,2023-12-25,Proposal,0,Email,EU
+3332,2023-12-17,Qualified Lead,0,Email,APAC
+3333,2023-07-10,Visit,0,Email,APAC
+3334,2023-06-16,Signup,0,Email,EU
+3335,2023-01-23,Qualified Lead,0,Google Ads,EU
+3336,2023-03-11,Signup,0,Google Ads,EU
+3337,2023-04-12,Visit,0,Google Ads,APAC
+3338,2023-10-05,Signup,0,Organic,APAC
+3339,2023-06-06,Visit,0,Email,US
+3340,2023-07-04,Visit,0,Google Ads,EU
+3341,2023-07-13,Qualified Lead,0,Referral,EU
+3342,2023-08-09,Closed Won,9999,Email,US
+3343,2023-11-29,Visit,0,Organic,APAC
+3344,2023-10-16,Closed Won,2290,Referral,EU
+3345,2023-06-15,Proposal,0,Organic,US
+3346,2023-09-25,Visit,0,Email,EU
+3347,2023-12-14,Visit,0,Referral,US
+3348,2023-05-15,Qualified Lead,0,Organic,APAC
+3349,2023-06-25,Visit,0,Referral,US
+3350,2023-04-14,Visit,0,Organic,US
+3351,2023-12-19,Signup,0,Google Ads,EU
+3352,2023-04-27,Visit,0,Referral,EU
+3353,2023-03-04,Visit,0,Organic,US
+3354,2023-07-16,Proposal,0,Email,US
+3355,2023-06-08,Visit,0,Referral,US
+3356,2023-08-24,Visit,0,Organic,US
+3357,2023-03-16,Visit,0,Google Ads,APAC
+3358,2023-11-28,Proposal,0,Referral,APAC
+3359,2023-12-08,Proposal,0,Referral,US
+3360,2023-06-23,Visit,0,Organic,EU
+3361,2023-01-18,Signup,0,Organic,US
+3362,2023-08-19,Proposal,0,Google Ads,APAC
+3363,2023-03-24,Signup,0,Referral,US
+3364,2023-05-05,Signup,0,Email,US
+3365,2023-07-12,Signup,0,Email,APAC
+3366,2023-10-08,Signup,0,Referral,APAC
+3367,2023-11-08,Visit,0,Referral,APAC
+3368,2023-07-25,Qualified Lead,0,Email,US
+3369,2023-03-29,Visit,0,Referral,APAC
+3370,2023-08-11,Proposal,0,Email,EU
+3371,2023-05-02,Visit,0,Organic,EU
+3372,2023-08-02,Signup,0,Organic,APAC
+3373,2023-04-06,Closed Won,7530,Email,US
+3374,2023-03-18,Closed Won,14793,Organic,US
+3375,2023-05-27,Visit,0,Referral,US
+3376,2023-04-15,Signup,0,Email,APAC
+3377,2023-05-27,Signup,0,Google Ads,APAC
+3378,2023-06-14,Visit,0,Referral,EU
+3379,2023-01-14,Visit,0,Email,EU
+3380,2023-10-27,Qualified Lead,0,Google Ads,EU
+3381,2023-06-05,Proposal,0,Referral,APAC
+3382,2023-04-01,Visit,0,Organic,US
+3383,2023-04-13,Signup,0,Referral,APAC
+3384,2023-04-05,Visit,0,Organic,US
+3385,2023-12-03,Visit,0,Referral,APAC
+3386,2023-12-10,Proposal,0,Google Ads,APAC
+3387,2023-02-05,Proposal,0,Referral,US
+3388,2023-07-14,Visit,0,Email,US
+3389,2023-06-01,Signup,0,Referral,US
+3390,2023-11-17,Visit,0,Organic,US
+3391,2023-07-03,Visit,0,Email,EU
+3392,2023-05-20,Visit,0,Referral,APAC
+3393,2023-05-29,Qualified Lead,0,Organic,APAC
+3394,2023-06-14,Visit,0,Referral,US
+3395,2023-06-25,Visit,0,Organic,EU
+3396,2023-04-08,Proposal,0,Email,US
+3397,2023-01-17,Signup,0,Referral,EU
+3398,2023-11-20,Signup,0,Google Ads,EU
+3399,2023-05-20,Visit,0,Email,US
+3400,2023-09-21,Qualified Lead,0,Organic,APAC
+3401,2023-12-15,Visit,0,Email,US
+3402,2023-10-01,Visit,0,Google Ads,APAC
+3403,2023-07-09,Visit,0,Referral,APAC
+3404,2023-09-18,Signup,0,Referral,US
+3405,2023-12-01,Visit,0,Google Ads,EU
+3406,2023-03-07,Signup,0,Referral,US
+3407,2023-02-14,Proposal,0,Organic,EU
+3408,2023-01-05,Proposal,0,Email,US
+3409,2023-08-18,Signup,0,Email,APAC
+3410,2023-08-03,Qualified Lead,0,Organic,EU
+3411,2023-12-29,Qualified Lead,0,Google Ads,US
+3412,2023-01-29,Qualified Lead,0,Google Ads,US
+3413,2023-04-26,Visit,0,Referral,APAC
+3414,2023-10-22,Signup,0,Referral,EU
+3415,2023-06-24,Visit,0,Email,EU
+3416,2023-10-11,Proposal,0,Google Ads,US
+3417,2023-12-19,Signup,0,Google Ads,APAC
+3418,2023-12-15,Qualified Lead,0,Organic,EU
+3419,2023-07-14,Visit,0,Email,US
+3420,2023-05-18,Qualified Lead,0,Email,EU
+3421,2023-01-29,Visit,0,Email,US
+3422,2023-06-08,Visit,0,Email,APAC
+3423,2023-12-02,Visit,0,Referral,EU
+3424,2023-09-11,Signup,0,Organic,EU
+3425,2023-10-31,Qualified Lead,0,Email,US
+3426,2023-01-29,Signup,0,Referral,EU
+3427,2023-07-12,Visit,0,Email,EU
+3428,2023-02-03,Signup,0,Organic,EU
+3429,2023-09-13,Qualified Lead,0,Google Ads,EU
+3430,2023-12-24,Signup,0,Referral,APAC
+3431,2023-08-02,Signup,0,Email,EU
+3432,2023-01-03,Visit,0,Email,US
+3433,2023-06-30,Visit,0,Referral,APAC
+3434,2023-04-12,Signup,0,Organic,APAC
+3435,2023-07-31,Visit,0,Referral,US
+3436,2023-05-25,Visit,0,Email,APAC
+3437,2023-09-17,Visit,0,Organic,US
+3438,2023-09-14,Visit,0,Referral,US
+3439,2023-07-19,Visit,0,Referral,EU
+3440,2023-05-21,Signup,0,Referral,US
+3441,2023-07-30,Signup,0,Google Ads,US
+3442,2023-05-20,Visit,0,Organic,EU
+3443,2023-06-19,Signup,0,Referral,APAC
+3444,2023-01-30,Proposal,0,Google Ads,US
+3445,2023-10-05,Proposal,0,Referral,US
+3446,2023-10-12,Visit,0,Organic,EU
+3447,2023-06-02,Qualified Lead,0,Google Ads,APAC
+3448,2023-01-28,Visit,0,Google Ads,US
+3449,2023-08-24,Signup,0,Referral,EU
+3450,2023-01-19,Closed Won,3069,Referral,EU
+3451,2023-11-28,Visit,0,Email,EU
+3452,2023-06-22,Visit,0,Referral,EU
+3453,2023-05-29,Visit,0,Google Ads,US
+3454,2023-04-20,Visit,0,Google Ads,EU
+3455,2023-08-09,Signup,0,Email,APAC
+3456,2023-11-27,Signup,0,Organic,US
+3457,2023-11-20,Visit,0,Organic,US
+3458,2023-07-06,Visit,0,Email,APAC
+3459,2023-08-15,Qualified Lead,0,Google Ads,APAC
+3460,2023-11-27,Qualified Lead,0,Referral,EU
+3461,2023-06-29,Qualified Lead,0,Email,APAC
+3462,2023-01-27,Signup,0,Google Ads,APAC
+3463,2023-07-20,Signup,0,Google Ads,APAC
+3464,2023-01-19,Visit,0,Email,US
+3465,2023-07-21,Visit,0,Google Ads,EU
+3466,2023-10-28,Visit,0,Organic,EU
+3467,2023-02-27,Visit,0,Email,APAC
+3468,2023-08-25,Qualified Lead,0,Organic,US
+3469,2023-12-06,Qualified Lead,0,Organic,APAC
+3470,2023-11-29,Qualified Lead,0,Referral,EU
+3471,2023-07-01,Visit,0,Email,APAC
+3472,2023-06-01,Qualified Lead,0,Organic,EU
+3473,2023-12-22,Closed Won,13112,Google Ads,US
+3474,2023-12-14,Visit,0,Google Ads,EU
+3475,2023-08-05,Qualified Lead,0,Referral,US
+3476,2023-12-04,Signup,0,Referral,APAC
+3477,2023-12-19,Proposal,0,Referral,EU
+3478,2023-03-08,Visit,0,Email,APAC
+3479,2023-02-15,Signup,0,Organic,EU
+3480,2023-08-17,Proposal,0,Referral,US
+3481,2023-07-21,Proposal,0,Referral,APAC
+3482,2023-12-03,Proposal,0,Organic,EU
+3483,2023-03-09,Closed Won,576,Organic,US
+3484,2023-11-13,Signup,0,Organic,EU
+3485,2023-03-13,Closed Won,8669,Email,US
+3486,2023-03-17,Proposal,0,Referral,US
+3487,2023-06-01,Signup,0,Organic,US
+3488,2023-02-07,Qualified Lead,0,Email,US
+3489,2023-02-19,Visit,0,Referral,EU
+3490,2023-08-19,Closed Won,9580,Organic,APAC
+3491,2023-09-20,Qualified Lead,0,Google Ads,US
+3492,2023-08-04,Signup,0,Email,APAC
+3493,2023-10-13,Visit,0,Google Ads,US
+3494,2023-10-25,Qualified Lead,0,Referral,APAC
+3495,2023-12-25,Visit,0,Google Ads,EU
+3496,2023-09-11,Signup,0,Google Ads,EU
+3497,2023-11-25,Visit,0,Email,APAC
+3498,2023-09-07,Signup,0,Referral,EU
+3499,2023-04-06,Visit,0,Email,EU
+3500,2023-08-24,Visit,0,Referral,US
+3501,2023-06-22,Visit,0,Organic,US
+3502,2023-02-25,Qualified Lead,0,Email,US
+3503,2023-12-09,Qualified Lead,0,Referral,EU
+3504,2023-12-28,Visit,0,Referral,APAC
+3505,2023-07-13,Proposal,0,Email,EU
+3506,2023-09-18,Signup,0,Organic,US
+3507,2023-03-11,Signup,0,Email,EU
+3508,2023-04-06,Visit,0,Organic,APAC
+3509,2023-01-17,Signup,0,Organic,EU
+3510,2023-02-09,Proposal,0,Referral,APAC
+3511,2023-09-28,Visit,0,Organic,US
+3512,2023-04-23,Visit,0,Referral,US
+3513,2023-10-29,Signup,0,Google Ads,US
+3514,2023-10-07,Visit,0,Referral,EU
+3515,2023-01-12,Visit,0,Google Ads,EU
+3516,2023-03-05,Qualified Lead,0,Google Ads,US
+3517,2023-10-15,Qualified Lead,0,Google Ads,US
+3518,2023-11-24,Proposal,0,Google Ads,APAC
+3519,2023-08-15,Signup,0,Organic,EU
+3520,2023-05-21,Signup,0,Referral,APAC
+3521,2023-03-31,Visit,0,Organic,EU
+3522,2023-10-06,Visit,0,Email,APAC
+3523,2023-01-17,Signup,0,Email,EU
+3524,2023-06-28,Qualified Lead,0,Referral,APAC
+3525,2023-09-25,Qualified Lead,0,Referral,APAC
+3526,2023-07-25,Signup,0,Organic,APAC
+3527,2023-04-22,Qualified Lead,0,Google Ads,EU
+3528,2023-01-28,Signup,0,Google Ads,APAC
+3529,2023-08-05,Visit,0,Organic,APAC
+3530,2023-07-15,Signup,0,Google Ads,APAC
+3531,2023-09-03,Qualified Lead,0,Referral,APAC
+3532,2023-02-16,Signup,0,Referral,APAC
+3533,2023-06-26,Proposal,0,Google Ads,US
+3534,2023-09-28,Qualified Lead,0,Google Ads,APAC
+3535,2023-09-09,Visit,0,Referral,EU
+3536,2023-06-12,Signup,0,Organic,EU
+3537,2023-07-31,Signup,0,Referral,EU
+3538,2023-09-17,Qualified Lead,0,Referral,APAC
+3539,2023-01-28,Qualified Lead,0,Google Ads,EU
+3540,2023-03-08,Visit,0,Organic,US
+3541,2023-07-21,Signup,0,Email,EU
+3542,2023-10-08,Signup,0,Referral,US
+3543,2023-12-28,Qualified Lead,0,Google Ads,EU
+3544,2023-05-15,Signup,0,Organic,US
+3545,2023-10-08,Qualified Lead,0,Organic,EU
+3546,2023-08-04,Proposal,0,Organic,APAC
+3547,2023-08-24,Signup,0,Email,APAC
+3548,2023-08-23,Qualified Lead,0,Referral,APAC
+3549,2023-02-04,Signup,0,Google Ads,APAC
+3550,2023-11-01,Signup,0,Referral,US
+3551,2023-09-30,Signup,0,Referral,US
+3552,2023-09-20,Visit,0,Google Ads,US
+3553,2023-07-04,Visit,0,Referral,APAC
+3554,2023-06-05,Signup,0,Organic,US
+3555,2023-05-07,Proposal,0,Referral,US
+3556,2023-02-02,Proposal,0,Google Ads,EU
+3557,2023-02-03,Signup,0,Referral,US
+3558,2023-05-30,Visit,0,Email,US
+3559,2023-08-23,Signup,0,Email,APAC
+3560,2023-09-21,Closed Won,18084,Referral,US
+3561,2023-02-20,Qualified Lead,0,Organic,EU
+3562,2023-12-21,Visit,0,Email,US
+3563,2023-11-14,Signup,0,Email,US
+3564,2023-08-02,Proposal,0,Email,US
+3565,2023-06-13,Visit,0,Google Ads,APAC
+3566,2023-09-29,Visit,0,Google Ads,EU
+3567,2023-08-18,Visit,0,Organic,APAC
+3568,2023-03-27,Qualified Lead,0,Email,APAC
+3569,2023-09-01,Signup,0,Organic,US
+3570,2023-12-03,Visit,0,Email,APAC
+3571,2023-10-04,Signup,0,Google Ads,APAC
+3572,2023-07-31,Proposal,0,Email,APAC
+3573,2023-07-13,Signup,0,Organic,EU
+3574,2023-09-05,Proposal,0,Referral,US
+3575,2023-03-12,Signup,0,Organic,EU
+3576,2023-05-09,Signup,0,Organic,APAC
+3577,2023-06-03,Visit,0,Referral,US
+3578,2023-02-11,Visit,0,Google Ads,APAC
+3579,2023-08-18,Visit,0,Referral,APAC
+3580,2023-06-20,Signup,0,Organic,US
+3581,2023-06-24,Visit,0,Email,US
+3582,2023-08-31,Qualified Lead,0,Email,APAC
+3583,2023-05-22,Visit,0,Organic,EU
+3584,2023-01-29,Qualified Lead,0,Email,EU
+3585,2023-09-23,Closed Won,11692,Email,US
+3586,2023-03-09,Qualified Lead,0,Email,APAC
+3587,2023-11-17,Visit,0,Organic,EU
+3588,2023-03-25,Qualified Lead,0,Google Ads,EU
+3589,2023-09-19,Closed Won,13157,Referral,US
+3590,2023-11-20,Qualified Lead,0,Organic,US
+3591,2023-09-26,Visit,0,Email,APAC
+3592,2023-01-19,Qualified Lead,0,Referral,APAC
+3593,2023-10-15,Visit,0,Referral,US
+3594,2023-05-20,Proposal,0,Referral,EU
+3595,2023-08-08,Signup,0,Google Ads,EU
+3596,2023-05-09,Qualified Lead,0,Email,US
+3597,2023-08-19,Visit,0,Email,US
+3598,2023-03-20,Closed Won,533,Organic,APAC
+3599,2023-02-26,Signup,0,Referral,APAC
+3600,2023-02-13,Visit,0,Referral,APAC
+3601,2023-02-22,Proposal,0,Email,APAC
+3602,2023-11-17,Signup,0,Referral,US
+3603,2023-06-25,Signup,0,Organic,APAC
+3604,2023-09-14,Signup,0,Referral,US
+3605,2023-10-04,Qualified Lead,0,Email,APAC
+3606,2023-12-09,Visit,0,Email,US
+3607,2023-05-30,Visit,0,Organic,US
+3608,2023-01-29,Qualified Lead,0,Google Ads,EU
+3609,2023-10-13,Signup,0,Organic,US
+3610,2023-10-06,Qualified Lead,0,Organic,US
+3611,2023-04-22,Proposal,0,Google Ads,EU
+3612,2023-11-13,Qualified Lead,0,Email,EU
+3613,2023-01-02,Visit,0,Organic,APAC
+3614,2023-08-07,Visit,0,Referral,US
+3615,2023-10-26,Signup,0,Email,EU
+3616,2023-06-10,Signup,0,Email,EU
+3617,2023-08-26,Closed Won,3475,Organic,EU
+3618,2023-12-26,Visit,0,Referral,EU
+3619,2023-12-13,Signup,0,Referral,US
+3620,2023-10-31,Visit,0,Google Ads,APAC
+3621,2023-10-17,Visit,0,Referral,EU
+3622,2023-08-30,Visit,0,Referral,EU
+3623,2023-08-20,Visit,0,Organic,APAC
+3624,2023-08-22,Signup,0,Organic,APAC
+3625,2023-09-03,Qualified Lead,0,Email,US
+3626,2023-12-23,Visit,0,Email,APAC
+3627,2023-05-26,Signup,0,Referral,US
+3628,2023-02-11,Signup,0,Referral,US
+3629,2023-03-06,Visit,0,Email,US
+3630,2023-03-29,Qualified Lead,0,Email,US
+3631,2023-05-23,Visit,0,Referral,EU
+3632,2023-02-08,Visit,0,Google Ads,US
+3633,2023-01-15,Visit,0,Referral,US
+3634,2023-04-12,Signup,0,Organic,US
+3635,2023-02-05,Visit,0,Email,EU
+3636,2023-09-21,Signup,0,Referral,US
+3637,2023-02-16,Visit,0,Organic,APAC
+3638,2023-11-08,Visit,0,Email,APAC
+3639,2023-05-09,Visit,0,Google Ads,APAC
+3640,2023-10-04,Visit,0,Organic,US
+3641,2023-10-31,Visit,0,Email,EU
+3642,2023-05-14,Signup,0,Referral,EU
+3643,2023-09-11,Qualified Lead,0,Email,EU
+3644,2023-03-05,Visit,0,Organic,APAC
+3645,2023-07-29,Qualified Lead,0,Organic,US
+3646,2023-07-05,Signup,0,Referral,APAC
+3647,2023-07-13,Visit,0,Email,US
+3648,2023-04-11,Visit,0,Organic,APAC
+3649,2023-09-01,Proposal,0,Email,EU
+3650,2023-01-05,Signup,0,Google Ads,APAC
+3651,2023-10-01,Visit,0,Referral,APAC
+3652,2023-11-15,Signup,0,Organic,APAC
+3653,2023-04-29,Visit,0,Referral,EU
+3654,2023-06-11,Qualified Lead,0,Google Ads,EU
+3655,2023-09-12,Visit,0,Organic,EU
+3656,2023-03-08,Visit,0,Email,APAC
+3657,2023-05-03,Qualified Lead,0,Organic,US
+3658,2023-11-03,Qualified Lead,0,Google Ads,US
+3659,2023-12-22,Qualified Lead,0,Google Ads,US
+3660,2023-08-19,Visit,0,Google Ads,EU
+3661,2023-04-15,Signup,0,Referral,EU
+3662,2023-10-09,Qualified Lead,0,Organic,EU
+3663,2023-01-15,Closed Won,11188,Organic,US
+3664,2023-08-06,Proposal,0,Referral,EU
+3665,2023-08-21,Signup,0,Organic,US
+3666,2023-04-24,Closed Won,19473,Organic,EU
+3667,2023-01-30,Signup,0,Organic,APAC
+3668,2023-10-12,Visit,0,Organic,EU
+3669,2023-10-24,Visit,0,Referral,EU
+3670,2023-11-17,Closed Won,3515,Referral,EU
+3671,2023-01-18,Signup,0,Email,APAC
+3672,2023-08-04,Qualified Lead,0,Referral,APAC
+3673,2023-01-29,Visit,0,Google Ads,APAC
+3674,2023-05-10,Signup,0,Email,EU
+3675,2023-03-11,Signup,0,Organic,APAC
+3676,2023-10-27,Visit,0,Email,APAC
+3677,2023-12-15,Closed Won,6510,Email,EU
+3678,2023-01-29,Visit,0,Google Ads,EU
+3679,2023-08-16,Visit,0,Organic,US
+3680,2023-10-02,Signup,0,Organic,EU
+3681,2023-11-01,Visit,0,Google Ads,EU
+3682,2023-07-11,Visit,0,Referral,US
+3683,2023-07-01,Visit,0,Referral,EU
+3684,2023-11-05,Proposal,0,Referral,APAC
+3685,2023-01-12,Visit,0,Google Ads,US
+3686,2023-10-01,Signup,0,Google Ads,US
+3687,2023-09-02,Signup,0,Email,EU
+3688,2023-03-20,Visit,0,Referral,APAC
+3689,2023-04-06,Visit,0,Referral,APAC
+3690,2023-03-20,Signup,0,Email,US
+3691,2023-02-15,Qualified Lead,0,Email,APAC
+3692,2023-09-03,Visit,0,Referral,EU
+3693,2023-03-10,Visit,0,Referral,APAC
+3694,2023-01-09,Signup,0,Google Ads,EU
+3695,2023-09-17,Signup,0,Email,US
+3696,2023-10-18,Proposal,0,Organic,APAC
+3697,2023-03-17,Visit,0,Organic,EU
+3698,2023-01-31,Proposal,0,Google Ads,US
+3699,2023-09-15,Visit,0,Google Ads,APAC
+3700,2023-11-01,Signup,0,Referral,US
+3701,2023-12-24,Signup,0,Email,US
+3702,2023-09-12,Visit,0,Organic,EU
+3703,2023-04-03,Visit,0,Email,US
+3704,2023-04-17,Qualified Lead,0,Organic,APAC
+3705,2023-08-14,Signup,0,Google Ads,EU
+3706,2023-09-24,Closed Won,12621,Organic,APAC
+3707,2023-09-11,Visit,0,Referral,US
+3708,2023-11-19,Visit,0,Referral,US
+3709,2023-02-09,Visit,0,Google Ads,US
+3710,2023-05-29,Visit,0,Organic,APAC
+3711,2023-09-23,Visit,0,Google Ads,US
+3712,2023-11-15,Visit,0,Google Ads,APAC
+3713,2023-09-19,Visit,0,Google Ads,EU
+3714,2023-12-04,Signup,0,Organic,APAC
+3715,2023-11-03,Visit,0,Referral,US
+3716,2023-10-25,Qualified Lead,0,Email,APAC
+3717,2023-11-21,Signup,0,Referral,EU
+3718,2023-01-11,Signup,0,Referral,US
+3719,2023-12-10,Signup,0,Google Ads,EU
+3720,2023-07-30,Proposal,0,Google Ads,APAC
+3721,2023-08-09,Qualified Lead,0,Email,US
+3722,2023-01-27,Proposal,0,Organic,US
+3723,2023-09-19,Closed Won,6798,Email,US
+3724,2023-09-17,Visit,0,Organic,APAC
+3725,2023-05-29,Visit,0,Referral,EU
+3726,2023-05-17,Qualified Lead,0,Referral,EU
+3727,2023-10-18,Signup,0,Organic,EU
+3728,2023-07-18,Signup,0,Organic,US
+3729,2023-12-18,Signup,0,Email,US
+3730,2023-11-29,Signup,0,Email,US
+3731,2023-06-17,Signup,0,Referral,APAC
+3732,2023-02-05,Qualified Lead,0,Referral,APAC
+3733,2023-06-22,Proposal,0,Organic,US
+3734,2023-03-04,Visit,0,Referral,EU
+3735,2023-02-18,Visit,0,Organic,EU
+3736,2023-10-17,Visit,0,Google Ads,APAC
+3737,2023-10-30,Qualified Lead,0,Organic,US
+3738,2023-11-09,Visit,0,Referral,EU
+3739,2023-10-06,Closed Won,4098,Email,US
+3740,2023-01-11,Visit,0,Organic,US
+3741,2023-08-02,Qualified Lead,0,Organic,US
+3742,2023-11-03,Visit,0,Email,APAC
+3743,2023-08-26,Signup,0,Referral,US
+3744,2023-01-14,Visit,0,Organic,EU
+3745,2023-08-01,Visit,0,Organic,EU
+3746,2023-09-16,Proposal,0,Email,US
+3747,2023-05-30,Proposal,0,Referral,APAC
+3748,2023-09-26,Signup,0,Google Ads,US
+3749,2023-07-27,Visit,0,Referral,APAC
+3750,2023-03-19,Qualified Lead,0,Organic,APAC
+3751,2023-11-01,Visit,0,Organic,APAC
+3752,2023-04-02,Signup,0,Referral,APAC
+3753,2023-12-17,Signup,0,Referral,US
+3754,2023-03-17,Signup,0,Google Ads,EU
+3755,2023-03-28,Visit,0,Google Ads,US
+3756,2023-08-31,Qualified Lead,0,Email,US
+3757,2023-03-16,Qualified Lead,0,Organic,EU
+3758,2023-08-03,Visit,0,Email,APAC
+3759,2023-09-06,Closed Won,15850,Referral,APAC
+3760,2023-11-04,Signup,0,Referral,EU
+3761,2023-03-10,Visit,0,Email,APAC
+3762,2023-10-06,Visit,0,Google Ads,EU
+3763,2023-02-27,Visit,0,Email,EU
+3764,2023-03-21,Qualified Lead,0,Email,APAC
+3765,2023-09-15,Signup,0,Email,EU
+3766,2023-05-21,Visit,0,Referral,EU
+3767,2023-06-11,Proposal,0,Referral,APAC
+3768,2023-07-27,Proposal,0,Referral,US
+3769,2023-12-15,Visit,0,Referral,US
+3770,2023-10-11,Signup,0,Organic,APAC
+3771,2023-08-28,Proposal,0,Referral,APAC
+3772,2023-02-04,Closed Won,12851,Organic,US
+3773,2023-08-28,Visit,0,Google Ads,EU
+3774,2023-09-17,Visit,0,Email,APAC
+3775,2023-11-20,Qualified Lead,0,Referral,EU
+3776,2023-11-21,Signup,0,Referral,US
+3777,2023-01-13,Visit,0,Email,US
+3778,2023-03-25,Signup,0,Referral,APAC
+3779,2023-11-28,Visit,0,Organic,EU
+3780,2023-03-12,Proposal,0,Google Ads,EU
+3781,2023-08-09,Proposal,0,Email,APAC
+3782,2023-09-11,Visit,0,Organic,EU
+3783,2023-01-27,Visit,0,Email,APAC
+3784,2023-08-02,Qualified Lead,0,Referral,EU
+3785,2023-03-17,Visit,0,Referral,EU
+3786,2023-10-17,Qualified Lead,0,Email,US
+3787,2023-07-19,Visit,0,Email,US
+3788,2023-08-26,Qualified Lead,0,Google Ads,US
+3789,2023-07-16,Proposal,0,Organic,US
+3790,2023-03-08,Signup,0,Referral,APAC
+3791,2023-06-21,Signup,0,Organic,EU
+3792,2023-12-07,Qualified Lead,0,Google Ads,EU
+3793,2023-12-02,Signup,0,Google Ads,EU
+3794,2023-12-18,Signup,0,Google Ads,EU
+3795,2023-04-12,Signup,0,Organic,EU
+3796,2023-06-21,Qualified Lead,0,Organic,US
+3797,2023-09-10,Signup,0,Organic,US
+3798,2023-09-21,Qualified Lead,0,Organic,US
+3799,2023-04-05,Signup,0,Referral,APAC
+3800,2023-09-05,Signup,0,Email,APAC
+3801,2023-03-09,Signup,0,Referral,EU
+3802,2023-01-02,Visit,0,Referral,US
+3803,2023-01-25,Signup,0,Email,APAC
+3804,2023-08-13,Visit,0,Organic,EU
+3805,2023-01-19,Visit,0,Organic,US
+3806,2023-10-01,Signup,0,Referral,EU
+3807,2023-11-17,Visit,0,Email,EU
+3808,2023-07-01,Closed Won,15974,Organic,EU
+3809,2023-11-27,Visit,0,Referral,APAC
+3810,2023-05-12,Signup,0,Email,EU
+3811,2023-01-02,Visit,0,Organic,US
+3812,2023-05-19,Signup,0,Email,EU
+3813,2023-10-08,Visit,0,Referral,EU
+3814,2023-09-23,Visit,0,Email,US
+3815,2023-07-29,Signup,0,Referral,APAC
+3816,2023-08-31,Qualified Lead,0,Email,US
+3817,2023-07-21,Visit,0,Google Ads,US
+3818,2023-07-14,Visit,0,Email,APAC
+3819,2023-07-25,Visit,0,Organic,US
+3820,2023-04-09,Proposal,0,Google Ads,APAC
+3821,2023-12-25,Signup,0,Organic,US
+3822,2023-09-28,Visit,0,Email,EU
+3823,2023-01-21,Visit,0,Organic,EU
+3824,2023-07-23,Visit,0,Google Ads,EU
+3825,2023-03-24,Qualified Lead,0,Email,APAC
+3826,2023-01-02,Visit,0,Organic,EU
+3827,2023-01-04,Closed Won,12461,Email,EU
+3828,2023-11-10,Visit,0,Email,APAC
+3829,2023-09-25,Visit,0,Referral,US
+3830,2023-05-08,Signup,0,Google Ads,EU
+3831,2023-06-15,Qualified Lead,0,Google Ads,US
+3832,2023-01-04,Visit,0,Referral,APAC
+3833,2023-05-15,Visit,0,Email,US
+3834,2023-09-06,Visit,0,Email,US
+3835,2023-05-23,Qualified Lead,0,Google Ads,US
+3836,2023-11-26,Qualified Lead,0,Referral,EU
+3837,2023-05-29,Signup,0,Organic,APAC
+3838,2023-01-27,Visit,0,Organic,APAC
+3839,2023-10-06,Visit,0,Email,APAC
+3840,2023-10-16,Signup,0,Email,EU
+3841,2023-08-11,Visit,0,Referral,APAC
+3842,2023-11-23,Visit,0,Google Ads,US
+3843,2023-03-30,Qualified Lead,0,Organic,US
+3844,2023-02-11,Signup,0,Organic,US
+3845,2023-04-22,Visit,0,Google Ads,APAC
+3846,2023-08-19,Visit,0,Referral,APAC
+3847,2023-08-25,Signup,0,Organic,US
+3848,2023-09-19,Closed Won,3773,Organic,APAC
+3849,2023-11-15,Visit,0,Organic,US
+3850,2023-01-06,Qualified Lead,0,Google Ads,APAC
+3851,2023-07-15,Qualified Lead,0,Referral,US
+3852,2023-03-26,Signup,0,Organic,APAC
+3853,2023-03-05,Visit,0,Organic,US
+3854,2023-11-18,Closed Won,4644,Google Ads,APAC
+3855,2023-03-22,Signup,0,Email,APAC
+3856,2023-06-05,Visit,0,Referral,EU
+3857,2023-06-24,Qualified Lead,0,Google Ads,US
+3858,2023-11-30,Visit,0,Email,US
+3859,2023-06-26,Proposal,0,Referral,US
+3860,2023-10-05,Closed Won,2228,Email,EU
+3861,2023-12-26,Visit,0,Organic,EU
+3862,2023-02-18,Signup,0,Organic,US
+3863,2023-11-06,Qualified Lead,0,Email,US
+3864,2023-10-23,Proposal,0,Google Ads,EU
+3865,2023-04-28,Signup,0,Organic,EU
+3866,2023-08-28,Signup,0,Email,US
+3867,2023-07-15,Signup,0,Referral,EU
+3868,2023-05-12,Visit,0,Email,EU
+3869,2023-07-21,Visit,0,Referral,US
+3870,2023-07-14,Visit,0,Email,APAC
+3871,2023-06-05,Qualified Lead,0,Referral,EU
+3872,2023-10-28,Qualified Lead,0,Email,US
+3873,2023-08-18,Signup,0,Referral,US
+3874,2023-05-25,Visit,0,Email,EU
+3875,2023-08-05,Proposal,0,Google Ads,EU
+3876,2023-10-19,Signup,0,Email,US
+3877,2023-11-16,Signup,0,Google Ads,APAC
+3878,2023-09-21,Visit,0,Referral,US
+3879,2023-02-05,Proposal,0,Referral,US
+3880,2023-07-06,Signup,0,Email,US
+3881,2023-05-08,Signup,0,Organic,US
+3882,2023-06-02,Visit,0,Organic,APAC
+3883,2023-01-17,Qualified Lead,0,Organic,APAC
+3884,2023-02-04,Qualified Lead,0,Referral,APAC
+3885,2023-04-30,Visit,0,Google Ads,APAC
+3886,2023-01-03,Visit,0,Referral,US
+3887,2023-10-18,Visit,0,Google Ads,US
+3888,2023-07-21,Visit,0,Email,EU
+3889,2023-06-10,Visit,0,Referral,EU
+3890,2023-12-06,Qualified Lead,0,Organic,US
+3891,2023-09-11,Signup,0,Email,EU
+3892,2023-03-23,Signup,0,Google Ads,US
+3893,2023-07-31,Visit,0,Referral,US
+3894,2023-01-03,Proposal,0,Organic,APAC
+3895,2023-12-14,Visit,0,Google Ads,US
+3896,2023-12-28,Visit,0,Referral,EU
+3897,2023-11-04,Qualified Lead,0,Email,US
+3898,2023-02-21,Qualified Lead,0,Google Ads,US
+3899,2023-02-12,Signup,0,Email,US
+3900,2023-11-18,Signup,0,Organic,APAC
+3901,2023-03-21,Qualified Lead,0,Referral,EU
+3902,2023-11-15,Qualified Lead,0,Organic,EU
+3903,2023-03-01,Visit,0,Organic,APAC
+3904,2023-12-23,Qualified Lead,0,Referral,US
+3905,2023-03-20,Visit,0,Referral,APAC
+3906,2023-01-16,Visit,0,Organic,EU
+3907,2023-11-16,Visit,0,Google Ads,US
+3908,2023-10-21,Signup,0,Organic,APAC
+3909,2023-08-17,Closed Won,6312,Email,US
+3910,2023-05-13,Proposal,0,Referral,EU
+3911,2023-11-13,Qualified Lead,0,Referral,EU
+3912,2023-04-12,Signup,0,Referral,APAC
+3913,2023-05-30,Visit,0,Email,APAC
+3914,2023-10-09,Signup,0,Organic,EU
+3915,2023-01-14,Signup,0,Email,US
+3916,2023-01-14,Visit,0,Google Ads,US
+3917,2023-05-07,Visit,0,Organic,US
+3918,2023-11-14,Signup,0,Email,US
+3919,2023-12-29,Visit,0,Google Ads,EU
+3920,2023-10-04,Qualified Lead,0,Referral,US
+3921,2023-01-09,Signup,0,Organic,APAC
+3922,2023-01-10,Qualified Lead,0,Referral,EU
+3923,2023-07-01,Visit,0,Google Ads,EU
+3924,2023-03-02,Signup,0,Referral,US
+3925,2023-05-13,Signup,0,Organic,US
+3926,2023-01-26,Visit,0,Referral,APAC
+3927,2023-11-06,Visit,0,Google Ads,EU
+3928,2023-12-12,Signup,0,Referral,EU
+3929,2023-03-07,Closed Won,9031,Organic,EU
+3930,2023-10-06,Visit,0,Organic,APAC
+3931,2023-05-12,Qualified Lead,0,Google Ads,EU
+3932,2023-10-01,Signup,0,Email,EU
+3933,2023-04-03,Visit,0,Google Ads,APAC
+3934,2023-07-15,Qualified Lead,0,Organic,EU
+3935,2023-05-06,Visit,0,Email,EU
+3936,2023-03-18,Signup,0,Organic,US
+3937,2023-12-24,Signup,0,Email,APAC
+3938,2023-09-26,Visit,0,Email,EU
+3939,2023-12-20,Signup,0,Organic,US
+3940,2023-05-19,Visit,0,Email,APAC
+3941,2023-10-15,Signup,0,Google Ads,APAC
+3942,2023-08-17,Visit,0,Email,APAC
+3943,2023-03-09,Visit,0,Referral,APAC
+3944,2023-03-13,Visit,0,Email,US
+3945,2023-06-25,Signup,0,Organic,EU
+3946,2023-08-18,Qualified Lead,0,Referral,EU
+3947,2023-12-29,Visit,0,Email,APAC
+3948,2023-10-05,Visit,0,Google Ads,EU
+3949,2023-06-21,Signup,0,Referral,EU
+3950,2023-05-29,Visit,0,Organic,US
+3951,2023-12-30,Visit,0,Google Ads,APAC
+3952,2023-12-28,Visit,0,Organic,US
+3953,2023-04-01,Qualified Lead,0,Referral,APAC
+3954,2023-04-13,Visit,0,Google Ads,EU
+3955,2023-10-06,Signup,0,Email,EU
+3956,2023-04-07,Closed Won,8764,Google Ads,EU
+3957,2023-12-26,Visit,0,Email,APAC
+3958,2023-10-23,Visit,0,Organic,US
+3959,2023-07-07,Proposal,0,Referral,EU
+3960,2023-08-02,Signup,0,Google Ads,US
+3961,2023-04-20,Qualified Lead,0,Referral,EU
+3962,2023-10-30,Signup,0,Organic,APAC
+3963,2023-11-25,Signup,0,Email,APAC
+3964,2023-06-07,Signup,0,Referral,APAC
+3965,2023-08-26,Visit,0,Email,APAC
+3966,2023-05-31,Signup,0,Google Ads,APAC
+3967,2023-04-06,Visit,0,Google Ads,APAC
+3968,2023-02-28,Visit,0,Email,US
+3969,2023-03-13,Visit,0,Email,EU
+3970,2023-08-23,Visit,0,Google Ads,EU
+3971,2023-09-07,Signup,0,Email,US
+3972,2023-03-15,Qualified Lead,0,Organic,EU
+3973,2023-09-13,Visit,0,Email,US
+3974,2023-08-31,Visit,0,Email,APAC
+3975,2023-06-14,Signup,0,Organic,EU
+3976,2023-07-22,Proposal,0,Email,US
+3977,2023-09-24,Signup,0,Organic,APAC
+3978,2023-12-19,Closed Won,3712,Email,APAC
+3979,2023-06-08,Visit,0,Google Ads,US
+3980,2023-04-20,Signup,0,Referral,EU
+3981,2023-08-14,Signup,0,Google Ads,APAC
+3982,2023-05-16,Qualified Lead,0,Organic,APAC
+3983,2023-09-08,Qualified Lead,0,Email,EU
+3984,2023-07-10,Qualified Lead,0,Email,EU
+3985,2023-05-23,Signup,0,Google Ads,EU
+3986,2023-08-16,Qualified Lead,0,Referral,US
+3987,2023-11-30,Closed Won,10783,Referral,EU
+3988,2023-03-16,Signup,0,Organic,EU
+3989,2023-05-30,Signup,0,Referral,US
+3990,2023-12-21,Visit,0,Google Ads,EU
+3991,2023-09-18,Qualified Lead,0,Organic,US
+3992,2023-01-02,Visit,0,Referral,EU
+3993,2023-07-03,Visit,0,Organic,APAC
+3994,2023-11-03,Signup,0,Organic,EU
+3995,2023-10-27,Qualified Lead,0,Referral,US
+3996,2023-02-22,Qualified Lead,0,Google Ads,US
+3997,2023-01-02,Visit,0,Email,US
+3998,2023-05-12,Signup,0,Referral,APAC
+3999,2023-07-05,Signup,0,Email,US
+4000,2023-10-10,Proposal,0,Organic,US
